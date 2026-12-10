@@ -1,0 +1,86 @@
+
+========== DATASET OVERVIEW ==========
+
+Total materials: 55
+
+Chemical systems:
+chemical_system
+Ag           5
+Ag-Se       14
+Ag-Sn        3
+Ag-Sn-Se     3
+Se          10
+Sn           9
+Sn-Se       11
+dtype: int64
+
+Element counts:
+nelements
+1    24
+2    28
+3     3
+dtype: int64
+
+========== THERMODYNAMIC STABILITY ==========
+
+Stable (E_hull <= 0.001 eV/atom): 10
+Near hull (E_hull <= 0.05 eV/atom): 29
+Within 0.10 eV/atom: 36
+
+========== TERNARY COMPOUNDS ==========
+
+Ternary materials: 3
+
+Lowest energy-above-hull ternary materials:
+ formula material_id  Ag_fraction  Sn_fraction  Se_fraction  energy_above_hull  band_gap  spacegroup_number
+Ag2SnSe3  mp-1096812     0.333333     0.166667          0.5                0.0    0.0545                9.0
+Ag8SnSe6    mp-17984     0.533333     0.066667          0.4                0.0    0.0010               31.0
+ AgSnSe2  mp-1229011     0.250000     0.250000          0.5                0.0    0.0000              166.0
+
+========== STRUCTURAL DIVERSITY ==========
+
+Unique space groups: 28
+
+Most common space groups:
+spacegroup_number
+225.0    5
+194.0    4
+63.0     4
+19.0     4
+62.0     4
+229.0    3
+14.0     3
+166.0    2
+227.0    2
+221.0    2
+71.0     2
+139.0    2
+59.0     2
+9.0      2
+18.0     1
+Name: count, dtype: int64
+
+========== BAND GAPS ==========
+
+count    55.000000
+mean      0.262491
+std       0.495782
+min       0.000000
+25%       0.000000
+50%       0.000000
+75%       0.202300
+max       1.711500
+Name: band_gap, dtype: float64
+
+========== COMPOSITIONAL COVERAGE ==========
+
+Ag fraction range: 0.0 1.0
+Sn fraction range: 0.0 1.0
+Se fraction range: 0.0 1.0
+
+========== OUTPUT ==========
+
+Materials with missing hull energies: 0
+Materials with missing band gaps: 0
+
+Diagnostic complete.

@@ -1,0 +1,2 @@
+material_id,reason
+mp-1247874,Structure graph_id=None has 2 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong

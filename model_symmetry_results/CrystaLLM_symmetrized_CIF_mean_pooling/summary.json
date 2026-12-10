@@ -1,0 +1,14 @@
+{
+  "model": "CrystaLLM (symmetrized CIF, mean pooling)",
+  "structures_evaluated": 68,
+  "final_layer": "block 7",
+  "max_final_defect_over_description_changes": 0.044671088457107544,
+  "worst_description_change": "all combined",
+  "description_noise_rel": 0.9036239385604858,
+  "min_distance_between_distinct_crystals_rel": 0.08802580088376999,
+  "distinct_pairs_within_description_noise": 1015,
+  "distinct_pairs_total": 2265,
+  "mirror_change_chiral_min": 0.09565453976392746,
+  "mirror_change_chiral_max": 0.6564866304397583,
+  "mirror_change_achiral_max": 0.3975680470466614
+}

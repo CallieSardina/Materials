@@ -1,0 +1,59 @@
+#!/bin/bash  -l
+#SBATCH --gres=gpu:h200-1g.35gb:1
+
+cd $SLURM_SUBMIT_DIR
+
+/bin/hostname
+
+conda activate ag_sn_se
+
+export MP_API_KEY="agVwTLu3o5IofFaiXqHXP1ALaVsF1coM"
+
+# # Stage 1
+# python stage1_train.py --out stage1 \
+#     --models pooled-ridge,pooled-mlp,quotientnet \
+#     --baselines composition,chgnet,mattersim --device cuda \
+#     --elements Ag,Cu,Ge,Sn,Pb,S,Se,Te \
+
+# # Stage 2 
+# python stage2_faithfulness.py --cif-dir ../Ag_Sn_Se_Analysis/Discovery_Experiments/substitution_sources/ --out stage2
+
+# # Stage 3
+# python stage3_asymmetric_unit.py --cif-dir ../Ag_Sn_Se_Analysis/Discovery_Experiments/substitution_sources/ --out stage3 --group SO3
+
+# Stage 4
+python stage4_inverse_design.py directions --stage1 stage1 --model quotientnet
+python stage4_inverse_design.py strata --cif-dir ../Ag_Sn_Se_Analysis/Discovery_Experiments/substitution_sources/ --property piezoelectric
+python stage4_inverse_design.py generate --stage1 stage1 --model quotientnet \
+    --composition Ag4Sn3Se8 --spacegroups 198,212,213,215,217 --n-per-group 40 --top 10 \
+    --direction stage4/direction_quotientnet_formation_energy_per_atom.npz --steer-weight 0.05 \
+    --relax mattersim
+python stage4_inverse_design.py benchmark --stage1 stage1 --model quotientnet \
+    --systems Ag-Sn-Se,Cu-Sn-Se,Ag-Ge-Se,Cu-Ge-Se,Ag-Sn-Te,Cu-Sn-Te \
+    --methods substitution,wyckoff,guided --relaxer mattersim --out stage4_benchmark
+
+# # Stage 5
+# export PMG_VASP_PSP_DIR="/home/calliesardina/miniconda3/envs/ag_sn_se/lib/python3.11/site-packages/ase/test/testdata/vasp/fake_pseudos/potpaw_PBE"
+
+# python stage5_ground_truth.py dft-prepare \
+#     --structures stage5_inputs \
+#     --chemsys Ag-Sn-Se \
+#     --functional pbe \
+#     --out dft_pbe
+# python stage5_ground_truth.py dft-prepare \
+#     --structures stage5_inputs \
+#     --chemsys Ag-Sn-Se \
+#     --functional r2scan \
+#     --out dft_r2scan
+# python stage5_ground_truth.py dft-analyze \
+#     --runs dft_pbe \
+#     --compatibility \
+#     --ml-csv ml_values.csv
+# python stage5_ground_truth.py disorder \
+#     --rocksalt-cif ../Ag_Sn_Se_Analysis/Discovery_Experiments/substitution_sources/mp-aaaaadzp.cif \
+#     --ordered-cifs AgSnSe2_R-3m.cif AgSnSe2_P4mmm.cif \
+#     --n-configs 40 \
+#     --relaxer mattersim
+# python stage5_ground_truth.py xrd \
+#     --cifs xrd_phases/ \
+#     --measured sample.xy

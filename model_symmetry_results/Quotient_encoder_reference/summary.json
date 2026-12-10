@@ -1,0 +1,16 @@
+{
+  "model": "Quotient encoder (reference)",
+  "structures_evaluated": 68,
+  "final_layer": "readout",
+  "max_final_defect_over_description_changes": 1.1945556080046943e-20,
+  "worst_description_change": "origin shift",
+  "description_noise_rel": 4.853422694861175e-10,
+  "min_distance_between_distinct_crystals_rel": 0.0027587375919139083,
+  "distinct_pairs_within_description_noise": 0,
+  "distinct_pairs_total": 2265,
+  "mirror_change_chiral_min": 0.0012705307684727615,
+  "mirror_change_chiral_max": 0.35167960756523503,
+  "mirror_change_achiral_max": 5.066807192147897e-13,
+  "nodes_match_full_group_orbits": 0.7647058823529411,
+  "nodes_match_proper_subgroup_orbits": 0.9852941176470589
+}

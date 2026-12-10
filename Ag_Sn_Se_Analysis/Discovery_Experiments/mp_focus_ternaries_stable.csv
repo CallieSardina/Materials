@@ -1,0 +1,10 @@
+material_id,formula,chemical_system,energy_above_hull_mp,theoretical_mp,database_IDs,stable_mp_1meV
+mp-aaackkms,Ag2GeSe3,Ag-Ge-Se,0.0009861332812515222,True,{},True
+mp-aaaabbio,Ag8GeSe6,Ag-Ge-Se,0.0,False,"{'icsd': ['icsd-10432', 'icsd-605319']}",True
+mp-aaackknc,Ag2SnSe3,Ag-Sn-Se,0.0,True,{},True
+mp-aaaabaps,Ag8SnSe6,Ag-Sn-Se,0.0,False,{'icsd': ['icsd-95093']},True
+mp-aaacrybr,AgSnSe2,Ag-Sn-Se,0.0,True,{},True
+mp-aaaaagzw,Cu2GeSe3,Cu-Ge-Se,0.0,False,"{'icsd': ['icsd-70056', 'icsd-160386']}",True
+mp-aaabmnqn,Cu2GeSe3,Cu-Ge-Se,0.0003594199999996661,False,{'icsd': ['icsd-192171']},True
+mp-aaackuuf,Cu5Sn2Se7,Cu-Sn-Se,0.0,False,{'icsd': ['icsd-194592']},True
+mp-aaackuwr,Cu5Sn2Te7,Cu-Sn-Te,0.0,False,{'icsd': ['icsd-291607']},True

@@ -1,0 +1,28 @@
+layer_index,layer,change,level,defect
+0,model.graph_conv.0,rotation,structure,2.8059685854681625e-14
+0,model.graph_conv.0,origin shift,structure,2.4899768458577255e-14
+0,model.graph_conv.0,atom order,structure,2.4228962410065107e-14
+0,model.graph_conv.0,cell basis,structure,2.6061043852999323e-14
+0,model.graph_conv.0,supercell,structure,1.3771968320527156e-13
+0,model.graph_conv.0,all combined,structure,9.080721743125186e-14
+1,model.graph_conv.1,rotation,structure,1.0798461869696366e-13
+1,model.graph_conv.1,origin shift,structure,9.133404481938973e-14
+1,model.graph_conv.1,atom order,structure,2.6072361907240535e-14
+1,model.graph_conv.1,cell basis,structure,7.581713983842095e-14
+1,model.graph_conv.1,supercell,structure,1.53256313889516e-13
+1,model.graph_conv.1,all combined,structure,1.8133896619552947e-13
+2,model.graph_conv.2,rotation,structure,1.6565101720877884e-11
+2,model.graph_conv.2,origin shift,structure,1.3022989804600815e-11
+2,model.graph_conv.2,atom order,structure,5.289691278856541e-14
+2,model.graph_conv.2,cell basis,structure,5.740484042976446e-12
+2,model.graph_conv.2,supercell,structure,2.3371142261058298e-12
+2,model.graph_conv.2,all combined,structure,1.2701596718844854e-11
+3,model.graph_conv.3,rotation,structure,2.462035783579175e-11
+3,model.graph_conv.3,origin shift,structure,1.8218366051869772e-11
+3,model.graph_conv.3,atom order,structure,6.913841379832877e-14
+3,model.graph_conv.3,cell basis,structure,8.848414188855624e-12
+3,model.graph_conv.3,supercell,structure,3.321414974652437e-12
+3,model.graph_conv.3,all combined,structure,1.975492686101532e-11
+3,final per-atom features,rotation,node,7.303208732212241e-11
+3,final per-atom features,origin shift,node,7.491196551967505e-11
+3,final per-atom features,atom order,node,1.4584187536022947e-13

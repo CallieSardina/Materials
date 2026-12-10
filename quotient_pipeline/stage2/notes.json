@@ -1,0 +1,9 @@
+{
+  "homometric_pair_global_rdf_gap": 2.220446049250313e-15,
+  "interpretation": {
+    "invariance_max_rel": "should be ~1e-10 or smaller",
+    "jacobian_rank_deficit_max": "0 = locally injective at generic configurations",
+    "homometric_distance": "> 0 means the encoder separates a pair that every global two-body descriptor merges",
+    "orbit_match_fraction": "1.0 = node features take one value per orbit of the relevant group"
+  }
+}

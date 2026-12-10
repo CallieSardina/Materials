@@ -1,0 +1,30 @@
+[  300] loss 0.468 orbit 0.139 dist 0.1220 | shape:0.964 angle:0.645 scale:0.948 x:0.960 y:0.963 hue:0.957
+[  600] loss -0.491 orbit 0.431 dist 0.0827 | shape:0.981 angle:0.928 scale:0.970 x:0.987 y:0.988 hue:0.983
+[  900] loss -1.122 orbit 0.646 dist 0.1055 | shape:0.999 angle:0.982 scale:0.990 x:0.993 y:0.993 hue:0.992
+[ 1200] loss 0.552 orbit 0.524 dist 0.0476 | shape:0.945 angle:0.846 scale:0.545 x:0.692 y:0.775 hue:0.519
+[  300] loss 0.126 | shape:0.993 angle:0.873 scale:0.965 x:0.982 y:0.983 hue:0.978
+[  600] loss 0.016 | shape:1.000 angle:0.991 scale:0.994 x:0.996 y:0.997 hue:0.993
+[  900] loss 0.040 | shape:1.000 angle:0.994 scale:0.995 x:0.997 y:0.998 hue:0.995
+[ 1200] loss 0.325 | shape:1.000 angle:0.952 scale:0.874 x:0.953 y:0.935 hue:0.883
+[  300] loss 0.902 | shape:0.870 angle:0.286 scale:0.929 x:0.956 y:0.958 hue:0.969
+[  600] loss 0.088 | shape:0.999 angle:0.899 scale:0.988 x:0.989 y:0.990 hue:0.988
+[  900] loss 0.047 | shape:1.000 angle:0.955 scale:0.992 x:0.994 y:0.995 hue:0.992
+[ 1200] loss 0.135 | shape:0.999 angle:0.960 scale:0.916 x:0.983 y:0.985 hue:0.989
+saved /home/claude/talq/results/e6_continuous.json
+[  300] loss -0.021 orbit 0.165 dist 0.0422 | chirality:1.000 shape:1.000 rg:0.990 axis:0.991
+[  600] loss -0.931 orbit 0.648 dist 0.0607 | chirality:1.000 shape:1.000 rg:0.992 axis:0.981
+[  900] loss -1.348 orbit 0.723 dist 0.0568 | chirality:1.000 shape:1.000 rg:0.996 axis:0.987
+[ 1200] loss -0.975 orbit 0.663 dist 0.0325 | chirality:0.954 shape:0.974 rg:0.933 axis:0.936
+[  300] loss -0.055 orbit 0.254 dist 0.0479 | chirality:1.000 shape:1.000 rg:0.993 axis:0.989
+[  600] loss -1.000 orbit 0.693 dist 0.0690 | chirality:1.000 shape:1.000 rg:0.993 axis:0.991
+[  900] loss -1.345 orbit 0.713 dist 0.0403 | chirality:1.000 shape:1.000 rg:0.995 axis:0.990
+[ 1200] loss -0.988 orbit 0.677 dist 0.0301 | chirality:0.965 shape:0.977 rg:0.931 axis:0.919
+[  300] loss 0.007 | chirality:1.000 shape:1.000 rg:0.992 axis:0.994
+[  600] loss 0.005 | chirality:1.000 shape:1.000 rg:0.998 axis:0.997
+[  900] loss 0.029 | chirality:1.000 shape:1.000 rg:0.996 axis:0.997
+[ 1200] loss 0.053 | chirality:1.000 shape:1.000 rg:0.984 axis:0.970
+[  300] loss 0.009 | chirality:1.000 shape:1.000 rg:0.992 axis:0.988
+[  600] loss 0.004 | chirality:1.000 shape:1.000 rg:0.998 axis:0.994
+[  900] loss 0.014 | chirality:1.000 shape:1.000 rg:0.998 axis:0.996
+[ 1200] loss 0.013 | chirality:1.000 shape:1.000 rg:0.997 axis:0.986
+saved /home/claude/talq/results/e6_continuous.json

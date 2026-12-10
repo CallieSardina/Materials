@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Ag2SnSe3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.52419591
+_cell_length_b   7.52419597
+_cell_length_c   13.73437487
+_cell_angle_alpha   79.37352066
+_cell_angle_beta   100.62648962
+_cell_angle_gamma   70.92617459
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ag2SnSe3
+_chemical_formula_sum   'Ag8 Sn4 Se12'
+_cell_volume   696.75494923
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ag  Ag0  1  0.26090744  0.24460090  0.49479771  1
+  Ag  Ag1  1  0.90945414  0.57612058  0.83333345  1
+  Ag  Ag2  1  0.57793447  0.92757451  0.17186904  1
+  Ag  Ag3  1  0.34944298  0.65606573  0.67186901  1
+  Ag  Ag4  1  0.98939855  0.01610985  0.99479762  1
+  Ag  Ag5  1  0.65945415  0.32612063  0.33333334  1
+  Ag  Ag6  1  0.41838571  0.08505225  0.83333320  1
+  Ag  Ag7  1  0.16838592  0.83505215  0.33333326  1
+  Sn  Sn8  1  0.09595916  0.40324572  0.16787956  1
+  Sn  Sn9  1  0.73657907  0.76262589  0.49878713  1
+  Sn  Sn10  1  0.82112520  0.17807981  0.66787955  1
+  Sn  Sn11  1  0.51141299  0.48779185  0.99878709  1
+  Se  Se12  1  0.13314535  0.62348360  1.00185157  1
+  Se  Se13  1  0.79675495  0.94962383  0.34056268  1
+  Se  Se14  1  0.46017887  0.28759370  0.66423786  1
+  Se  Se15  1  0.62092670  0.12684571  0.00242868  1
+  Se  Se16  1  0.28295730  0.46342118  0.32610412  1
+  Se  Se17  1  0.95681685  0.79981209  0.66481518  1
+  Se  Se18  1  0.03952552  0.20685308  0.82610412  1
+  Se  Se19  1  0.71462709  0.54200192  0.16481512  1
+  Se  Se20  1  0.37927441  0.86849800  0.50242871  1
+  Se  Se21  1  0.87533518  0.38129382  0.50185149  1
+  Se  Se22  1  0.54018657  0.70619203  0.84056265  1
+  Se  Se23  1  0.20183143  0.04594114  0.16423788  1

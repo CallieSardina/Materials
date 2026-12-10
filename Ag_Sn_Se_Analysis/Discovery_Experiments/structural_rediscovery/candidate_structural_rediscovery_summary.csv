@@ -1,0 +1,14 @@
+candidate_id,candidate_formula,substitution,n_reference_pairs_tested,any_standard_structural_match,matched_reference_formulas,matched_composition_reference_formulas
+Cu_to_Ag_mp-aaaaargk_Ag2Se3Sn1,Ag2SnSe3,Cu_to_Ag,12,False,,Ag2SnSe3
+Cu_to_Ag_mp-aaackuuf_Ag5Se7Sn2,Ag5Sn2Se7,Cu_to_Ag,12,False,,
+Cu_to_Ag_mp-aaacpvcj_Ag2Se3Sn1,Ag2SnSe3,Cu_to_Ag,12,False,,Ag2SnSe3
+Cu_to_Ag_mp-aaacqhkr_Ag2Se3Sn1,Ag2SnSe3,Cu_to_Ag,12,True,Ag2SnSe3,Ag2SnSe3
+Cu_to_Ag_mp-aaacrthq_Ag2Se3Sn1,Ag2SnSe3,Cu_to_Ag,12,False,,Ag2SnSe3
+Cu_to_Ag_mp-aaacrtob_Ag2Se3Sn1,Ag2SnSe3,Cu_to_Ag,12,False,,Ag2SnSe3
+Cu_to_Ag_mp-aaadbbsq_Ag2Se4Sn1,Ag2SnSe4,Cu_to_Ag,12,False,,
+Ge_to_Sn_mp-aaaabbio_Ag8Se6Sn1,Ag8SnSe6,Ge_to_Sn,12,True,Ag8SnSe6,Ag8SnSe6
+Ge_to_Sn_mp-aaackkms_Ag2Se3Sn1,Ag2SnSe3,Ge_to_Sn,12,False,,Ag2SnSe3
+S_to_Se_mp-aaaaaxdt_Ag8Se6Sn1,Ag8SnSe6,S_to_Se,12,False,,Ag8SnSe6
+S_to_Se_mp-aaabeesm_Ag5Se16Sn6,Ag5(Sn3Se8)2,S_to_Se,12,False,,
+S_to_Se_mp-aaacqayq_Ag4Se8Sn3,Ag4Sn3Se8,S_to_Se,12,False,,
+S_to_Se_mp-aaacrybl_Ag1Se2Sn1,AgSnSe2,S_to_Se,12,False,,AgSnSe2

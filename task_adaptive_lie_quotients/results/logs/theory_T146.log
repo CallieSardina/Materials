@@ -1,0 +1,31 @@
+T1 noise 0.3 n 500 seed 0: 12/12 correct
+T1 noise 0.3 n 500 seed 1: 12/12 correct
+T1 noise 0.3 n 500 seed 2: 12/12 correct
+/home/claude/talq/talq/theory/softselect.py:59: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  hist.append({"step": s + 1, "argmax": int(m.logits.argmax()), "pi_max": float(m.pi().max())})
+T1 noise 0.3 n 3000 seed 0: 12/12 correct
+T1 noise 0.3 n 3000 seed 1: 12/12 correct
+T1 noise 0.3 n 3000 seed 2: 12/12 correct
+T1 noise 0.8 n 500 seed 0: 12/12 correct
+T1 noise 0.8 n 500 seed 1: 12/12 correct
+T1 noise 0.8 n 500 seed 2: 12/12 correct
+T1 noise 0.8 n 3000 seed 0: 12/12 correct
+T1 noise 0.8 n 3000 seed 1: 12/12 correct
+T1 noise 0.8 n 3000 seed 2: 12/12 correct
+saved /home/claude/talq/results/theory_T1.json
+T4 {'H': '<(01)>', 'selected_correct': True, 'K_order': 6, 'bound': 1.0, 'acc': 0.7756666666666666}
+T4 {'H': '<(01)>', 'selected_correct': True, 'K_order': 4, 'bound': 0.5, 'acc': 0.38533333333333336}
+T4 {'H': '<(0123)>', 'selected_correct': True, 'K_order': 8, 'bound': 0.5, 'acc': 0.447}
+T4 {'H': '<(0123)>', 'selected_correct': True, 'K_order': 3, 'bound': 0.25, 'acc': 0.20633333333333334}
+T4 {'H': '<(0123)>', 'selected_correct': True, 'K_order': 8, 'bound': 1.0, 'acc': 0.727}
+T4 {'H': 'S3', 'selected_correct': True, 'K_order': 12, 'bound': 0.5, 'acc': 0.48233333333333334}
+T4 {'H': 'S3', 'selected_correct': True, 'K_order': 4, 'bound': 0.1667, 'acc': 0.16366666666666665}
+T4 {'H': 'S3', 'selected_correct': True, 'K_order': 6, 'bound': 0.3333, 'acc': 0.30866666666666664}
+T4 {'H': 'S3', 'selected_correct': True, 'K_order': 6, 'bound': 1.0, 'acc': 0.6653333333333333}
+saved /home/claude/talq/results/theory_T4.json
+T6 <(01)> {'selected_view': [0.09, 0.1, 0.11, 0.11, 0.18, 0.21, 0.24], 'true_view': [0.11, 0.12, 0.14, 0.17, 0.2, 0.22, 0.24], 'raw': [0.1, 0.11, 0.12, 0.15, 0.18, 0.2, 0.22], 'selection_correct': [0.0, 0.0, 0.2, 0.0, 0.6, 0.8, 1.0]}
+T6 <(012)> {'selected_view': [0.12, 0.14, 0.15, 0.19, 0.22, 0.25, 0.28], 'true_view': [0.16, 0.17, 0.19, 0.21, 0.25, 0.26, 0.28], 'raw': [0.15, 0.14, 0.16, 0.18, 0.21, 0.24, 0.26], 'selection_correct': [0.0, 0.0, 0.0, 0.6, 0.6, 0.8, 1.0]}
+T6 <(0123)> {'selected_view': [0.18, 0.18, 0.19, 0.23, 0.23, 0.3, 0.32], 'true_view': [0.21, 0.22, 0.24, 0.27, 0.29, 0.31, 0.32], 'raw': [0.19, 0.19, 0.2, 0.23, 0.25, 0.28, 0.29], 'selection_correct': [0.2, 0.0, 0.0, 0.4, 0.2, 0.8, 1.0]}
+T6 S3 {'selected_view': [0.24, 0.28, 0.29, 0.28, 0.36, 0.39, 0.39], 'true_view': [0.3, 0.32, 0.32, 0.35, 0.39, 0.39, 0.39], 'raw': [0.27, 0.27, 0.28, 0.3, 0.34, 0.35, 0.37], 'selection_correct': [0.0, 0.2, 0.4, 0.2, 0.4, 1.0, 1.0]}
+saved /home/claude/talq/results/theory_T6.json

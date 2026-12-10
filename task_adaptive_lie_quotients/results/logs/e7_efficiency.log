@@ -1,0 +1,39 @@
+[  500] loss 0.035 | shape:0.999 angle:0.926
+[ 1000] loss 0.025 | shape:1.000 angle:0.973
+64 talq_u1 {'scale': 0.142, 'x': -0.206, 'y': 0.217, 'hue': -2.327}
+64 talq_torus {'scale': 0.048, 'x': 0.074, 'y': 0.165, 'hue': -2.714}
+64 probe {'scale': 0.324, 'x': 0.435, 'y': 0.456, 'hue': -2.629}
+64 mlp_probe {'scale': 0.272, 'x': 0.682, 'y': 0.7, 'hue': -1.23}
+64 linear_best_layer {'scale': 0.617, 'x': 0.896, 'y': 0.893, 'hue': -0.956}
+saved /home/claude/talq/results/e7_efficiency.json
+128 talq_u1 {'scale': 0.089, 'x': 0.299, 'y': 0.237, 'hue': -3.665}
+128 talq_torus {'scale': 0.167, 'x': 0.212, 'y': 0.277, 'hue': -4.244}
+128 probe {'scale': -0.038, 'x': 0.617, 'y': 0.535, 'hue': -4.637}
+128 mlp_probe {'scale': 0.343, 'x': 0.706, 'y': 0.688, 'hue': -1.959}
+128 linear_best_layer {'scale': 0.708, 'x': 0.937, 'y': 0.935, 'hue': -0.401}
+saved /home/claude/talq/results/e7_efficiency.json
+256 talq_u1 {'scale': 0.022, 'x': 0.126, 'y': 0.138, 'hue': -5.587}
+256 talq_torus {'scale': -0.474, 'x': 0.182, 'y': 0.397, 'hue': -5.869}
+256 probe {'scale': -0.171, 'x': 0.636, 'y': 0.54, 'hue': -7.316}
+256 mlp_probe {'scale': -0.007, 'x': 0.636, 'y': 0.604, 'hue': -2.975}
+256 linear_best_layer {'scale': 0.775, 'x': 0.948, 'y': 0.947, 'hue': -0.201}
+saved /home/claude/talq/results/e7_efficiency.json
+512 talq_u1 {'scale': 0.261, 'x': 0.382, 'y': 0.243, 'hue': -6.507}
+512 talq_torus {'scale': 0.11, 'x': 0.221, 'y': 0.509, 'hue': -7.86}
+512 probe {'scale': 0.028, 'x': 0.681, 'y': 0.62, 'hue': -6.156}
+512 mlp_probe {'scale': 0.006, 'x': 0.61, 'y': 0.584, 'hue': -3.904}
+512 linear_best_layer {'scale': 0.796, 'x': 0.953, 'y': 0.955, 'hue': -0.065}
+saved /home/claude/talq/results/e7_efficiency.json
+1024 talq_u1 {'scale': 0.424, 'x': 0.407, 'y': 0.46, 'hue': -5.204}
+1024 talq_torus {'scale': 0.212, 'x': 0.337, 'y': 0.573, 'hue': -4.172}
+1024 probe {'scale': 0.096, 'x': 0.682, 'y': 0.611, 'hue': -3.045}
+1024 mlp_probe {'scale': 0.11, 'x': 0.581, 'y': 0.552, 'hue': -3.861}
+1024 linear_best_layer {'scale': 0.808, 'x': 0.957, 'y': 0.958, 'hue': -0.004}
+saved /home/claude/talq/results/e7_efficiency.json
+4096 talq_u1 {'scale': 0.524, 'x': 0.495, 'y': 0.551, 'hue': -0.862}
+4096 talq_torus {'scale': 0.353, 'x': 0.466, 'y': 0.642, 'hue': -0.619}
+4096 probe {'scale': 0.163, 'x': 0.694, 'y': 0.633, 'hue': -0.686}
+4096 mlp_probe {'scale': 0.146, 'x': 0.527, 'y': 0.517, 'hue': -0.482}
+4096 linear_best_layer {'scale': 0.816, 'x': 0.959, 'y': 0.96, 'hue': 0.041}
+saved /home/claude/talq/results/e7_efficiency.json
+saved /home/claude/talq/results/e7_efficiency.json

@@ -1,0 +1,113 @@
+{
+  "splits": {
+    "train": 298,
+    "val": 46,
+    "test": 123
+  },
+  "pooled-ridge": {
+    "formation_energy_per_atom": {
+      "MAE": 0.12032795775873782,
+      "RMSE": 0.18280326657436904,
+      "R2": 0.5181485847062328,
+      "n": 123
+    },
+    "energy_above_hull": {
+      "MAE": 0.0910053111117281,
+      "RMSE": 0.13414538615194735,
+      "R2": 0.06474658737674943,
+      "n": 123
+    }
+  },
+  "pooled-mlp": {
+    "formation_energy_per_atom": {
+      "MAE": 0.16507860701233204,
+      "RMSE": 0.22605028954327017,
+      "R2": 0.26319023972534983,
+      "n": 123
+    },
+    "energy_above_hull": {
+      "MAE": 0.17140473738432935,
+      "RMSE": 0.21610005408033325,
+      "R2": -1.4270994550739493,
+      "n": 123
+    }
+  },
+  "baseline-composition": {
+    "formation_energy_per_atom": {
+      "MAE": 0.2523155416570761,
+      "RMSE": 0.3428060750429177,
+      "R2": -0.6945026573142881,
+      "n": 123
+    },
+    "energy_above_hull": {
+      "MAE": 0.1045690257488284,
+      "RMSE": 0.1363470822077956,
+      "R2": 0.03379447004132863,
+      "n": 123
+    }
+  },
+  "baseline-chgnet": {
+    "formation_energy_per_atom": {
+      "MAE": 0.147053360188585,
+      "RMSE": 0.22822635897209667,
+      "R2": 0.24893618586064958,
+      "n": 123
+    },
+    "energy_above_hull": {
+      "MAE": 0.10016576187251876,
+      "RMSE": 0.15224553666716573,
+      "R2": -0.20466685237884708,
+      "n": 123
+    }
+  },
+  "baseline-mattersim": {
+    "formation_energy_per_atom": {
+      "MAE": 0.11999935584955537,
+      "RMSE": 0.1772467370273606,
+      "R2": 0.5469963172253258,
+      "n": 123
+    },
+    "energy_above_hull": {
+      "MAE": 0.07363263935553974,
+      "RMSE": 0.10884795933750156,
+      "R2": 0.38423017313671926,
+      "n": 123
+    }
+  },
+  "quotientnet": {
+    "formation_energy_per_atom": {
+      "MAE": 0.1317999336144783,
+      "RMSE": 0.19449869316370674,
+      "R2": 0.45452027839568876,
+      "n": 123
+    },
+    "energy_above_hull": {
+      "MAE": 0.06929198197802448,
+      "RMSE": 0.10894793463665153,
+      "R2": 0.3830985020456231,
+      "n": 123
+    }
+  },
+  "invariance_max_abs_prediction_change_eV_per_atom": {
+    "pooled-ridge_max_abs_pred_change": 8.881784197001252e-16,
+    "pooled-mlp_max_abs_pred_change": 1.5987211554602254e-14,
+    "quotientnet_max_abs_pred_change": 1.3777231849809723e-07
+  },
+  "distance_vs_property": {
+    "pooled-ridge": {
+      "all_pairs_spearman": 0.10969651182548806,
+      "polymorph_pairs_spearman": 0.5744501881040305,
+      "n_polymorph_pairs": 628
+    },
+    "pooled-mlp": {
+      "all_pairs_spearman": 0.11166393593685596,
+      "polymorph_pairs_spearman": 0.5744501881040305,
+      "n_polymorph_pairs": 628
+    },
+    "quotientnet": {
+      "all_pairs_spearman": 0.34189744977247793,
+      "polymorph_pairs_spearman": 0.6277085301557309,
+      "n_polymorph_pairs": 628
+    }
+  }
+}

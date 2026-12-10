@@ -1,0 +1,14 @@
+source_system,source_material_id,source_formula,substitution,mapping,source_theoretical
+Ag-Sn-S,mp-aaacqayq,Ag4Sn3S8,S_to_Se,"{""S"": ""Se""}",False
+Ag-Sn-S,mp-aaabeesm,Ag5(Sn3S8)2,S_to_Se,"{""S"": ""Se""}",True
+Ag-Sn-S,mp-aaaaaxdt,Ag8SnS6,S_to_Se,"{""S"": ""Se""}",False
+Ag-Sn-S,mp-aaacrybl,AgSnS2,S_to_Se,"{""S"": ""Se""}",True
+Cu-Sn-Se,mp-aaaaargk,Cu2SnSe3,Cu_to_Ag,"{""Cu"": ""Ag""}",False
+Cu-Sn-Se,mp-aaacpvcj,Cu2SnSe3,Cu_to_Ag,"{""Cu"": ""Ag""}",False
+Cu-Sn-Se,mp-aaacqhkr,Cu2SnSe3,Cu_to_Ag,"{""Cu"": ""Ag""}",False
+Cu-Sn-Se,mp-aaacrthq,Cu2SnSe3,Cu_to_Ag,"{""Cu"": ""Ag""}",True
+Cu-Sn-Se,mp-aaacrtob,Cu2SnSe3,Cu_to_Ag,"{""Cu"": ""Ag""}",True
+Cu-Sn-Se,mp-aaadbbsq,Cu2SnSe4,Cu_to_Ag,"{""Cu"": ""Ag""}",True
+Cu-Sn-Se,mp-aaackuuf,Cu5Sn2Se7,Cu_to_Ag,"{""Cu"": ""Ag""}",False
+Ag-Ge-Se,mp-aaackkms,Ag2GeSe3,Ge_to_Sn,"{""Ge"": ""Sn""}",True
+Ag-Ge-Se,mp-aaaabbio,Ag8GeSe6,Ge_to_Sn,"{""Ge"": ""Sn""}",False

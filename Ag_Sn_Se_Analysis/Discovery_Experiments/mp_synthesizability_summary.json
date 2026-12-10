@@ -1,0 +1,22 @@
+{
+  "focus_ternary_systems": [
+    "Ag-Ge-Se",
+    "Ag-Ge-Te",
+    "Ag-Sn-Se",
+    "Ag-Sn-Te",
+    "Ag-Pb-Se",
+    "Ag-Pb-Te",
+    "Cu-Ge-Se",
+    "Cu-Ge-Te",
+    "Cu-Sn-Se",
+    "Cu-Sn-Te",
+    "Cu-Pb-Se",
+    "Cu-Pb-Te"
+  ],
+  "n_ternary_entries": 31,
+  "n_stable_entries_le_1meV_atom": 9,
+  "n_stable_with_known_theoretical_flag": 9,
+  "n_stable_marked_theoretical": 3,
+  "percent_stable_marked_theoretical": 33.333333333333336,
+  "interpretation": "MP theoretical=True is used as a database proxy for currently hypothetical/not reported synthesized; it is not proof of global absence of experimental synthesis."
+}

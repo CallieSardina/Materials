@@ -1,0 +1,69 @@
+structure,formula,spacegroup,point_group,allowed_components,largest_subgroups_allowing,symmetry_to_break
+Cu_to_Ag_mp-aaaaargk,Cu2SnSe3,Cc,m,10,,
+Cu_to_Ag_mp-aaackuuf,Cu5Sn2Se7,C2,2,8,,
+Cu_to_Ag_mp-aaacpvcj,Cu2SnSe3,Cc,m,10,,
+Cu_to_Ag_mp-aaacqhkr,Cu2SnSe3,Cc,m,10,,
+Cu_to_Ag_mp-aaacrthq,Cu2SnSe3,Imm2,mm2,5,,
+Cu_to_Ag_mp-aaacrtob,Cu2SnSe3,Fdd2,mm2,5,,
+Cu_to_Ag_mp-aaadbbsq,Cu2SnSe4,I-42m,-42m,2,,
+Ge_to_Sn_mp-aaaabbio,Ag8GeSe6,Pmn2_1,mm2,5,,
+Ge_to_Sn_mp-aaackkms,Ag2GeSe3,Cmc2_1,mm2,5,,
+S_to_Se_mp-aaaaaxdt,Ag8SnS6,Pna2_1,mm2,5,,
+S_to_Se_mp-aaabeesm,Ag5(Sn3S8)2,C222_1,222,3,,
+S_to_Se_mp-aaacqayq,Ag4Sn3S8,P4_132,432,0,"23 (order 12, 1 comps)",order 24 -> 12
+S_to_Se_mp-aaacrybl,AgSnS2,P4/mmm,4/mmm,0,"-42m (order 8, 2 comps), 4mm (order 8, 3 comps), 422 (order 8, 1 comps)",order 16 -> 8
+mp-aaaaaaao,Se,P3_121,32,2,,
+mp-aaaaaacd,Sn,I4/mmm,4/mmm,0,"-42m (order 8, 2 comps), 4mm (order 8, 3 comps), 422 (order 8, 1 comps)",order 16 -> 8
+mp-aaaaaadg,Sn,I4_1/amd,4/mmm,0,"-42m (order 8, 2 comps), 4mm (order 8, 3 comps), 422 (order 8, 1 comps)",order 16 -> 8
+mp-aaaaaaen,Sn,Fd-3m,m-3m,0,"-43m (order 24, 1 comps)",order 48 -> 24
+mp-aaaaaaep,Se,Im-3m,m-3m,0,"-43m (order 24, 1 comps)",order 48 -> 24
+mp-aaaaaaeu,Ag,Fm-3m,m-3m,0,"-43m (order 24, 1 comps)",order 48 -> 24
+mp-aaaaaafr,Se,R-3,-3,0,"3 (order 3, 6 comps)",order 6 -> 3
+mp-aaaaaaop,AgSe,F-43m,-43m,1,,
+mp-aaaaaaxn,Ag3Sn,Pmmn,mmm,0,"mm2 (order 4, 5 comps), 222 (order 4, 3 comps)",order 8 -> 4
+mp-aaaaaazp,SnSe2,P-3m1,-3m,0,"3m (order 6, 4 comps), 32 (order 6, 2 comps)",order 12 -> 6
+mp-aaaaabap,SnSe,Pnma,mmm,0,"mm2 (order 4, 5 comps), 222 (order 4, 3 comps)",order 8 -> 4
+mp-aaaaadfk,SnSe,Cmcm,mmm,0,"mm2 (order 4, 5 comps), 222 (order 4, 3 comps)",order 8 -> 4
+mp-aaaaadzp,SnSe,Fm-3m,m-3m,0,"-43m (order 24, 1 comps)",order 48 -> 24
+mp-aaaaakpm,Sn,Im-3m,m-3m,0,"-43m (order 24, 1 comps)",order 48 -> 24
+mp-aaaaalmh,Se,Pm-3m,m-3m,0,"-43m (order 24, 1 comps)",order 48 -> 24
+mp-aaaaamrm,Ag,P6_3/mmc,6/mmm,0,"622 (order 12, 1 comps), -6m2 (order 12, 1 comps), 6mm (order 12, 3 comps)",order 24 -> 12
+mp-aaaaanfs,SnSe,P4/nmm,4/mmm,0,"-42m (order 8, 2 comps), 4mm (order 8, 3 comps), 422 (order 8, 1 comps)",order 16 -> 8
+mp-aaaaaprp,Ag,P6_3/mmc,6/mmm,0,"622 (order 12, 1 comps), -6m2 (order 12, 1 comps), 6mm (order 12, 3 comps)",order 24 -> 12
+mp-aaaaasxf,Se,Fd-3m,m-3m,0,"-43m (order 24, 1 comps)",order 48 -> 24
+mp-aaaabaps,Ag8SnSe6,Pmn2_1,mm2,5,,
+mp-aaaabwly,Ag2Se,Cmce,mmm,0,"mm2 (order 4, 5 comps), 222 (order 4, 3 comps)",order 8 -> 4
+mp-aaabewlx,Se,P2_1/c,2/m,0,"2 (order 2, 8 comps), m (order 2, 10 comps)",order 4 -> 2
+mp-aaabewrl,Se,P2_1/c,2/m,0,"2 (order 2, 8 comps), m (order 2, 10 comps)",order 4 -> 2
+mp-aaabgjoj,Ag2Se,P222_1,222,3,,
+mp-aaabgjqe,Ag2Se,P2_12_12_1,222,3,,
+mp-aaabgjrn,Ag2Se,Pnma,mmm,0,"mm2 (order 4, 5 comps), 222 (order 4, 3 comps)",order 8 -> 4
+mp-aaabglxp,Se,P2_1/c,2/m,0,"2 (order 2, 8 comps), m (order 2, 10 comps)",order 4 -> 2
+mp-aaabjmjf,Sn,I4/mmm,4/mmm,0,"-42m (order 8, 2 comps), 4mm (order 8, 3 comps), 422 (order 8, 1 comps)",order 16 -> 8
+mp-aaabjudp,SnSe,Cmcm,mmm,0,"mm2 (order 4, 5 comps), 222 (order 4, 3 comps)",order 8 -> 4
+mp-aaabqyus,Ag2Se,P2_12_12_1,222,3,,
+mp-aaacbzxc,Sn,Pm-3n,m-3m,0,"-43m (order 24, 1 comps)",order 48 -> 24
+mp-aaaceicv,Ag,R-3m,-3m,0,"3m (order 6, 4 comps), 32 (order 6, 2 comps)",order 12 -> 6
+mp-aaacflsv,Se,Cmcm,mmm,0,"mm2 (order 4, 5 comps), 222 (order 4, 3 comps)",order 8 -> 4
+mp-aaacgexp,Sn,Fm-3m,m-3m,0,"-43m (order 24, 1 comps)",order 48 -> 24
+mp-aaacicpg,Sn,Immm,mmm,0,"mm2 (order 4, 5 comps), 222 (order 4, 3 comps)",order 8 -> 4
+mp-aaackknc,Ag2SnSe3,Cc,m,10,,
+mp-aaackqvm,AgSe5,Cc,m,10,,
+mp-aaacpcpc,SnSe,Pnma,mmm,0,"mm2 (order 4, 5 comps), 222 (order 4, 3 comps)",order 8 -> 4
+mp-aaacpcsc,Sn,Immm,mmm,0,"mm2 (order 4, 5 comps), 222 (order 4, 3 comps)",order 8 -> 4
+mp-aaacpiaf,Ag2Se,P2_12_12_1,222,3,,
+mp-aaacpijo,AgSn3,P6_3/mmc,6/mmm,0,"622 (order 12, 1 comps), -6m2 (order 12, 1 comps), 6mm (order 12, 3 comps)",order 24 -> 12
+mp-aaacpijp,Ag3Se,P6_3/mmc,6/mmm,0,"622 (order 12, 1 comps), -6m2 (order 12, 1 comps), 6mm (order 12, 3 comps)",order 24 -> 12
+mp-aaacpnzn,Sn3Se,Pm-3m,m-3m,0,"-43m (order 24, 1 comps)",order 48 -> 24
+mp-aaacpnzz,Sn3Se,Fm-3m,m-3m,0,"-43m (order 24, 1 comps)",order 48 -> 24
+mp-aaacqpck,SnSe,Pmmn,mmm,0,"mm2 (order 4, 5 comps), 222 (order 4, 3 comps)",order 8 -> 4
+mp-aaacqpfr,SnSe,Cmcm,mmm,0,"mm2 (order 4, 5 comps), 222 (order 4, 3 comps)",order 8 -> 4
+mp-aaacrybr,AgSnSe2,R-3m,-3m,0,"3m (order 6, 4 comps), 32 (order 6, 2 comps)",order 12 -> 6
+mp-aaacryfc,Ag2Se,Fm-3m,m-3m,0,"-43m (order 24, 1 comps)",order 48 -> 24
+mp-aaacryfj,Ag3Sn,P-6m2,-6m2,1,,
+mp-aaacszwq,Se,P2_12_12,222,3,,
+mp-aaacszze,Ag2Se,P1,1,18,,
+mp-aaaelcam,Ag2Se,Pnma,mmm,0,"mm2 (order 4, 5 comps), 222 (order 4, 3 comps)",order 8 -> 4
+mp-aaaemnmx,Ag2Se,P2_12_12_1,222,3,,
+mp-aaaezmba,Ag2Se,Pmma,mmm,0,"mm2 (order 4, 5 comps), 222 (order 4, 3 comps)",order 8 -> 4
+mp-aaafupqp,Ag,Im-3m,m-3m,0,"-43m (order 24, 1 comps)",order 48 -> 24

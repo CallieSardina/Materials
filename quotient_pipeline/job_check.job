@@ -1,0 +1,14 @@
+#!/bin/bash  -l
+#SBATCH --gres=gpu:h200-1g.35gb:1
+
+cd $SLURM_SUBMIT_DIR
+
+/bin/hostname
+
+conda activate ag_sn_se
+
+export MP_API_KEY="agVwTLu3o5IofFaiXqHXP1ALaVsF1coM"
+
+python chgnet_readout_check.py \
+    --cif-dir ../Ag_Sn_Se_Analysis/Discovery_Experiments/substitution_sources \
+    --out chgnet_readout_check

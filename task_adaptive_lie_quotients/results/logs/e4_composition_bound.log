@@ -1,0 +1,25 @@
+[  300] loss -0.904 orbit 0.617 dist 0.0452 | H:1.000
+[  600] loss -1.161 orbit 0.608 dist 0.0357 | H:1.000
+<(01)> {'a': 6, 'K_order': 4, 'bound': 0.5, 'acc_quotient': 0.99975, 'acc_z0': 1.0}
+<(01)> {'a': 0, 'K_order': 2, 'bound': 0.5, 'acc_quotient': 1.0, 'acc_z0': 1.0}
+<(01)> {'a': 0, 'K_order': 2, 'bound': 0.5, 'acc_quotient': 1.0, 'acc_z0': 1.0}
+<(01)> {'a': 21, 'K_order': 4, 'bound': 0.5, 'acc_quotient': 0.99975, 'acc_z0': 1.0}
+<(01)> {'a': 14, 'K_order': 4, 'bound': 0.5, 'acc_quotient': 1.0, 'acc_z0': 1.0}
+<(01)> {'a': 15, 'K_order': 6, 'bound': 1.0, 'acc_quotient': 1.0, 'acc_z0': 1.0}
+<(01)> {'a': 19, 'K_order': 2, 'bound': 1.0, 'acc_quotient': 1.0, 'acc_z0': 1.0}
+<(01)> {'a': 17, 'K_order': 6, 'bound': 1.0, 'acc_quotient': 1.0, 'acc_z0': 1.0}
+<(01)> {'a': 12, 'K_order': 6, 'bound': 1.0, 'acc_quotient': 1.0, 'acc_z0': 1.0}
+<(01)> {'a': 21, 'K_order': 6, 'bound': 1.0, 'acc_quotient': 1.0, 'acc_z0': 1.0}
+saved /home/claude/talq/results/e4_composition_bound.json
+[  300] loss -0.881 orbit 0.599 dist 0.0453 | H:1.000
+[  600] loss -1.165 orbit 0.611 dist 0.0416 | H:1.000
+<(0123)> {'a': 15, 'K_order': 6, 'bound': 0.25, 'acc_quotient': 0.99975, 'acc_z0': 1.0}
+<(0123)> {'a': 6, 'K_order': 4, 'bound': 0.25, 'acc_quotient': 0.99975, 'acc_z0': 1.0}
+<(0123)> {'a': 0, 'K_order': 2, 'bound': 0.25, 'acc_quotient': 0.99925, 'acc_z0': 1.0}
+<(0123)> {'a': 17, 'K_order': 12, 'bound': 0.5, 'acc_quotient': 0.99975, 'acc_z0': 1.0}
+<(0123)> {'a': 22, 'K_order': 4, 'bound': 0.5, 'acc_quotient': 0.9995, 'acc_z0': 1.0}
+<(0123)> {'a': 0, 'K_order': 4, 'bound': 0.5, 'acc_quotient': 0.9995, 'acc_z0': 1.0}
+<(0123)> {'a': 13, 'K_order': 4, 'bound': 1.0, 'acc_quotient': 1.0, 'acc_z0': 1.0}
+<(0123)> {'a': 15, 'K_order': 8, 'bound': 1.0, 'acc_quotient': 1.0, 'acc_z0': 1.0}
+<(0123)> {'a': 8, 'K_order': 4, 'bound': 1.0, 'acc_quotient': 1.0, 'acc_z0': 1.0}
+saved /home/claude/talq/results/e4_composition_bound.json

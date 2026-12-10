@@ -1,0 +1,209 @@
+styx.cs.ucsb.edu
+
+[1/3] Downloading all MP competing phases for Ag-Sn-Se ...
+  Querying competing subsystem Ag ...
+Querying Materials Project: Ag
+Retrieving SummaryDoc documents:   0%|          | 0/5 [00:00<?, ?it/s]Retrieving SummaryDoc documents: 100%|██████████| 5/5 [00:00<00:00, 190650.18it/s]
+Retrieved 5 materials for Ag
+  Querying competing subsystem Sn ...
+Querying Materials Project: Sn
+Retrieving SummaryDoc documents:   0%|          | 0/9 [00:00<?, ?it/s]Retrieving SummaryDoc documents: 100%|██████████| 9/9 [00:00<00:00, 349525.33it/s]
+Retrieved 9 materials for Sn
+  Querying competing subsystem Se ...
+Querying Materials Project: Se
+Retrieving SummaryDoc documents:   0%|          | 0/10 [00:00<?, ?it/s]Retrieving SummaryDoc documents: 100%|██████████| 10/10 [00:00<00:00, 361577.93it/s]
+Retrieved 10 materials for Se
+  Querying competing subsystem Ag-Sn ...
+Querying Materials Project: Ag-Sn
+Retrieving SummaryDoc documents:   0%|          | 0/3 [00:00<?, ?it/s]Retrieving SummaryDoc documents: 100%|██████████| 3/3 [00:00<00:00, 114390.11it/s]
+Retrieved 3 materials for Ag-Sn
+  Querying competing subsystem Ag-Se ...
+Querying Materials Project: Ag-Se
+Retrieving SummaryDoc documents:   0%|          | 0/14 [00:00<?, ?it/s]Retrieving SummaryDoc documents: 100%|██████████| 14/14 [00:00<00:00, 624683.57it/s]
+Retrieved 14 materials for Ag-Se
+  Querying competing subsystem Sn-Se ...
+Querying Materials Project: Sn-Se
+Retrieving SummaryDoc documents:   0%|          | 0/11 [00:00<?, ?it/s]Retrieving SummaryDoc documents: 100%|██████████| 11/11 [00:00<00:00, 555871.61it/s]
+Retrieved 11 materials for Sn-Se
+  Querying competing subsystem Ag-Sn-Se ...
+Querying Materials Project: Ag-Sn-Se
+Retrieving SummaryDoc documents:   0%|          | 0/3 [00:00<?, ?it/s]Retrieving SummaryDoc documents: 100%|██████████| 3/3 [00:00<00:00, 161319.38it/s]
+Retrieved 3 materials for Ag-Sn-Se
+Downloaded 55 unique structures across Ag-Sn-Se subsystems.
+
+Downloading substitution source structures ...
+Querying Materials Project: Ag-Sn-S
+Retrieving SummaryDoc documents:   0%|          | 0/4 [00:00<?, ?it/s]Retrieving SummaryDoc documents: 100%|██████████| 4/4 [00:00<00:00, 135300.13it/s]
+Retrieved 4 materials for Ag-Sn-S
+  Ag-Sn-S: 4 structures containing S
+Querying Materials Project: Cu-Sn-Se
+Retrieving SummaryDoc documents:   0%|          | 0/7 [00:00<?, ?it/s]Retrieving SummaryDoc documents: 100%|██████████| 7/7 [00:00<00:00, 358050.34it/s]
+Retrieved 7 materials for Cu-Sn-Se
+  Cu-Sn-Se: 7 structures containing Cu
+Querying Materials Project: Ag-Ge-Se
+Retrieving SummaryDoc documents:   0%|          | 0/2 [00:00<?, ?it/s]Retrieving SummaryDoc documents: 100%|██████████| 2/2 [00:00<00:00, 107546.26it/s]
+Retrieved 2 materials for Ag-Ge-Se
+  Ag-Ge-Se: 2 structures containing Ge
+
+Generating substituted candidate structures ...
+Substitutions:   0%|          | 0/13 [00:00<?, ?it/s]Substitutions:  62%|██████▏   | 8/13 [00:00<00:00, 69.77it/s]Substitutions: 100%|██████████| 13/13 [00:00<00:00, 67.64it/s]
+Generated 13 unique Ag-Sn-Se candidate structures.
+
+Loading CHGNet 0.3.0 ...
+CHGNet v0.3.0 initialized with 412,525 parameters
+CHGNet will run on cuda:0
+CHGNet will run on cuda:0
+Relaxing MP_competitors:   0%|          | 0/55 [00:00<?, ?it/s]Relaxing MP_competitors:   2%|▏         | 1/55 [00:01<01:00,  1.13s/it]Relaxing MP_competitors:   4%|▎         | 2/55 [00:02<00:54,  1.03s/it]Relaxing MP_competitors:   5%|▌         | 3/55 [00:02<00:40,  1.30it/s]Relaxing MP_competitors:   9%|▉         | 5/55 [00:02<00:20,  2.43it/s]Relaxing MP_competitors:  11%|█         | 6/55 [00:03<00:17,  2.87it/s]Relaxing MP_competitors:  13%|█▎        | 7/55 [00:03<00:18,  2.65it/s]Relaxing MP_competitors:  15%|█▍        | 8/55 [00:03<00:18,  2.48it/s]Relaxing MP_competitors:  16%|█▋        | 9/55 [00:04<00:18,  2.45it/s]Relaxing MP_competitors:  18%|█▊        | 10/55 [00:04<00:17,  2.56it/s]Relaxing MP_competitors:  20%|██        | 11/55 [00:06<00:38,  1.15it/s]Relaxing MP_competitors:  22%|██▏       | 12/55 [00:06<00:29,  1.46it/s]Relaxing MP_competitors:  24%|██▎       | 13/55 [00:07<00:21,  1.96it/s]Relaxing MP_competitors:  25%|██▌       | 14/55 [00:07<00:20,  1.98it/s]Relaxing MP_competitors:  27%|██▋       | 15/55 [00:08<00:30,  1.32it/s]Relaxing MP_competitors:  29%|██▉       | 16/55 [00:09<00:22,  1.70it/s]Relaxing MP_competitors:  31%|███       | 17/55 [00:10<00:30,  1.26it/s]Relaxing MP_competitors:  33%|███▎      | 18/55 [00:10<00:24,  1.53it/s]Relaxing MP_competitors:  36%|███▋      | 20/55 [00:14<00:43,  1.25s/it]Relaxing MP_competitors:  38%|███▊      | 21/55 [00:16<00:50,  1.49s/it]Relaxing MP_competitors:  40%|████      | 22/55 [00:21<01:20,  2.45s/it]Relaxing MP_competitors:  42%|████▏     | 23/55 [00:25<01:31,  2.86s/it]Relaxing MP_competitors:  44%|████▎     | 24/55 [00:30<01:43,  3.33s/it]Relaxing MP_competitors:  45%|████▌     | 25/55 [00:32<01:26,  2.88s/it]Relaxing MP_competitors:  47%|████▋     | 26/55 [00:32<01:02,  2.15s/it]Relaxing MP_competitors:  49%|████▉     | 27/55 [00:34<00:57,  2.05s/it]Relaxing MP_competitors:  51%|█████     | 28/55 [00:35<00:45,  1.68s/it]Relaxing MP_competitors:  53%|█████▎    | 29/55 [00:36<00:44,  1.72s/it]Relaxing MP_competitors:  55%|█████▍    | 30/55 [00:38<00:37,  1.52s/it]Relaxing MP_competitors:  56%|█████▋    | 31/55 [00:38<00:30,  1.28s/it]Relaxing MP_competitors:  58%|█████▊    | 32/55 [00:40<00:30,  1.31s/it]Relaxing MP_competitors:  60%|██████    | 33/55 [00:44<00:45,  2.09s/it]Structure graph_id=None has 2 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 2 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 2 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 2 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 2 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 2 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 2 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 2 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 2 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 2 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 2 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 2 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 2 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 2 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 2 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 2 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 2 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 2 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 2 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Structure graph_id=None has 1 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong
+Relaxing MP_competitors:  64%|██████▎   | 35/55 [01:01<01:42,  5.13s/it]Relaxing MP_competitors:  65%|██████▌   | 36/55 [01:02<01:16,  4.05s/it]Relaxing MP_competitors:  67%|██████▋   | 37/55 [01:03<00:59,  3.32s/it]Relaxing MP_competitors:  69%|██████▉   | 38/55 [01:04<00:46,  2.71s/it]Relaxing MP_competitors:  71%|███████   | 39/55 [01:04<00:31,  1.99s/it]Relaxing MP_competitors:  73%|███████▎  | 40/55 [01:04<00:22,  1.48s/it]Relaxing MP_competitors:  75%|███████▍  | 41/55 [01:07<00:25,  1.80s/it]Relaxing MP_competitors:  76%|███████▋  | 42/55 [01:07<00:18,  1.39s/it]Relaxing MP_competitors:  80%|████████  | 44/55 [01:09<00:13,  1.20s/it]Relaxing MP_competitors:  82%|████████▏ | 45/55 [01:10<00:10,  1.03s/it]Relaxing MP_competitors:  84%|████████▎ | 46/55 [01:10<00:07,  1.20it/s]Relaxing MP_competitors:  85%|████████▌ | 47/55 [01:11<00:06,  1.28it/s]Relaxing MP_competitors:  87%|████████▋ | 48/55 [01:12<00:07,  1.05s/it]Relaxing MP_competitors:  89%|████████▉ | 49/55 [01:14<00:06,  1.15s/it]Relaxing MP_competitors:  91%|█████████ | 50/55 [01:17<00:08,  1.63s/it]Relaxing MP_competitors:  93%|█████████▎| 51/55 [01:21<00:09,  2.34s/it]Relaxing MP_competitors:  95%|█████████▍| 52/55 [01:21<00:05,  1.72s/it]Relaxing MP_competitors:  96%|█████████▋| 53/55 [01:23<00:03,  1.94s/it]Relaxing MP_competitors:  98%|█████████▊| 54/55 [01:26<00:02,  2.05s/it]Relaxing MP_competitors: 100%|██████████| 55/55 [01:26<00:00,  1.65s/it]Relaxing MP_competitors: 100%|██████████| 55/55 [01:26<00:00,  1.58s/it]
+Relaxing substitution_candidates:   0%|          | 0/13 [00:00<?, ?it/s]Relaxing substitution_candidates:   8%|▊         | 1/13 [00:03<00:42,  3.57s/it]Relaxing substitution_candidates:  15%|█▌        | 2/13 [00:08<00:50,  4.59s/it]Relaxing substitution_candidates:  23%|██▎       | 3/13 [00:12<00:41,  4.15s/it]Relaxing substitution_candidates:  31%|███       | 4/13 [00:13<00:25,  2.87s/it]Relaxing substitution_candidates:  38%|███▊      | 5/13 [00:14<00:19,  2.38s/it]Relaxing substitution_candidates:  46%|████▌     | 6/13 [00:16<00:14,  2.04s/it]Relaxing substitution_candidates:  54%|█████▍    | 7/13 [00:18<00:12,  2.16s/it]Relaxing substitution_candidates:  62%|██████▏   | 8/13 [00:20<00:09,  1.89s/it]Relaxing substitution_candidates:  69%|██████▉   | 9/13 [00:21<00:06,  1.64s/it]Relaxing substitution_candidates:  77%|███████▋  | 10/13 [00:21<00:03,  1.24s/it]Relaxing substitution_candidates:  85%|████████▍ | 11/13 [00:22<00:02,  1.17s/it]Relaxing substitution_candidates:  92%|█████████▏| 12/13 [00:24<00:01,  1.47s/it]Relaxing substitution_candidates: 100%|██████████| 13/13 [00:27<00:00,  1.83s/it]Relaxing substitution_candidates: 100%|██████████| 13/13 [00:27<00:00,  2.10s/it]
+
+Candidates <= 50 meV/atom from CHGNet hull: 5
+
+[3/3] Surveying MP theoretical/stable flags in focus ternary systems ...
+MP focus systems:   0%|          | 0/12 [00:00<?, ?it/s]Querying Materials Project: Ag-Ge-Se
+
+Retrieving SummaryDoc documents:   0%|          | 0/2 [00:00<?, ?it/s][ARetrieving SummaryDoc documents: 100%|██████████| 2/2 [00:00<00:00, 85598.04it/s]
+MP focus systems:   8%|▊         | 1/12 [00:01<00:13,  1.24s/it]Retrieved 2 materials for Ag-Ge-Se
+Querying Materials Project: Ag-Ge-Te
+
+Retrieving SummaryDoc documents:   0%|          | 0/4 [00:00<?, ?it/s][ARetrieving SummaryDoc documents: 100%|██████████| 4/4 [00:00<00:00, 204600.20it/s]
+MP focus systems:  17%|█▋        | 2/12 [00:02<00:11,  1.10s/it]Retrieved 4 materials for Ag-Ge-Te
+Querying Materials Project: Ag-Sn-Se
+
+Retrieving SummaryDoc documents:   0%|          | 0/3 [00:00<?, ?it/s][ARetrieving SummaryDoc documents: 100%|██████████| 3/3 [00:00<00:00, 149796.57it/s]
+MP focus systems:  25%|██▌       | 3/12 [00:03<00:09,  1.06s/it]Retrieved 3 materials for Ag-Sn-Se
+Querying Materials Project: Ag-Sn-Te
+
+Retrieving SummaryDoc documents:   0%|          | 0/1 [00:00<?, ?it/s][ARetrieving SummaryDoc documents: 100%|██████████| 1/1 [00:00<00:00, 47127.01it/s]
+MP focus systems:  33%|███▎      | 4/12 [00:04<00:08,  1.03s/it]MP focus systems:  42%|████▏     | 5/12 [00:05<00:07,  1.02s/it]MP focus systems:  50%|█████     | 6/12 [00:06<00:06,  1.01s/it]Retrieved 1 materials for Ag-Sn-Te
+Querying Materials Project: Ag-Pb-Se
+Retrieved 0 materials for Ag-Pb-Se
+Querying Materials Project: Ag-Pb-Te
+Retrieved 0 materials for Ag-Pb-Te
+Querying Materials Project: Cu-Ge-Se
+
+Retrieving SummaryDoc documents:   0%|          | 0/6 [00:00<?, ?it/s][ARetrieving SummaryDoc documents: 100%|██████████| 6/6 [00:00<00:00, 292625.86it/s]
+MP focus systems:  58%|█████▊    | 7/12 [00:07<00:05,  1.01s/it]Retrieved 6 materials for Cu-Ge-Se
+Querying Materials Project: Cu-Ge-Te
+
+Retrieving SummaryDoc documents:   0%|          | 0/4 [00:00<?, ?it/s][ARetrieving SummaryDoc documents: 100%|██████████| 4/4 [00:00<00:00, 207126.12it/s]
+MP focus systems:  67%|██████▋   | 8/12 [00:08<00:04,  1.00s/it]Retrieved 4 materials for Cu-Ge-Te
+Querying Materials Project: Cu-Sn-Se
+
+Retrieving SummaryDoc documents:   0%|          | 0/7 [00:00<?, ?it/s][ARetrieving SummaryDoc documents: 100%|██████████| 7/7 [00:00<00:00, 358050.34it/s]
+MP focus systems:  75%|███████▌  | 9/12 [00:09<00:03,  1.00s/it]Retrieved 7 materials for Cu-Sn-Se
+Querying Materials Project: Cu-Sn-Te
+
+Retrieving SummaryDoc documents:   0%|          | 0/4 [00:00<?, ?it/s][ARetrieving SummaryDoc documents: 100%|██████████| 4/4 [00:00<00:00, 207126.12it/s]
+MP focus systems:  83%|████████▎ | 10/12 [00:10<00:02,  1.01s/it]MP focus systems:  92%|█████████▏| 11/12 [00:11<00:01,  1.00s/it]MP focus systems: 100%|██████████| 12/12 [00:12<00:00,  1.00s/it]MP focus systems: 100%|██████████| 12/12 [00:12<00:00,  1.02s/it]
+Retrieved 4 materials for Cu-Sn-Te
+Querying Materials Project: Cu-Pb-Se
+Retrieved 0 materials for Cu-Pb-Se
+Querying Materials Project: Cu-Pb-Te
+Retrieved 0 materials for Cu-Pb-Te
+
+MP focus-system summary:
+{
+  "focus_ternary_systems": [
+    "Ag-Ge-Se",
+    "Ag-Ge-Te",
+    "Ag-Sn-Se",
+    "Ag-Sn-Te",
+    "Ag-Pb-Se",
+    "Ag-Pb-Te",
+    "Cu-Ge-Se",
+    "Cu-Ge-Te",
+    "Cu-Sn-Se",
+    "Cu-Sn-Te",
+    "Cu-Pb-Se",
+    "Cu-Pb-Te"
+  ],
+  "n_ternary_entries": 31,
+  "n_stable_entries_le_1meV_atom": 9,
+  "n_stable_with_known_theoretical_flag": 9,
+  "n_stable_marked_theoretical": 3,
+  "percent_stable_marked_theoretical": 33.333333333333336,
+  "interpretation": "MP theoretical=True is used as a database proxy for currently hypothetical/not reported synthesized; it is not proof of global absence of experimental synthesis."
+}
+
+Finished. Results saved in: /home/calliesardina/materials/Ag_Sn_Se_Analysis/Discovery_Experiments

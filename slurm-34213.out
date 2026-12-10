@@ -1,0 +1,115 @@
+styx.cs.ucsb.edu
+Reading CIFs from /home/calliesardina/materials/Ag_Sn_Se_Analysis/Discovery_Experiments/relaxed_cifs (68 files, 68 usable)
+68 structures; building description variants ...
+
+Evaluating Quotient encoder (reference) ...
+{
+  "model": "Quotient encoder (reference)",
+  "structures_evaluated": 68,
+  "final_layer": "readout",
+  "max_final_defect_over_description_changes": 1.1945556080046943e-20,
+  "worst_description_change": "origin shift",
+  "description_noise_rel": 4.853422694861175e-10,
+  "min_distance_between_distinct_crystals_rel": 0.0027587375919139083,
+  "distinct_pairs_within_description_noise": 0,
+  "distinct_pairs_total": 2265,
+  "mirror_change_chiral_min": 0.0012705307684727615,
+  "mirror_change_chiral_max": 0.35167960756523503,
+  "mirror_change_achiral_max": 5.066807192147897e-13,
+  "nodes_match_full_group_orbits": 0.7647058823529411,
+  "nodes_match_proper_subgroup_orbits": 0.9852941176470589
+}
+
+Evaluating File-level features (baseline) ...
+{
+  "model": "File-level features (baseline)",
+  "structures_evaluated": 68,
+  "final_layer": "file features",
+  "max_final_defect_over_description_changes": 1.84064969316232,
+  "worst_description_change": "supercell",
+  "description_noise_rel": 9.588161655522956,
+  "min_distance_between_distinct_crystals_rel": 0.0001866088519473635,
+  "distinct_pairs_within_description_noise": 2265,
+  "distinct_pairs_total": 2265,
+  "mirror_change_chiral_min": 0.01526551741629281,
+  "mirror_change_chiral_max": 0.5495586269865411,
+  "mirror_change_achiral_max": 0.48849655732136993
+}
+CHGNet v0.3.0 initialized with 412,525 parameters
+CHGNet will run on cuda:0
+
+Evaluating CHGNet ...
+{
+  "model": "CHGNet",
+  "structures_evaluated": 68,
+  "final_layer": "crystal_fea (model readout)",
+  "max_final_defect_over_description_changes": 1.601308822631836,
+  "worst_description_change": "supercell",
+  "description_noise_rel": 7.903064250946045,
+  "min_distance_between_distinct_crystals_rel": 0.0009497352875769138,
+  "distinct_pairs_within_description_noise": 2265,
+  "distinct_pairs_total": 2265,
+  "mirror_change_chiral_min": 5.496443833408193e-08,
+  "mirror_change_chiral_max": 1.5744061556688393e-06,
+  "mirror_change_achiral_max": 5.996397248964058e-06,
+  "nodes_match_full_group_orbits": 1.0,
+  "nodes_match_proper_subgroup_orbits": 0.75
+}
+[32m2026-12-01 13:28:44.860 -08:00[0m | [1mINFO    [0m | [36mmattersim.forcefield.potential[0m:[36mfrom_checkpoint[0m:[36m887[0m - [1mLoading the pre-trained mattersim-v1.0.0-5M.pth model[0m
+/home/calliesardina/miniconda3/envs/ag_sn_se/lib/python3.11/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+
+Evaluating MatterSim ...
+  13 forward passes failed; see failures.csv
+{
+  "model": "MatterSim",
+  "structures_evaluated": 55,
+  "final_layer": "model.graph_conv.3",
+  "max_final_defect_over_description_changes": 2.462035783579175e-11,
+  "worst_description_change": "rotation",
+  "description_noise_rel": 2.0330418919911608e-05,
+  "min_distance_between_distinct_crystals_rel": 0.003128453390672803,
+  "distinct_pairs_within_description_noise": 0,
+  "distinct_pairs_total": 1475,
+  "mirror_change_chiral_min": 2.8321653644525213e-07,
+  "mirror_change_chiral_max": 1.0967474736389704e-05,
+  "mirror_change_achiral_max": 6.654347089352086e-06,
+  "nodes_match_full_group_orbits": 1.0,
+  "nodes_match_proper_subgroup_orbits": 0.6909090909090909
+}
+number of parameters: 25.36M
+number of parameters: 25.36M
+
+Evaluating CrystaLLM (symmetrized CIF, mean pooling) ...
+{
+  "model": "CrystaLLM (symmetrized CIF, mean pooling)",
+  "structures_evaluated": 68,
+  "final_layer": "block 7",
+  "max_final_defect_over_description_changes": 0.044671088457107544,
+  "worst_description_change": "all combined",
+  "description_noise_rel": 0.9036239385604858,
+  "min_distance_between_distinct_crystals_rel": 0.08802580088376999,
+  "distinct_pairs_within_description_noise": 1015,
+  "distinct_pairs_total": 2265,
+  "mirror_change_chiral_min": 0.09565453976392746,
+  "mirror_change_chiral_max": 0.6564866304397583,
+  "mirror_change_achiral_max": 0.3975680470466614
+}
+
+Evaluating CrystaLLM (raw CIF, mean pooling) ...
+{
+  "model": "CrystaLLM (raw CIF, mean pooling)",
+  "structures_evaluated": 68,
+  "final_layer": "block 7",
+  "max_final_defect_over_description_changes": 3.181577205657959,
+  "worst_description_change": "all combined",
+  "description_noise_rel": 3.771733045578003,
+  "min_distance_between_distinct_crystals_rel": 0.16430234909057617,
+  "distinct_pairs_within_description_noise": 2265,
+  "distinct_pairs_total": 2265,
+  "mirror_change_chiral_min": 0.21096259355545044,
+  "mirror_change_chiral_max": 0.7195127010345459,
+  "mirror_change_achiral_max": 0.6410127282142639
+}
+
+Wrote model_symmetry_results/summary_all_models.csv and model_symmetry_results/layerwise_defect.png

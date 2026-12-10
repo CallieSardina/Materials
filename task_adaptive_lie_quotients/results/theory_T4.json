@@ -1,0 +1,65 @@
+[
+  {
+    "H": "<(01)>",
+    "selected_correct": true,
+    "K_order": 6,
+    "bound": 1.0,
+    "acc": 0.9993333333333333
+  },
+  {
+    "H": "<(01)>",
+    "selected_correct": true,
+    "K_order": 4,
+    "bound": 0.5,
+    "acc": 0.5136666666666667
+  },
+  {
+    "H": "<(0123)>",
+    "selected_correct": true,
+    "K_order": 8,
+    "bound": 0.5,
+    "acc": 0.49633333333333335
+  },
+  {
+    "H": "<(0123)>",
+    "selected_correct": true,
+    "K_order": 3,
+    "bound": 0.25,
+    "acc": 0.24266666666666667
+  },
+  {
+    "H": "<(0123)>",
+    "selected_correct": true,
+    "K_order": 8,
+    "bound": 1.0,
+    "acc": 0.999
+  },
+  {
+    "H": "S3",
+    "selected_correct": true,
+    "K_order": 12,
+    "bound": 0.5,
+    "acc": 0.502
+  },
+  {
+    "H": "S3",
+    "selected_correct": true,
+    "K_order": 4,
+    "bound": 0.1667,
+    "acc": 0.16133333333333333
+  },
+  {
+    "H": "S3",
+    "selected_correct": true,
+    "K_order": 6,
+    "bound": 0.3333,
+    "acc": 0.348
+  },
+  {
+    "H": "S3",
+    "selected_correct": true,
+    "K_order": 6,
+    "bound": 1.0,
+    "acc": 0.9933333333333333
+  }
+]

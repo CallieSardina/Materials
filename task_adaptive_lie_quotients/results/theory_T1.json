@@ -1,0 +1,2714 @@
+{
+  "tasks": [
+    {
+      "name": "coset_o1nc",
+      "order": 1,
+      "normal": true,
+      "generators": []
+    },
+    {
+      "name": "coset_o2c",
+      "order": 2,
+      "normal": false,
+      "generators": [
+        "t"
+      ]
+    },
+    {
+      "name": "coset_o3c",
+      "order": 3,
+      "normal": false,
+      "generators": [
+        "ctct"
+      ]
+    },
+    {
+      "name": "coset_o4",
+      "order": 4,
+      "normal": false,
+      "generators": [
+        "t",
+        "cctcc"
+      ]
+    },
+    {
+      "name": "coset_o4c",
+      "order": 4,
+      "normal": false,
+      "generators": [
+        "c"
+      ]
+    },
+    {
+      "name": "coset_o4n",
+      "order": 4,
+      "normal": true,
+      "generators": [
+        "tcct",
+        "cc"
+      ]
+    },
+    {
+      "name": "coset_o6",
+      "order": 6,
+      "normal": false,
+      "generators": [
+        "cctc",
+        "t"
+      ]
+    },
+    {
+      "name": "coset_o8",
+      "order": 8,
+      "normal": false,
+      "generators": [
+        "cct",
+        "t"
+      ]
+    },
+    {
+      "name": "coset_o12n",
+      "order": 12,
+      "normal": true,
+      "generators": [
+        "ct",
+        "tc"
+      ]
+    },
+    {
+      "name": "composition",
+      "order": 4,
+      "normal": false,
+      "generators": [
+        "ctc"
+      ]
+    },
+    {
+      "name": "sign",
+      "order": 12,
+      "normal": true,
+      "generators": [
+        "ct",
+        "tc"
+      ]
+    },
+    {
+      "name": "nuisance",
+      "order": 24,
+      "normal": true,
+      "generators": [
+        "c",
+        "tct"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 0,
+      "task": "coset_o1nc",
+      "true_order": 1,
+      "selected_order": 1,
+      "correct": true,
+      "score": 0.8213333333333334,
+      "selected": {
+        "order": 1,
+        "normal": true,
+        "generators": []
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 0,
+      "task": "coset_o2c",
+      "true_order": 2,
+      "selected_order": 2,
+      "correct": true,
+      "score": 0.7046666666666667,
+      "selected": {
+        "order": 2,
+        "normal": false,
+        "generators": [
+          "t"
+        ]
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 0,
+      "task": "coset_o3c",
+      "true_order": 3,
+      "selected_order": 3,
+      "correct": true,
+      "score": 0.688,
+      "selected": {
+        "order": 3,
+        "normal": false,
+        "generators": [
+          "ctct"
+        ]
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 0,
+      "task": "coset_o4",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.626,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "t",
+          "cctcc"
+        ]
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 0,
+      "task": "coset_o4c",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.6426666666666667,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "c"
+        ]
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 0,
+      "task": "coset_o4n",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.646,
+      "selected": {
+        "order": 4,
+        "normal": true,
+        "generators": [
+          "tcct",
+          "cc"
+        ]
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 0,
+      "task": "coset_o6",
+      "true_order": 6,
+      "selected_order": 6,
+      "correct": true,
+      "score": 0.6446666666666667,
+      "selected": {
+        "order": 6,
+        "normal": false,
+        "generators": [
+          "tcctct",
+          "t"
+        ]
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 0,
+      "task": "coset_o8",
+      "true_order": 8,
+      "selected_order": 8,
+      "correct": true,
+      "score": 0.664,
+      "selected": {
+        "order": 8,
+        "normal": false,
+        "generators": [
+          "cct",
+          "t"
+        ]
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 0,
+      "task": "coset_o12n",
+      "true_order": 12,
+      "selected_order": 12,
+      "correct": true,
+      "score": 0.7666666666666667,
+      "selected": {
+        "order": 12,
+        "normal": true,
+        "generators": [
+          "ct",
+          "tc"
+        ]
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 0,
+      "task": "composition",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.6533333333333333,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "ctc"
+        ]
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 0,
+      "task": "sign",
+      "true_order": 12,
+      "selected_order": 12,
+      "correct": true,
+      "score": 0.7666666666666667,
+      "selected": {
+        "order": 12,
+        "normal": true,
+        "generators": [
+          "ct",
+          "tc"
+        ]
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 0,
+      "task": "nuisance",
+      "true_order": 24,
+      "selected_order": 24,
+      "correct": true,
+      "score": 0.9999959626092134,
+      "selected": {
+        "order": 24,
+        "normal": true,
+        "generators": [
+          "c",
+          "tct"
+        ]
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 1,
+      "task": "coset_o1nc",
+      "true_order": 1,
+      "selected_order": 1,
+      "correct": true,
+      "score": 0.8433333333333334,
+      "selected": {
+        "order": 1,
+        "normal": true,
+        "generators": []
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 1,
+      "task": "coset_o2c",
+      "true_order": 2,
+      "selected_order": 2,
+      "correct": true,
+      "score": 0.7033333333333334,
+      "selected": {
+        "order": 2,
+        "normal": false,
+        "generators": [
+          "t"
+        ]
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 1,
+      "task": "coset_o3c",
+      "true_order": 3,
+      "selected_order": 3,
+      "correct": true,
+      "score": 0.6726666666666666,
+      "selected": {
+        "order": 3,
+        "normal": false,
+        "generators": [
+          "ctct"
+        ]
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 1,
+      "task": "coset_o4",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.644,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "t",
+          "cctcc"
+        ]
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 1,
+      "task": "coset_o4c",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.6446666666666667,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "c"
+        ]
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 1,
+      "task": "coset_o4n",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.6406666666666667,
+      "selected": {
+        "order": 4,
+        "normal": true,
+        "generators": [
+          "tcct",
+          "cc"
+        ]
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 1,
+      "task": "coset_o6",
+      "true_order": 6,
+      "selected_order": 6,
+      "correct": true,
+      "score": 0.6573333333333333,
+      "selected": {
+        "order": 6,
+        "normal": false,
+        "generators": [
+          "tcctct",
+          "t"
+        ]
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 1,
+      "task": "coset_o8",
+      "true_order": 8,
+      "selected_order": 8,
+      "correct": true,
+      "score": 0.6793333333333333,
+      "selected": {
+        "order": 8,
+        "normal": false,
+        "generators": [
+          "cct",
+          "t"
+        ]
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 1,
+      "task": "coset_o12n",
+      "true_order": 12,
+      "selected_order": 12,
+      "correct": true,
+      "score": 0.74,
+      "selected": {
+        "order": 12,
+        "normal": true,
+        "generators": [
+          "ct",
+          "tc"
+        ]
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 1,
+      "task": "composition",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.6566666666666666,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "ctc"
+        ]
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 1,
+      "task": "sign",
+      "true_order": 12,
+      "selected_order": 12,
+      "correct": true,
+      "score": 0.74,
+      "selected": {
+        "order": 12,
+        "normal": true,
+        "generators": [
+          "ct",
+          "tc"
+        ]
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 1,
+      "task": "nuisance",
+      "true_order": 24,
+      "selected_order": 24,
+      "correct": true,
+      "score": 0.9999959592986721,
+      "selected": {
+        "order": 24,
+        "normal": true,
+        "generators": [
+          "c",
+          "tct"
+        ]
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 2,
+      "task": "coset_o1nc",
+      "true_order": 1,
+      "selected_order": 1,
+      "correct": true,
+      "score": 0.8246666666666667,
+      "selected": {
+        "order": 1,
+        "normal": true,
+        "generators": []
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 2,
+      "task": "coset_o2c",
+      "true_order": 2,
+      "selected_order": 2,
+      "correct": true,
+      "score": 0.726,
+      "selected": {
+        "order": 2,
+        "normal": false,
+        "generators": [
+          "t"
+        ]
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 2,
+      "task": "coset_o3c",
+      "true_order": 3,
+      "selected_order": 3,
+      "correct": true,
+      "score": 0.666,
+      "selected": {
+        "order": 3,
+        "normal": false,
+        "generators": [
+          "ctct"
+        ]
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 2,
+      "task": "coset_o4",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.6866666666666666,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "t",
+          "cctcc"
+        ]
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 2,
+      "task": "coset_o4c",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.646,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "c"
+        ]
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 2,
+      "task": "coset_o4n",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.676,
+      "selected": {
+        "order": 4,
+        "normal": true,
+        "generators": [
+          "tcct",
+          "cc"
+        ]
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 2,
+      "task": "coset_o6",
+      "true_order": 6,
+      "selected_order": 6,
+      "correct": true,
+      "score": 0.6713333333333333,
+      "selected": {
+        "order": 6,
+        "normal": false,
+        "generators": [
+          "tcctct",
+          "t"
+        ]
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 2,
+      "task": "coset_o8",
+      "true_order": 8,
+      "selected_order": 8,
+      "correct": true,
+      "score": 0.7113333333333334,
+      "selected": {
+        "order": 8,
+        "normal": false,
+        "generators": [
+          "cct",
+          "t"
+        ]
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 2,
+      "task": "coset_o12n",
+      "true_order": 12,
+      "selected_order": 12,
+      "correct": true,
+      "score": 0.7653333333333333,
+      "selected": {
+        "order": 12,
+        "normal": true,
+        "generators": [
+          "ct",
+          "tc"
+        ]
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 2,
+      "task": "composition",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.6326666666666667,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "ctc"
+        ]
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 2,
+      "task": "sign",
+      "true_order": 12,
+      "selected_order": 12,
+      "correct": true,
+      "score": 0.7653333333333333,
+      "selected": {
+        "order": 12,
+        "normal": true,
+        "generators": [
+          "ct",
+          "tc"
+        ]
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 500,
+      "seed": 2,
+      "task": "nuisance",
+      "true_order": 24,
+      "selected_order": 24,
+      "correct": true,
+      "score": 0.9999960105167024,
+      "selected": {
+        "order": 24,
+        "normal": true,
+        "generators": [
+          "c",
+          "tct"
+        ]
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 0,
+      "task": "coset_o1nc",
+      "true_order": 1,
+      "selected_order": 1,
+      "correct": true,
+      "score": 0.8793333333333333,
+      "selected": {
+        "order": 1,
+        "normal": true,
+        "generators": []
+      },
+      "soft_correct": true,
+      "soft_agrees": true,
+      "soft_pi_max": 1.0
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 0,
+      "task": "coset_o2c",
+      "true_order": 2,
+      "selected_order": 2,
+      "correct": true,
+      "score": 0.7373333333333333,
+      "selected": {
+        "order": 2,
+        "normal": false,
+        "generators": [
+          "t"
+        ]
+      },
+      "soft_correct": true,
+      "soft_agrees": true,
+      "soft_pi_max": 1.0
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 0,
+      "task": "coset_o3c",
+      "true_order": 3,
+      "selected_order": 3,
+      "correct": true,
+      "score": 0.706,
+      "selected": {
+        "order": 3,
+        "normal": false,
+        "generators": [
+          "ctct"
+        ]
+      },
+      "soft_correct": true,
+      "soft_agrees": true,
+      "soft_pi_max": 1.0
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 0,
+      "task": "coset_o4",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.6606666666666666,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "t",
+          "cctcc"
+        ]
+      },
+      "soft_correct": true,
+      "soft_agrees": true,
+      "soft_pi_max": 1.0
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 0,
+      "task": "coset_o4c",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.644,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "c"
+        ]
+      },
+      "soft_correct": true,
+      "soft_agrees": true,
+      "soft_pi_max": 1.0
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 0,
+      "task": "coset_o4n",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.6506666666666666,
+      "selected": {
+        "order": 4,
+        "normal": true,
+        "generators": [
+          "tcct",
+          "cc"
+        ]
+      },
+      "soft_correct": true,
+      "soft_agrees": true,
+      "soft_pi_max": 1.0
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 0,
+      "task": "coset_o6",
+      "true_order": 6,
+      "selected_order": 6,
+      "correct": true,
+      "score": 0.6606666666666666,
+      "selected": {
+        "order": 6,
+        "normal": false,
+        "generators": [
+          "tcctct",
+          "t"
+        ]
+      },
+      "soft_correct": true,
+      "soft_agrees": true,
+      "soft_pi_max": 1.0
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 0,
+      "task": "coset_o8",
+      "true_order": 8,
+      "selected_order": 8,
+      "correct": true,
+      "score": 0.6753333333333333,
+      "selected": {
+        "order": 8,
+        "normal": false,
+        "generators": [
+          "cct",
+          "t"
+        ]
+      },
+      "soft_correct": true,
+      "soft_agrees": true,
+      "soft_pi_max": 1.0
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 0,
+      "task": "coset_o12n",
+      "true_order": 12,
+      "selected_order": 12,
+      "correct": true,
+      "score": 0.7633333333333333,
+      "selected": {
+        "order": 12,
+        "normal": true,
+        "generators": [
+          "ct",
+          "tc"
+        ]
+      },
+      "soft_correct": true,
+      "soft_agrees": true,
+      "soft_pi_max": 1.0
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 0,
+      "task": "composition",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.6573333333333333,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "ctc"
+        ]
+      },
+      "soft_correct": true,
+      "soft_agrees": true,
+      "soft_pi_max": 1.0
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 0,
+      "task": "sign",
+      "true_order": 12,
+      "selected_order": 12,
+      "correct": true,
+      "score": 0.7633333333333333,
+      "selected": {
+        "order": 12,
+        "normal": true,
+        "generators": [
+          "ct",
+          "tc"
+        ]
+      },
+      "soft_correct": true,
+      "soft_agrees": true,
+      "soft_pi_max": 1.0
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 0,
+      "task": "nuisance",
+      "true_order": 24,
+      "selected_order": 24,
+      "correct": true,
+      "score": 0.9999998886819852,
+      "selected": {
+        "order": 24,
+        "normal": true,
+        "generators": [
+          "c",
+          "tct"
+        ]
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 1,
+      "task": "coset_o1nc",
+      "true_order": 1,
+      "selected_order": 1,
+      "correct": true,
+      "score": 0.8833333333333333,
+      "selected": {
+        "order": 1,
+        "normal": true,
+        "generators": []
+      },
+      "soft_correct": true,
+      "soft_agrees": true,
+      "soft_pi_max": 1.0
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 1,
+      "task": "coset_o2c",
+      "true_order": 2,
+      "selected_order": 2,
+      "correct": true,
+      "score": 0.7346666666666667,
+      "selected": {
+        "order": 2,
+        "normal": false,
+        "generators": [
+          "t"
+        ]
+      },
+      "soft_correct": true,
+      "soft_agrees": true,
+      "soft_pi_max": 1.0
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 1,
+      "task": "coset_o3c",
+      "true_order": 3,
+      "selected_order": 3,
+      "correct": true,
+      "score": 0.692,
+      "selected": {
+        "order": 3,
+        "normal": false,
+        "generators": [
+          "ctct"
+        ]
+      },
+      "soft_correct": true,
+      "soft_agrees": true,
+      "soft_pi_max": 1.0
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 1,
+      "task": "coset_o4",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.646,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "t",
+          "cctcc"
+        ]
+      },
+      "soft_correct": true,
+      "soft_agrees": true,
+      "soft_pi_max": 1.0
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 1,
+      "task": "coset_o4c",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.6573333333333333,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "c"
+        ]
+      },
+      "soft_correct": true,
+      "soft_agrees": true,
+      "soft_pi_max": 1.0
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 1,
+      "task": "coset_o4n",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.6586666666666666,
+      "selected": {
+        "order": 4,
+        "normal": true,
+        "generators": [
+          "tcct",
+          "cc"
+        ]
+      },
+      "soft_correct": true,
+      "soft_agrees": true,
+      "soft_pi_max": 1.0
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 1,
+      "task": "coset_o6",
+      "true_order": 6,
+      "selected_order": 6,
+      "correct": true,
+      "score": 0.6646666666666666,
+      "selected": {
+        "order": 6,
+        "normal": false,
+        "generators": [
+          "tcctct",
+          "t"
+        ]
+      },
+      "soft_correct": true,
+      "soft_agrees": true,
+      "soft_pi_max": 1.0
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 1,
+      "task": "coset_o8",
+      "true_order": 8,
+      "selected_order": 8,
+      "correct": true,
+      "score": 0.68,
+      "selected": {
+        "order": 8,
+        "normal": false,
+        "generators": [
+          "cct",
+          "t"
+        ]
+      },
+      "soft_correct": true,
+      "soft_agrees": true,
+      "soft_pi_max": 1.0
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 1,
+      "task": "coset_o12n",
+      "true_order": 12,
+      "selected_order": 12,
+      "correct": true,
+      "score": 0.7386666666666667,
+      "selected": {
+        "order": 12,
+        "normal": true,
+        "generators": [
+          "ct",
+          "tc"
+        ]
+      },
+      "soft_correct": true,
+      "soft_agrees": true,
+      "soft_pi_max": 1.0
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 1,
+      "task": "composition",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.6653333333333333,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "ctc"
+        ]
+      },
+      "soft_correct": true,
+      "soft_agrees": true,
+      "soft_pi_max": 1.0
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 1,
+      "task": "sign",
+      "true_order": 12,
+      "selected_order": 12,
+      "correct": true,
+      "score": 0.7386666666666667,
+      "selected": {
+        "order": 12,
+        "normal": true,
+        "generators": [
+          "ct",
+          "tc"
+        ]
+      },
+      "soft_correct": true,
+      "soft_agrees": true,
+      "soft_pi_max": 1.0
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 1,
+      "task": "nuisance",
+      "true_order": 24,
+      "selected_order": 24,
+      "correct": true,
+      "score": 0.9999998888322899,
+      "selected": {
+        "order": 24,
+        "normal": true,
+        "generators": [
+          "c",
+          "tct"
+        ]
+      }
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 2,
+      "task": "coset_o1nc",
+      "true_order": 1,
+      "selected_order": 1,
+      "correct": true,
+      "score": 0.892,
+      "selected": {
+        "order": 1,
+        "normal": true,
+        "generators": []
+      },
+      "soft_correct": true,
+      "soft_agrees": true,
+      "soft_pi_max": 1.0
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 2,
+      "task": "coset_o2c",
+      "true_order": 2,
+      "selected_order": 2,
+      "correct": true,
+      "score": 0.7653333333333333,
+      "selected": {
+        "order": 2,
+        "normal": false,
+        "generators": [
+          "t"
+        ]
+      },
+      "soft_correct": true,
+      "soft_agrees": true,
+      "soft_pi_max": 1.0
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 2,
+      "task": "coset_o3c",
+      "true_order": 3,
+      "selected_order": 3,
+      "correct": true,
+      "score": 0.6893333333333334,
+      "selected": {
+        "order": 3,
+        "normal": false,
+        "generators": [
+          "ctct"
+        ]
+      },
+      "soft_correct": true,
+      "soft_agrees": true,
+      "soft_pi_max": 1.0
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 2,
+      "task": "coset_o4",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.692,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "t",
+          "cctcc"
+        ]
+      },
+      "soft_correct": true,
+      "soft_agrees": true,
+      "soft_pi_max": 1.0
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 2,
+      "task": "coset_o4c",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.6646666666666666,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "c"
+        ]
+      },
+      "soft_correct": true,
+      "soft_agrees": true,
+      "soft_pi_max": 1.0
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 2,
+      "task": "coset_o4n",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.684,
+      "selected": {
+        "order": 4,
+        "normal": true,
+        "generators": [
+          "tcct",
+          "cc"
+        ]
+      },
+      "soft_correct": true,
+      "soft_agrees": true,
+      "soft_pi_max": 1.0
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 2,
+      "task": "coset_o6",
+      "true_order": 6,
+      "selected_order": 6,
+      "correct": true,
+      "score": 0.676,
+      "selected": {
+        "order": 6,
+        "normal": false,
+        "generators": [
+          "tcctct",
+          "t"
+        ]
+      },
+      "soft_correct": true,
+      "soft_agrees": true,
+      "soft_pi_max": 1.0
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 2,
+      "task": "coset_o8",
+      "true_order": 8,
+      "selected_order": 8,
+      "correct": true,
+      "score": 0.7113333333333334,
+      "selected": {
+        "order": 8,
+        "normal": false,
+        "generators": [
+          "cct",
+          "t"
+        ]
+      },
+      "soft_correct": true,
+      "soft_agrees": true,
+      "soft_pi_max": 1.0
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 2,
+      "task": "coset_o12n",
+      "true_order": 12,
+      "selected_order": 12,
+      "correct": true,
+      "score": 0.7653333333333333,
+      "selected": {
+        "order": 12,
+        "normal": true,
+        "generators": [
+          "ct",
+          "tc"
+        ]
+      },
+      "soft_correct": true,
+      "soft_agrees": true,
+      "soft_pi_max": 1.0
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 2,
+      "task": "composition",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.6593333333333333,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "ctc"
+        ]
+      },
+      "soft_correct": true,
+      "soft_agrees": true,
+      "soft_pi_max": 1.0
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 2,
+      "task": "sign",
+      "true_order": 12,
+      "selected_order": 12,
+      "correct": true,
+      "score": 0.7653333333333333,
+      "selected": {
+        "order": 12,
+        "normal": true,
+        "generators": [
+          "ct",
+          "tc"
+        ]
+      },
+      "soft_correct": true,
+      "soft_agrees": true,
+      "soft_pi_max": 1.0
+    },
+    {
+      "noise": 0.3,
+      "n": 3000,
+      "seed": 2,
+      "task": "nuisance",
+      "true_order": 24,
+      "selected_order": 24,
+      "correct": true,
+      "score": 0.9999998885796711,
+      "selected": {
+        "order": 24,
+        "normal": true,
+        "generators": [
+          "c",
+          "tct"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 0,
+      "task": "coset_o1nc",
+      "true_order": 1,
+      "selected_order": 1,
+      "correct": true,
+      "score": 0.17133333333333334,
+      "selected": {
+        "order": 1,
+        "normal": true,
+        "generators": []
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 0,
+      "task": "coset_o2c",
+      "true_order": 2,
+      "selected_order": 2,
+      "correct": true,
+      "score": 0.22266666666666668,
+      "selected": {
+        "order": 2,
+        "normal": false,
+        "generators": [
+          "t"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 0,
+      "task": "coset_o3c",
+      "true_order": 3,
+      "selected_order": 3,
+      "correct": true,
+      "score": 0.272,
+      "selected": {
+        "order": 3,
+        "normal": false,
+        "generators": [
+          "ctct"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 0,
+      "task": "coset_o4",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.2866666666666667,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "t",
+          "cctcc"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 0,
+      "task": "coset_o4c",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.2866666666666667,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "c"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 0,
+      "task": "coset_o4n",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.302,
+      "selected": {
+        "order": 4,
+        "normal": true,
+        "generators": [
+          "tcct",
+          "cc"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 0,
+      "task": "coset_o6",
+      "true_order": 6,
+      "selected_order": 6,
+      "correct": true,
+      "score": 0.37933333333333336,
+      "selected": {
+        "order": 6,
+        "normal": false,
+        "generators": [
+          "tcctct",
+          "t"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 0,
+      "task": "coset_o8",
+      "true_order": 8,
+      "selected_order": 8,
+      "correct": true,
+      "score": 0.442,
+      "selected": {
+        "order": 8,
+        "normal": false,
+        "generators": [
+          "cct",
+          "t"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 0,
+      "task": "coset_o12n",
+      "true_order": 12,
+      "selected_order": 12,
+      "correct": true,
+      "score": 0.61,
+      "selected": {
+        "order": 12,
+        "normal": true,
+        "generators": [
+          "ct",
+          "tc"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 0,
+      "task": "composition",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.30133333333333334,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "ctc"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 0,
+      "task": "sign",
+      "true_order": 12,
+      "selected_order": 12,
+      "correct": true,
+      "score": 0.61,
+      "selected": {
+        "order": 12,
+        "normal": true,
+        "generators": [
+          "ct",
+          "tc"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 0,
+      "task": "nuisance",
+      "true_order": 24,
+      "selected_order": 24,
+      "correct": true,
+      "score": 0.9999959626092134,
+      "selected": {
+        "order": 24,
+        "normal": true,
+        "generators": [
+          "c",
+          "tct"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 1,
+      "task": "coset_o1nc",
+      "true_order": 1,
+      "selected_order": 1,
+      "correct": true,
+      "score": 0.166,
+      "selected": {
+        "order": 1,
+        "normal": true,
+        "generators": []
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 1,
+      "task": "coset_o2c",
+      "true_order": 2,
+      "selected_order": 2,
+      "correct": true,
+      "score": 0.224,
+      "selected": {
+        "order": 2,
+        "normal": false,
+        "generators": [
+          "t"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 1,
+      "task": "coset_o3c",
+      "true_order": 3,
+      "selected_order": 3,
+      "correct": true,
+      "score": 0.2826666666666667,
+      "selected": {
+        "order": 3,
+        "normal": false,
+        "generators": [
+          "ctct"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 1,
+      "task": "coset_o4",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.308,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "t",
+          "cctcc"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 1,
+      "task": "coset_o4c",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.328,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "c"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 1,
+      "task": "coset_o4n",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.2986666666666667,
+      "selected": {
+        "order": 4,
+        "normal": true,
+        "generators": [
+          "tcct",
+          "cc"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 1,
+      "task": "coset_o6",
+      "true_order": 6,
+      "selected_order": 6,
+      "correct": true,
+      "score": 0.39066666666666666,
+      "selected": {
+        "order": 6,
+        "normal": false,
+        "generators": [
+          "tcctct",
+          "t"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 1,
+      "task": "coset_o8",
+      "true_order": 8,
+      "selected_order": 8,
+      "correct": true,
+      "score": 0.4573333333333333,
+      "selected": {
+        "order": 8,
+        "normal": false,
+        "generators": [
+          "cct",
+          "t"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 1,
+      "task": "coset_o12n",
+      "true_order": 12,
+      "selected_order": 12,
+      "correct": true,
+      "score": 0.5773333333333334,
+      "selected": {
+        "order": 12,
+        "normal": true,
+        "generators": [
+          "ct",
+          "tc"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 1,
+      "task": "composition",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.33,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "ctc"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 1,
+      "task": "sign",
+      "true_order": 12,
+      "selected_order": 12,
+      "correct": true,
+      "score": 0.5773333333333334,
+      "selected": {
+        "order": 12,
+        "normal": true,
+        "generators": [
+          "ct",
+          "tc"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 1,
+      "task": "nuisance",
+      "true_order": 24,
+      "selected_order": 24,
+      "correct": true,
+      "score": 0.9999959592986721,
+      "selected": {
+        "order": 24,
+        "normal": true,
+        "generators": [
+          "c",
+          "tct"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 2,
+      "task": "coset_o1nc",
+      "true_order": 1,
+      "selected_order": 1,
+      "correct": true,
+      "score": 0.17933333333333334,
+      "selected": {
+        "order": 1,
+        "normal": true,
+        "generators": []
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 2,
+      "task": "coset_o2c",
+      "true_order": 2,
+      "selected_order": 2,
+      "correct": true,
+      "score": 0.23133333333333334,
+      "selected": {
+        "order": 2,
+        "normal": false,
+        "generators": [
+          "t"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 2,
+      "task": "coset_o3c",
+      "true_order": 3,
+      "selected_order": 3,
+      "correct": true,
+      "score": 0.28933333333333333,
+      "selected": {
+        "order": 3,
+        "normal": false,
+        "generators": [
+          "ctct"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 2,
+      "task": "coset_o4",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.32066666666666666,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "t",
+          "cctcc"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 2,
+      "task": "coset_o4c",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.30666666666666664,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "c"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 2,
+      "task": "coset_o4n",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.314,
+      "selected": {
+        "order": 4,
+        "normal": true,
+        "generators": [
+          "tcct",
+          "cc"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 2,
+      "task": "coset_o6",
+      "true_order": 6,
+      "selected_order": 6,
+      "correct": true,
+      "score": 0.38466666666666666,
+      "selected": {
+        "order": 6,
+        "normal": false,
+        "generators": [
+          "tcctct",
+          "t"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 2,
+      "task": "coset_o8",
+      "true_order": 8,
+      "selected_order": 8,
+      "correct": true,
+      "score": 0.476,
+      "selected": {
+        "order": 8,
+        "normal": false,
+        "generators": [
+          "cct",
+          "t"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 2,
+      "task": "coset_o12n",
+      "true_order": 12,
+      "selected_order": 12,
+      "correct": true,
+      "score": 0.6106666666666667,
+      "selected": {
+        "order": 12,
+        "normal": true,
+        "generators": [
+          "ct",
+          "tc"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 2,
+      "task": "composition",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.32066666666666666,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "ctc"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 2,
+      "task": "sign",
+      "true_order": 12,
+      "selected_order": 12,
+      "correct": true,
+      "score": 0.6106666666666667,
+      "selected": {
+        "order": 12,
+        "normal": true,
+        "generators": [
+          "ct",
+          "tc"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 500,
+      "seed": 2,
+      "task": "nuisance",
+      "true_order": 24,
+      "selected_order": 24,
+      "correct": true,
+      "score": 0.9999960105167024,
+      "selected": {
+        "order": 24,
+        "normal": true,
+        "generators": [
+          "c",
+          "tct"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 0,
+      "task": "coset_o1nc",
+      "true_order": 1,
+      "selected_order": 1,
+      "correct": true,
+      "score": 0.23866666666666667,
+      "selected": {
+        "order": 1,
+        "normal": true,
+        "generators": []
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 0,
+      "task": "coset_o2c",
+      "true_order": 2,
+      "selected_order": 2,
+      "correct": true,
+      "score": 0.24466666666666667,
+      "selected": {
+        "order": 2,
+        "normal": false,
+        "generators": [
+          "t"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 0,
+      "task": "coset_o3c",
+      "true_order": 3,
+      "selected_order": 3,
+      "correct": true,
+      "score": 0.2986666666666667,
+      "selected": {
+        "order": 3,
+        "normal": false,
+        "generators": [
+          "ctct"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 0,
+      "task": "coset_o4",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.306,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "t",
+          "cctcc"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 0,
+      "task": "coset_o4c",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.3233333333333333,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "c"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 0,
+      "task": "coset_o4n",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.31733333333333336,
+      "selected": {
+        "order": 4,
+        "normal": true,
+        "generators": [
+          "tcct",
+          "cc"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 0,
+      "task": "coset_o6",
+      "true_order": 6,
+      "selected_order": 6,
+      "correct": true,
+      "score": 0.392,
+      "selected": {
+        "order": 6,
+        "normal": false,
+        "generators": [
+          "tcctct",
+          "t"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 0,
+      "task": "coset_o8",
+      "true_order": 8,
+      "selected_order": 8,
+      "correct": true,
+      "score": 0.452,
+      "selected": {
+        "order": 8,
+        "normal": false,
+        "generators": [
+          "cct",
+          "t"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 0,
+      "task": "coset_o12n",
+      "true_order": 12,
+      "selected_order": 12,
+      "correct": true,
+      "score": 0.6146666666666667,
+      "selected": {
+        "order": 12,
+        "normal": true,
+        "generators": [
+          "ct",
+          "tc"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 0,
+      "task": "composition",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.322,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "ctc"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 0,
+      "task": "sign",
+      "true_order": 12,
+      "selected_order": 12,
+      "correct": true,
+      "score": 0.6146666666666667,
+      "selected": {
+        "order": 12,
+        "normal": true,
+        "generators": [
+          "ct",
+          "tc"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 0,
+      "task": "nuisance",
+      "true_order": 24,
+      "selected_order": 24,
+      "correct": true,
+      "score": 0.9999998886819852,
+      "selected": {
+        "order": 24,
+        "normal": true,
+        "generators": [
+          "c",
+          "tct"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 1,
+      "task": "coset_o1nc",
+      "true_order": 1,
+      "selected_order": 1,
+      "correct": true,
+      "score": 0.236,
+      "selected": {
+        "order": 1,
+        "normal": true,
+        "generators": []
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 1,
+      "task": "coset_o2c",
+      "true_order": 2,
+      "selected_order": 2,
+      "correct": true,
+      "score": 0.244,
+      "selected": {
+        "order": 2,
+        "normal": false,
+        "generators": [
+          "t"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 1,
+      "task": "coset_o3c",
+      "true_order": 3,
+      "selected_order": 3,
+      "correct": true,
+      "score": 0.284,
+      "selected": {
+        "order": 3,
+        "normal": false,
+        "generators": [
+          "ctct"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 1,
+      "task": "coset_o4",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.306,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "t",
+          "cctcc"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 1,
+      "task": "coset_o4c",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.3393333333333333,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "c"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 1,
+      "task": "coset_o4n",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.30533333333333335,
+      "selected": {
+        "order": 4,
+        "normal": true,
+        "generators": [
+          "tcct",
+          "cc"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 1,
+      "task": "coset_o6",
+      "true_order": 6,
+      "selected_order": 6,
+      "correct": true,
+      "score": 0.39266666666666666,
+      "selected": {
+        "order": 6,
+        "normal": false,
+        "generators": [
+          "tcctct",
+          "t"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 1,
+      "task": "coset_o8",
+      "true_order": 8,
+      "selected_order": 8,
+      "correct": true,
+      "score": 0.456,
+      "selected": {
+        "order": 8,
+        "normal": false,
+        "generators": [
+          "cct",
+          "t"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 1,
+      "task": "coset_o12n",
+      "true_order": 12,
+      "selected_order": 12,
+      "correct": true,
+      "score": 0.5846666666666667,
+      "selected": {
+        "order": 12,
+        "normal": true,
+        "generators": [
+          "ct",
+          "tc"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 1,
+      "task": "composition",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.3506666666666667,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "ctc"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 1,
+      "task": "sign",
+      "true_order": 12,
+      "selected_order": 12,
+      "correct": true,
+      "score": 0.5846666666666667,
+      "selected": {
+        "order": 12,
+        "normal": true,
+        "generators": [
+          "ct",
+          "tc"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 1,
+      "task": "nuisance",
+      "true_order": 24,
+      "selected_order": 24,
+      "correct": true,
+      "score": 0.9999998888322899,
+      "selected": {
+        "order": 24,
+        "normal": true,
+        "generators": [
+          "c",
+          "tct"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 2,
+      "task": "coset_o1nc",
+      "true_order": 1,
+      "selected_order": 1,
+      "correct": true,
+      "score": 0.25933333333333336,
+      "selected": {
+        "order": 1,
+        "normal": true,
+        "generators": []
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 2,
+      "task": "coset_o2c",
+      "true_order": 2,
+      "selected_order": 2,
+      "correct": true,
+      "score": 0.2813333333333333,
+      "selected": {
+        "order": 2,
+        "normal": false,
+        "generators": [
+          "t"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 2,
+      "task": "coset_o3c",
+      "true_order": 3,
+      "selected_order": 3,
+      "correct": true,
+      "score": 0.30533333333333335,
+      "selected": {
+        "order": 3,
+        "normal": false,
+        "generators": [
+          "ctct"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 2,
+      "task": "coset_o4",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.3446666666666667,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "t",
+          "cctcc"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 2,
+      "task": "coset_o4c",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.3313333333333333,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "c"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 2,
+      "task": "coset_o4n",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.3466666666666667,
+      "selected": {
+        "order": 4,
+        "normal": true,
+        "generators": [
+          "tcct",
+          "cc"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 2,
+      "task": "coset_o6",
+      "true_order": 6,
+      "selected_order": 6,
+      "correct": true,
+      "score": 0.41733333333333333,
+      "selected": {
+        "order": 6,
+        "normal": false,
+        "generators": [
+          "tcctct",
+          "t"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 2,
+      "task": "coset_o8",
+      "true_order": 8,
+      "selected_order": 8,
+      "correct": true,
+      "score": 0.484,
+      "selected": {
+        "order": 8,
+        "normal": false,
+        "generators": [
+          "cct",
+          "t"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 2,
+      "task": "coset_o12n",
+      "true_order": 12,
+      "selected_order": 12,
+      "correct": true,
+      "score": 0.6093333333333333,
+      "selected": {
+        "order": 12,
+        "normal": true,
+        "generators": [
+          "ct",
+          "tc"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 2,
+      "task": "composition",
+      "true_order": 4,
+      "selected_order": 4,
+      "correct": true,
+      "score": 0.3273333333333333,
+      "selected": {
+        "order": 4,
+        "normal": false,
+        "generators": [
+          "ctc"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 2,
+      "task": "sign",
+      "true_order": 12,
+      "selected_order": 12,
+      "correct": true,
+      "score": 0.6093333333333333,
+      "selected": {
+        "order": 12,
+        "normal": true,
+        "generators": [
+          "ct",
+          "tc"
+        ]
+      }
+    },
+    {
+      "noise": 0.8,
+      "n": 3000,
+      "seed": 2,
+      "task": "nuisance",
+      "true_order": 24,
+      "selected_order": 24,
+      "correct": true,
+      "score": 0.9999998885796711,
+      "selected": {
+        "order": 24,
+        "normal": true,
+        "generators": [
+          "c",
+          "tct"
+        ]
+      }
+    }
+  ]
+}

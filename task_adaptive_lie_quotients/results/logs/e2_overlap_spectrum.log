@@ -1,0 +1,14 @@
+[  300] loss -0.481 orbit 0.381 dist 0.1014 | view1:1.000 view2:1.000
+[  600] loss -0.678 orbit 0.383 dist 0.0662 | view1:0.999 view2:1.000
+[  300] loss -0.395 orbit 0.309 dist 0.0767 | view1:1.000 view2:1.000
+[  600] loss -0.558 orbit 0.352 dist 0.0709 | view1:0.991 view2:1.000
+[  300] loss -0.615 orbit 0.450 dist 0.0747 | view1:1.000 view2:1.000
+[  600] loss -1.042 orbit 0.552 dist 0.0462 | view1:1.000 view2:1.000
+saved /home/claude/talq/results/e2_overlap_spectrum.json
+[  300] loss -0.394 orbit 0.312 dist 0.0740 | view1:1.000 view2:1.000
+[  600] loss -0.594 orbit 0.341 dist 0.0583 | view1:1.000 view2:1.000
+[  300] loss -0.371 orbit 0.291 dist 0.0681 | view1:1.000 view2:1.000
+[  600] loss -0.604 orbit 0.339 dist 0.0569 | view1:1.000 view2:1.000
+[  300] loss -0.384 orbit 0.302 dist 0.0719 | view1:1.000 view2:1.000
+[  600] loss -0.724 orbit 0.402 dist 0.0624 | view1:1.000 view2:1.000
+saved /home/claude/talq/results/e2_overlap_spectrum.json

@@ -1,0 +1,28 @@
+layer_index,layer,change,level,defect
+0,invariant views,rotation,structure,1.2439051038346915e-19
+0,invariant views,origin shift,structure,1.4455178785182846e-19
+0,invariant views,atom order,structure,1.35125841069425e-32
+0,invariant views,cell basis,structure,1.0450931494744169e-19
+0,invariant views,supercell,structure,7.521478279074506e-20
+0,invariant views,all combined,structure,1.2439053913673319e-19
+1,node layer,rotation,structure,9.149952379611918e-20
+1,node layer,origin shift,structure,1.3756259459709022e-19
+1,node layer,atom order,structure,2.071672907902728e-32
+1,node layer,cell basis,structure,9.398951954481937e-20
+1,node layer,supercell,structure,6.953115024285194e-20
+1,node layer,all combined,structure,9.149954908064856e-20
+2,message passing,rotation,structure,8.821214267744347e-20
+2,message passing,origin shift,structure,1.4199509679141399e-19
+2,message passing,atom order,structure,2.6159549844712726e-32
+2,message passing,cell basis,structure,9.456842399227734e-20
+2,message passing,supercell,structure,7.44332801644853e-20
+2,message passing,all combined,structure,8.821215423364428e-20
+3,readout,rotation,structure,7.194765092313505e-21
+3,readout,origin shift,structure,1.1945556080046943e-20
+3,readout,atom order,structure,2.5765722256420687e-33
+3,readout,cell basis,structure,4.528407415237457e-21
+3,readout,supercell,structure,7.013154171850372e-21
+3,readout,all combined,structure,7.1947648859607e-21
+3,final per-atom features,rotation,node,1.362031256273622e-19
+3,final per-atom features,origin shift,node,1.4914520452695059e-19
+3,final per-atom features,atom order,node,1.6498682604160485e-31

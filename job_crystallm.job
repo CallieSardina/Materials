@@ -1,0 +1,23 @@
+#!/bin/bash  -l
+#SBATCH --gres=gpu:h200-1g.35gb:1
+
+cd $SLURM_SUBMIT_DIR
+
+/bin/hostname
+
+conda activate ag_sn_se
+
+export MP_API_KEY="agVwTLu3o5IofFaiXqHXP1ALaVsF1coM"
+
+python model_symmetry_tests.py --cif-dir Ag_Sn_Se_Analysis/Discovery_Experiments/relaxed_cifs \
+    --models quotient,file,chgnet,mattersim,crystallm \
+    --crystallm-ckpt CrystaLLM/crystallm_v1_small/ckpt.pt --device cuda
+
+# python run_mattersim_priority_experiments.py \
+#     --compare-chgnet Ag_Sn_Se_Analysis/Discovery_Experiments/reanalysis_all_entries.csv
+
+# python analyze_structural_rediscovery.py
+
+# python run_priority_materials_experiments.py
+
+# python extract_crystallm_embeddings.py

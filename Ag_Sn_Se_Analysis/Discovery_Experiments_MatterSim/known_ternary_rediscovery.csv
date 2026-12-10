@@ -1,0 +1,10 @@
+known_formula,known_id,known_mp_theoretical,candidate_id,source_formula,candidate_e_hull_blind_meV,candidate_blind_rank,dE_vs_known_meV_per_atom,match_relaxed_known_standard,match_original_known_standard,match_relaxed_known_loose,se_sublattice_match_loose,candidate_spacegroup,known_spacegroup
+Ag2SnSe3,mp-aaackknc,True,Cu_to_Ag_mp-aaaaargk_Ag2Se3Sn1,Cu2SnSe3,1.261011759440489,7,0.5200703938799123,False,False,False,True,Cc,Cc
+Ag2SnSe3,mp-aaackknc,True,Cu_to_Ag_mp-aaacpvcj_Ag2Se3Sn1,Cu2SnSe3,0.8690516153975203,4,0.12811024983694352,False,False,False,True,Cc,Cc
+Ag2SnSe3,mp-aaackknc,True,Cu_to_Ag_mp-aaacqhkr_Ag2Se3Sn1,Cu2SnSe3,0.8439381917324518,3,0.102996826171875,True,True,True,True,Cc,Cc
+Ag2SnSe3,mp-aaackknc,True,Cu_to_Ag_mp-aaacrthq_Ag2Se3Sn1,Cu2SnSe3,0.952021280924864,5,0.21107991536428727,False,False,False,True,Imm2,Cc
+Ag2SnSe3,mp-aaackknc,True,Cu_to_Ag_mp-aaacrtob_Ag2Se3Sn1,Cu2SnSe3,1.0419845581060017,6,0.3010431925454249,False,False,False,True,Fdd2,Cc
+Ag2SnSe3,mp-aaackknc,True,Ge_to_Sn_mp-aaackkms_Ag2Se3Sn1,Ag2GeSe3,2.7808507283535455,8,2.0399093627929688,False,False,False,False,Cmc2_1,Cc
+Ag8SnSe6,mp-aaaabaps,False,S_to_Se_mp-aaaaaxdt_Ag8Se6Sn1,Ag8SnS6,13.245646158854374,9,14.232381184895893,False,False,False,True,Pna2_1,Pmn2_1
+Ag8SnSe6,mp-aaaabaps,False,Ge_to_Sn_mp-aaaabbio_Ag8Se6Sn1,Ag8GeSe6,0.0,1,0.9867350260415186,True,True,True,True,Pmn2_1,Pmn2_1
+AgSnSe2,mp-aaacrybr,True,S_to_Se_mp-aaacrybl_Ag1Se2Sn1,AgSnS2,40.66605567932102,11,19.22893524169922,False,False,False,True,P4/mmm,R-3m

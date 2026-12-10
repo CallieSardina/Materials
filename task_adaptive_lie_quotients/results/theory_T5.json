@@ -1,0 +1,192 @@
+[
+  {
+    "depth": 0,
+    "right_symmetries": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "n_right_symmetries": 24,
+    "left_defect_max": 1.4600901253617003e-30,
+    "readout_rank": 24,
+    "isotypic": {
+      "trivial": 1.0,
+      "1d:--": 1.0,
+      "dim4": 4.0,
+      "dim9": 9.0,
+      "dim9#2": 9.0
+    }
+  },
+  {
+    "depth": 1,
+    "right_symmetries": [
+      0,
+      1
+    ],
+    "n_right_symmetries": 2,
+    "left_defect_max": 8.44111947569923e-27,
+    "readout_rank": 24,
+    "isotypic": {
+      "trivial": 1.0,
+      "1d:--": 1.0,
+      "dim4": 4.0,
+      "dim9": 9.0,
+      "dim9#2": 9.0
+    },
+    "predicted": [
+      0,
+      1
+    ],
+    "prediction_holds": true,
+    "common_normalizer": [
+      0,
+      1
+    ],
+    "selected": {
+      "K2": {
+        "order": 2,
+        "normal": false,
+        "generators": [
+          "t"
+        ]
+      },
+      "K3": {
+        "order": 3,
+        "normal": false,
+        "generators": [
+          "tcctct"
+        ]
+      }
+    },
+    "selected_correct": {
+      "K2": true,
+      "K3": true
+    }
+  },
+  {
+    "depth": 2,
+    "right_symmetries": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "n_right_symmetries": 24,
+    "left_defect_max": 2.1365971348108792e-29,
+    "readout_rank": 2,
+    "isotypic": {
+      "trivial": 1.0,
+      "1d:--": 1.0,
+      "dim4": 0.0,
+      "dim9": 0.0,
+      "dim9#2": 0.0
+    },
+    "predicted": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "prediction_holds": true,
+    "common_normalizer": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "selected": {
+      "sign": {
+        "order": 12,
+        "normal": true,
+        "generators": [
+          "ct",
+          "tc"
+        ]
+      }
+    },
+    "selected_correct": {
+      "sign": true
+    }
+  }
+]

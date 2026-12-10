@@ -1,0 +1,14 @@
+source_system,source_material_id,source_formula,old_element,new_element,substitution,cif_path,candidate_id,candidate_formula,composition_key,n_sites
+Ag-Sn-S,mp-aaacqayq,Ag4Sn3S8,S,Se,S_to_Se,/home/calliesardina/materials/Ag_Sn_Se_Analysis/Discovery_Experiments/candidate_cifs/S_to_Se_mp-aaacqayq_Ag4Se8Sn3.cif,S_to_Se_mp-aaacqayq_Ag4Se8Sn3,Ag4Sn3Se8,Ag4Se8Sn3,60
+Ag-Sn-S,mp-aaabeesm,Ag5(Sn3S8)2,S,Se,S_to_Se,/home/calliesardina/materials/Ag_Sn_Se_Analysis/Discovery_Experiments/candidate_cifs/S_to_Se_mp-aaabeesm_Ag5Se16Sn6.cif,S_to_Se_mp-aaabeesm_Ag5Se16Sn6,Ag5(Sn3Se8)2,Ag5Se16Sn6,54
+Ag-Sn-S,mp-aaaaaxdt,Ag8SnS6,S,Se,S_to_Se,/home/calliesardina/materials/Ag_Sn_Se_Analysis/Discovery_Experiments/candidate_cifs/S_to_Se_mp-aaaaaxdt_Ag8Se6Sn1.cif,S_to_Se_mp-aaaaaxdt_Ag8Se6Sn1,Ag8SnSe6,Ag8Se6Sn1,60
+Ag-Sn-S,mp-aaacrybl,AgSnS2,S,Se,S_to_Se,/home/calliesardina/materials/Ag_Sn_Se_Analysis/Discovery_Experiments/candidate_cifs/S_to_Se_mp-aaacrybl_Ag1Se2Sn1.cif,S_to_Se_mp-aaacrybl_Ag1Se2Sn1,AgSnSe2,Ag1Se2Sn1,4
+Cu-Sn-Se,mp-aaaaargk,Cu2SnSe3,Cu,Ag,Cu_to_Ag,/home/calliesardina/materials/Ag_Sn_Se_Analysis/Discovery_Experiments/candidate_cifs/Cu_to_Ag_mp-aaaaargk_Ag2Se3Sn1.cif,Cu_to_Ag_mp-aaaaargk_Ag2Se3Sn1,Ag2SnSe3,Ag2Se3Sn1,12
+Cu-Sn-Se,mp-aaacpvcj,Cu2SnSe3,Cu,Ag,Cu_to_Ag,/home/calliesardina/materials/Ag_Sn_Se_Analysis/Discovery_Experiments/candidate_cifs/Cu_to_Ag_mp-aaacpvcj_Ag2Se3Sn1.cif,Cu_to_Ag_mp-aaacpvcj_Ag2Se3Sn1,Ag2SnSe3,Ag2Se3Sn1,24
+Cu-Sn-Se,mp-aaacqhkr,Cu2SnSe3,Cu,Ag,Cu_to_Ag,/home/calliesardina/materials/Ag_Sn_Se_Analysis/Discovery_Experiments/candidate_cifs/Cu_to_Ag_mp-aaacqhkr_Ag2Se3Sn1.cif,Cu_to_Ag_mp-aaacqhkr_Ag2Se3Sn1,Ag2SnSe3,Ag2Se3Sn1,48
+Cu-Sn-Se,mp-aaacrthq,Cu2SnSe3,Cu,Ag,Cu_to_Ag,/home/calliesardina/materials/Ag_Sn_Se_Analysis/Discovery_Experiments/candidate_cifs/Cu_to_Ag_mp-aaacrthq_Ag2Se3Sn1.cif,Cu_to_Ag_mp-aaacrthq_Ag2Se3Sn1,Ag2SnSe3,Ag2Se3Sn1,6
+Cu-Sn-Se,mp-aaacrtob,Cu2SnSe3,Cu,Ag,Cu_to_Ag,/home/calliesardina/materials/Ag_Sn_Se_Analysis/Discovery_Experiments/candidate_cifs/Cu_to_Ag_mp-aaacrtob_Ag2Se3Sn1.cif,Cu_to_Ag_mp-aaacrtob_Ag2Se3Sn1,Ag2SnSe3,Ag2Se3Sn1,24
+Cu-Sn-Se,mp-aaadbbsq,Cu2SnSe4,Cu,Ag,Cu_to_Ag,/home/calliesardina/materials/Ag_Sn_Se_Analysis/Discovery_Experiments/candidate_cifs/Cu_to_Ag_mp-aaadbbsq_Ag2Se4Sn1.cif,Cu_to_Ag_mp-aaadbbsq_Ag2Se4Sn1,Ag2SnSe4,Ag2Se4Sn1,7
+Cu-Sn-Se,mp-aaackuuf,Cu5Sn2Se7,Cu,Ag,Cu_to_Ag,/home/calliesardina/materials/Ag_Sn_Se_Analysis/Discovery_Experiments/candidate_cifs/Cu_to_Ag_mp-aaackuuf_Ag5Se7Sn2.cif,Cu_to_Ag_mp-aaackuuf_Ag5Se7Sn2,Ag5Sn2Se7,Ag5Se7Sn2,14
+Ag-Ge-Se,mp-aaackkms,Ag2GeSe3,Ge,Sn,Ge_to_Sn,/home/calliesardina/materials/Ag_Sn_Se_Analysis/Discovery_Experiments/candidate_cifs/Ge_to_Sn_mp-aaackkms_Ag2Se3Sn1.cif,Ge_to_Sn_mp-aaackkms_Ag2Se3Sn1,Ag2SnSe3,Ag2Se3Sn1,12
+Ag-Ge-Se,mp-aaaabbio,Ag8GeSe6,Ge,Sn,Ge_to_Sn,/home/calliesardina/materials/Ag_Sn_Se_Analysis/Discovery_Experiments/candidate_cifs/Ge_to_Sn_mp-aaaabbio_Ag8Se6Sn1.cif,Ge_to_Sn_mp-aaaabbio_Ag8Se6Sn1,Ag8SnSe6,Ag8Se6Sn1,30

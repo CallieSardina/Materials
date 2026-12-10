@@ -1,0 +1,159 @@
+{
+  "<(01)>": [
+    {
+      "H": [
+        0,
+        1
+      ],
+      "depth": 1,
+      "queries": [
+        {
+          "a": 6,
+          "K_order": 4,
+          "bound": 0.5,
+          "acc_quotient": 0.99975,
+          "acc_z0": 1.0
+        },
+        {
+          "a": 0,
+          "K_order": 2,
+          "bound": 0.5,
+          "acc_quotient": 1.0,
+          "acc_z0": 1.0
+        },
+        {
+          "a": 0,
+          "K_order": 2,
+          "bound": 0.5,
+          "acc_quotient": 1.0,
+          "acc_z0": 1.0
+        },
+        {
+          "a": 21,
+          "K_order": 4,
+          "bound": 0.5,
+          "acc_quotient": 0.99975,
+          "acc_z0": 1.0
+        },
+        {
+          "a": 14,
+          "K_order": 4,
+          "bound": 0.5,
+          "acc_quotient": 1.0,
+          "acc_z0": 1.0
+        },
+        {
+          "a": 15,
+          "K_order": 6,
+          "bound": 1.0,
+          "acc_quotient": 1.0,
+          "acc_z0": 1.0
+        },
+        {
+          "a": 19,
+          "K_order": 2,
+          "bound": 1.0,
+          "acc_quotient": 1.0,
+          "acc_z0": 1.0
+        },
+        {
+          "a": 17,
+          "K_order": 6,
+          "bound": 1.0,
+          "acc_quotient": 1.0,
+          "acc_z0": 1.0
+        },
+        {
+          "a": 12,
+          "K_order": 6,
+          "bound": 1.0,
+          "acc_quotient": 1.0,
+          "acc_z0": 1.0
+        },
+        {
+          "a": 21,
+          "K_order": 6,
+          "bound": 1.0,
+          "acc_quotient": 1.0,
+          "acc_z0": 1.0
+        }
+      ]
+    }
+  ],
+  "<(0123)>": [
+    {
+      "H": [
+        0,
+        2,
+        5,
+        10
+      ],
+      "depth": 1,
+      "queries": [
+        {
+          "a": 15,
+          "K_order": 6,
+          "bound": 0.25,
+          "acc_quotient": 0.99975,
+          "acc_z0": 1.0
+        },
+        {
+          "a": 6,
+          "K_order": 4,
+          "bound": 0.25,
+          "acc_quotient": 0.99975,
+          "acc_z0": 1.0
+        },
+        {
+          "a": 0,
+          "K_order": 2,
+          "bound": 0.25,
+          "acc_quotient": 0.99925,
+          "acc_z0": 1.0
+        },
+        {
+          "a": 17,
+          "K_order": 12,
+          "bound": 0.5,
+          "acc_quotient": 0.99975,
+          "acc_z0": 1.0
+        },
+        {
+          "a": 22,
+          "K_order": 4,
+          "bound": 0.5,
+          "acc_quotient": 0.9995,
+          "acc_z0": 1.0
+        },
+        {
+          "a": 0,
+          "K_order": 4,
+          "bound": 0.5,
+          "acc_quotient": 0.9995,
+          "acc_z0": 1.0
+        },
+        {
+          "a": 13,
+          "K_order": 4,
+          "bound": 1.0,
+          "acc_quotient": 1.0,
+          "acc_z0": 1.0
+        },
+        {
+          "a": 15,
+          "K_order": 8,
+          "bound": 1.0,
+          "acc_quotient": 1.0,
+          "acc_z0": 1.0
+        },
+        {
+          "a": 8,
+          "K_order": 4,
+          "bound": 1.0,
+          "acc_quotient": 1.0,
+          "acc_z0": 1.0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+material_id,formula,chemical_system,energy_above_hull_mp,theoretical_mp,database_IDs,stable_mp_1meV
+mp-aaackkms,Ag2GeSe3,Ag-Ge-Se,0.0009861332812515222,True,{},True
+mp-aaaabbio,Ag8GeSe6,Ag-Ge-Se,0.0,False,"{'icsd': ['icsd-10432', 'icsd-605319']}",True
+mp-aaabmmgm,Ag8GeTe6,Ag-Ge-Te,0.04068823150000611,True,{},False
+mp-aaabmmvj,Ag8GeTe6,Ag-Ge-Te,0.07461799916666934,True,{},False
+mp-aaabmnet,Ag8GeTe6,Ag-Ge-Te,0.0367987391666702,True,{},False
+mp-aaabnatl,Ag8GeTe6,Ag-Ge-Te,0.021838037833337154,True,{},False
+mp-aaackknc,Ag2SnSe3,Ag-Sn-Se,0.0,True,{},True
+mp-aaaabaps,Ag8SnSe6,Ag-Sn-Se,0.0,False,{'icsd': ['icsd-95093']},True
+mp-aaacrybr,AgSnSe2,Ag-Sn-Se,0.0,True,{},True
+mp-aaacrybm,AgSnTe2,Ag-Sn-Te,0.03641394968749978,True,{},False
+mp-aaaaagzw,Cu2GeSe3,Cu-Ge-Se,0.0,False,"{'icsd': ['icsd-70056', 'icsd-160386']}",True
+mp-aaabmnqn,Cu2GeSe3,Cu-Ge-Se,0.0003594199999996661,False,{'icsd': ['icsd-192171']},True
+mp-aaacrtks,Cu2GeSe3,Cu-Ge-Se,0.007034288333331418,True,{},False
+mp-aaadcbyf,Cu2GeSe4,Cu-Ge-Se,0.039322861726188485,True,{},False
+mp-aaabgluf,Cu8GeSe6,Cu-Ge-Se,0.05751639172222234,False,{'icsd': ['icsd-69593']},False
+mp-aaacrtkm,Cu8GeSe6,Cu-Ge-Se,0.06254401016666655,True,{},False
+mp-aaaaasyo,Cu2GeTe3,Cu-Ge-Te,0.00949015722222768,False,{'icsd': ['icsd-151872']},False
+mp-aaabmklt,Cu2GeTe3,Cu-Ge-Te,0.011466356388893928,True,{},False
+mp-aaacrtlr,Cu2GeTe3,Cu-Ge-Te,0.006433218333331325,True,{},False
+mp-aaacrtmo,Cu2GeTe3,Cu-Ge-Te,0.010250419999998428,True,{},False
+mp-aaaaargk,Cu2SnSe3,Cu-Sn-Se,0.013021702250000544,False,"{'icsd': ['icsd-247698', 'icsd-97966']}",False
+mp-aaacpvcj,Cu2SnSe3,Cu-Sn-Se,0.013956081000001674,False,{'icsd': ['icsd-250808']},False
+mp-aaacqhkr,Cu2SnSe3,Cu-Sn-Se,0.012787660166667436,False,{'icsd': ['icsd-248258']},False
+mp-aaacrthq,Cu2SnSe3,Cu-Sn-Se,0.013755562249999187,True,{},False
+mp-aaacrtob,Cu2SnSe3,Cu-Sn-Se,0.015296912250001071,True,{},False
+mp-aaadbbsq,Cu2SnSe4,Cu-Sn-Se,0.06257457265305888,True,{},False
+mp-aaackuuf,Cu5Sn2Se7,Cu-Sn-Se,0.0,False,{'icsd': ['icsd-194592']},True
+mp-aaaaatjl,Cu2SnTe3,Cu-Sn-Te,0.015524191333334159,False,{'icsd': ['icsd-160882']},False
+mp-aaabmlvk,Cu2SnTe3,Cu-Sn-Te,0.016677571333335806,True,{},False
+mp-aaacrttf,Cu2SnTe3,Cu-Sn-Te,0.017161600083333894,True,{},False
+mp-aaackuwr,Cu5Sn2Te7,Cu-Sn-Te,0.0,False,{'icsd': ['icsd-291607']},True

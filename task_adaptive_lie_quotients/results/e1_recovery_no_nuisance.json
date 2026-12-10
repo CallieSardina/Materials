@@ -1,0 +1,1340 @@
+{
+  "group": "S4",
+  "nuisance": 0.0,
+  "subgroups": {
+    "K2": [
+      0,
+      1
+    ],
+    "K22": [
+      0,
+      5
+    ],
+    "K3": [
+      0,
+      14,
+      21
+    ],
+    "K4": [
+      0,
+      2,
+      5,
+      10
+    ]
+  },
+  "runs": {
+    "finite": [
+      {
+        "acc": {
+          "K2": 1.0,
+          "K22": 1.0,
+          "K3": 1.0,
+          "K4": 1.0
+        },
+        "time": 130.25403952598572,
+        "tasks": {
+          "K2": {
+            "depth": 1,
+            "per_depth": [
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.05736998922565256,
+                "stab_jaccard": 0.5,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.02748151883396383,
+                "stab_jaccard": 0.5,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.02904026231476049,
+                "stab_jaccard": 0.5,
+                "stab_size": 1
+              }
+            ],
+            "ari": 1.0,
+            "fiber_ratio": 0.02748151883396383,
+            "stab_jaccard": 0.5,
+            "stab_size": 1,
+            "generator_match": {
+              "jaccard": 0.5,
+              "is_subgroup": true,
+              "elements": [
+                0,
+                0
+              ],
+              "nuisance_shifts": [
+                0,
+                0
+              ],
+              "implements_nuisance_rotation": false,
+              "mean_residual": 0.2427661445911761
+            }
+          },
+          "K22": {
+            "depth": 2,
+            "per_depth": [
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.058525316201499825,
+                "stab_jaccard": 0.5,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.040402434595423274,
+                "stab_jaccard": 0.5,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.014638228531316848,
+                "stab_jaccard": 1.0,
+                "stab_size": 2
+              }
+            ],
+            "ari": 1.0,
+            "fiber_ratio": 0.014638228531316848,
+            "stab_jaccard": 1.0,
+            "stab_size": 2,
+            "generator_match": {
+              "jaccard": 0.5,
+              "is_subgroup": true,
+              "elements": [
+                0,
+                0
+              ],
+              "nuisance_shifts": [
+                0,
+                0
+              ],
+              "implements_nuisance_rotation": false,
+              "mean_residual": 0.27761282209884913
+            }
+          },
+          "K3": {
+            "depth": 1,
+            "per_depth": [
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.16982429011919706,
+                "stab_jaccard": 0.3333333333333333,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.042674435509786154,
+                "stab_jaccard": 0.3333333333333333,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.05723857116694301,
+                "stab_jaccard": 0.3333333333333333,
+                "stab_size": 1
+              }
+            ],
+            "ari": 1.0,
+            "fiber_ratio": 0.042674435509786154,
+            "stab_jaccard": 0.3333333333333333,
+            "stab_size": 1,
+            "generator_match": {
+              "jaccard": 0.3333333333333333,
+              "is_subgroup": true,
+              "elements": [
+                0,
+                0,
+                0
+              ],
+              "nuisance_shifts": [
+                0,
+                0,
+                0
+              ],
+              "implements_nuisance_rotation": false,
+              "mean_residual": 0.2645012831407227
+            }
+          },
+          "K4": {
+            "depth": 2,
+            "per_depth": [
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.08814486872387742,
+                "stab_jaccard": 0.25,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.09047593680697674,
+                "stab_jaccard": 0.25,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.05074686177387853,
+                "stab_jaccard": 0.25,
+                "stab_size": 1
+              }
+            ],
+            "ari": 1.0,
+            "fiber_ratio": 0.05074686177387853,
+            "stab_jaccard": 0.25,
+            "stab_size": 1,
+            "generator_match": {
+              "jaccard": 0.25,
+              "is_subgroup": true,
+              "elements": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "nuisance_shifts": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "implements_nuisance_rotation": false,
+              "mean_residual": 0.26595267171170905
+            }
+          }
+        },
+        "joint": {
+          "K2+K22": {
+            "recovered": [
+              0
+            ],
+            "true": [
+              0
+            ],
+            "jaccard": 1.0
+          },
+          "K2+K3": {
+            "recovered": [
+              0
+            ],
+            "true": [
+              0
+            ],
+            "jaccard": 1.0
+          },
+          "K2+K4": {
+            "recovered": [
+              0
+            ],
+            "true": [
+              0
+            ],
+            "jaccard": 1.0
+          },
+          "K22+K3": {
+            "recovered": [
+              0
+            ],
+            "true": [
+              0
+            ],
+            "jaccard": 1.0
+          },
+          "K22+K4": {
+            "recovered": [
+              0,
+              5
+            ],
+            "true": [
+              0,
+              5
+            ],
+            "jaccard": 1.0
+          },
+          "K3+K4": {
+            "recovered": [
+              0
+            ],
+            "true": [
+              0
+            ],
+            "jaccard": 1.0
+          }
+        }
+      },
+      {
+        "acc": {
+          "K2": 1.0,
+          "K22": 1.0,
+          "K3": 1.0,
+          "K4": 1.0
+        },
+        "time": 129.93032431602478,
+        "tasks": {
+          "K2": {
+            "depth": 1,
+            "per_depth": [
+              {
+                "ari": 0.8743169398907104,
+                "fiber_ratio": 0.06053195523522364,
+                "stab_jaccard": 0.5,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.013981237726325044,
+                "stab_jaccard": 1.0,
+                "stab_size": 2
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.028744688473949648,
+                "stab_jaccard": 0.5,
+                "stab_size": 1
+              }
+            ],
+            "ari": 1.0,
+            "fiber_ratio": 0.013981237726325044,
+            "stab_jaccard": 1.0,
+            "stab_size": 2,
+            "generator_match": {
+              "jaccard": 0.5,
+              "is_subgroup": true,
+              "elements": [
+                0,
+                0
+              ],
+              "nuisance_shifts": [
+                0,
+                0
+              ],
+              "implements_nuisance_rotation": false,
+              "mean_residual": 0.24767894053795386
+            }
+          },
+          "K22": {
+            "depth": 1,
+            "per_depth": [
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.063029718886176,
+                "stab_jaccard": 0.5,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.015242360404023299,
+                "stab_jaccard": 1.0,
+                "stab_size": 2
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.020389579924887654,
+                "stab_jaccard": 1.0,
+                "stab_size": 2
+              }
+            ],
+            "ari": 1.0,
+            "fiber_ratio": 0.015242360404023299,
+            "stab_jaccard": 1.0,
+            "stab_size": 2,
+            "generator_match": {
+              "jaccard": 0.5,
+              "is_subgroup": true,
+              "elements": [
+                0,
+                0
+              ],
+              "nuisance_shifts": [
+                0,
+                0
+              ],
+              "implements_nuisance_rotation": false,
+              "mean_residual": 0.16286457780185912
+            }
+          },
+          "K3": {
+            "depth": 1,
+            "per_depth": [
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.10939992502504432,
+                "stab_jaccard": 0.3333333333333333,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.03858966864654071,
+                "stab_jaccard": 0.3333333333333333,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.04261893342394958,
+                "stab_jaccard": 0.3333333333333333,
+                "stab_size": 1
+              }
+            ],
+            "ari": 1.0,
+            "fiber_ratio": 0.03858966864654071,
+            "stab_jaccard": 0.3333333333333333,
+            "stab_size": 1,
+            "generator_match": {
+              "jaccard": 0.3333333333333333,
+              "is_subgroup": true,
+              "elements": [
+                0,
+                0,
+                0
+              ],
+              "nuisance_shifts": [
+                0,
+                0,
+                0
+              ],
+              "implements_nuisance_rotation": false,
+              "mean_residual": 0.2804232650969992
+            }
+          },
+          "K4": {
+            "depth": 1,
+            "per_depth": [
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.08978359043473139,
+                "stab_jaccard": 0.25,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.08118963023806688,
+                "stab_jaccard": 0.25,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.053946125537996395,
+                "stab_jaccard": 0.25,
+                "stab_size": 1
+              }
+            ],
+            "ari": 1.0,
+            "fiber_ratio": 0.08118963023806688,
+            "stab_jaccard": 0.25,
+            "stab_size": 1,
+            "generator_match": {
+              "jaccard": 0.25,
+              "is_subgroup": true,
+              "elements": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "nuisance_shifts": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "implements_nuisance_rotation": false,
+              "mean_residual": 0.25550434652922505
+            }
+          }
+        },
+        "joint": {
+          "K2+K22": {
+            "recovered": [
+              0
+            ],
+            "true": [
+              0
+            ],
+            "jaccard": 1.0
+          },
+          "K2+K3": {
+            "recovered": [
+              0
+            ],
+            "true": [
+              0
+            ],
+            "jaccard": 1.0
+          },
+          "K2+K4": {
+            "recovered": [
+              0
+            ],
+            "true": [
+              0
+            ],
+            "jaccard": 1.0
+          },
+          "K22+K3": {
+            "recovered": [
+              0
+            ],
+            "true": [
+              0
+            ],
+            "jaccard": 1.0
+          },
+          "K22+K4": {
+            "recovered": [
+              0
+            ],
+            "true": [
+              0,
+              5
+            ],
+            "jaccard": 0.5
+          },
+          "K3+K4": {
+            "recovered": [
+              0
+            ],
+            "true": [
+              0
+            ],
+            "jaccard": 1.0
+          }
+        }
+      }
+    ],
+    "cyclic": [
+      {
+        "acc": {
+          "K2": 1.0,
+          "K22": 1.0,
+          "K3": 1.0,
+          "K4": 1.0
+        },
+        "time": 44.43670630455017,
+        "tasks": {
+          "K2": {
+            "depth": 1,
+            "per_depth": [
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.1213968407815781,
+                "stab_jaccard": 0.5,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.07203241596411543,
+                "stab_jaccard": 0.5,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.06144983019038081,
+                "stab_jaccard": 0.5,
+                "stab_size": 1
+              }
+            ],
+            "ari": 1.0,
+            "fiber_ratio": 0.07203241596411543,
+            "stab_jaccard": 0.5,
+            "stab_size": 1,
+            "generator_match": {
+              "jaccard": 0.5,
+              "is_subgroup": true,
+              "elements": [
+                0,
+                0
+              ],
+              "nuisance_shifts": [
+                0,
+                0
+              ],
+              "implements_nuisance_rotation": false,
+              "mean_residual": 1.2722693512965462
+            }
+          },
+          "K22": {
+            "depth": 1,
+            "per_depth": [
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.08545597551671413,
+                "stab_jaccard": 0.5,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.06521004138627623,
+                "stab_jaccard": 0.5,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.03942225315982848,
+                "stab_jaccard": 0.5,
+                "stab_size": 1
+              }
+            ],
+            "ari": 1.0,
+            "fiber_ratio": 0.06521004138627623,
+            "stab_jaccard": 0.5,
+            "stab_size": 1,
+            "generator_match": {
+              "jaccard": 0.5,
+              "is_subgroup": true,
+              "elements": [
+                0,
+                0
+              ],
+              "nuisance_shifts": [
+                0,
+                0
+              ],
+              "implements_nuisance_rotation": false,
+              "mean_residual": 1.2507687551754665
+            }
+          },
+          "K3": {
+            "depth": 1,
+            "per_depth": [
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.22988747272348312,
+                "stab_jaccard": 0.3333333333333333,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.11722254935421676,
+                "stab_jaccard": 0.3333333333333333,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.07480959143992341,
+                "stab_jaccard": 0.3333333333333333,
+                "stab_size": 1
+              }
+            ],
+            "ari": 1.0,
+            "fiber_ratio": 0.11722254935421676,
+            "stab_jaccard": 0.3333333333333333,
+            "stab_size": 1,
+            "generator_match": {
+              "jaccard": 0.3333333333333333,
+              "is_subgroup": true,
+              "elements": [
+                0,
+                0,
+                0
+              ],
+              "nuisance_shifts": [
+                0,
+                0,
+                0
+              ],
+              "implements_nuisance_rotation": false,
+              "mean_residual": 1.0171363167594034
+            }
+          },
+          "K4": {
+            "depth": 1,
+            "per_depth": [
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.1012059516577434,
+                "stab_jaccard": 0.25,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.13423808647818128,
+                "stab_jaccard": 0.25,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.06859491682384715,
+                "stab_jaccard": 0.25,
+                "stab_size": 1
+              }
+            ],
+            "ari": 1.0,
+            "fiber_ratio": 0.13423808647818128,
+            "stab_jaccard": 0.25,
+            "stab_size": 1,
+            "generator_match": {
+              "jaccard": 0.25,
+              "is_subgroup": true,
+              "elements": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "nuisance_shifts": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "implements_nuisance_rotation": false,
+              "mean_residual": 0.9565636763555546
+            }
+          }
+        },
+        "joint": {
+          "K2+K22": {
+            "recovered": [
+              0
+            ],
+            "true": [
+              0
+            ],
+            "jaccard": 1.0
+          },
+          "K2+K3": {
+            "recovered": [
+              0
+            ],
+            "true": [
+              0
+            ],
+            "jaccard": 1.0
+          },
+          "K2+K4": {
+            "recovered": [
+              0
+            ],
+            "true": [
+              0
+            ],
+            "jaccard": 1.0
+          },
+          "K22+K3": {
+            "recovered": [
+              0
+            ],
+            "true": [
+              0
+            ],
+            "jaccard": 1.0
+          },
+          "K22+K4": {
+            "recovered": [
+              0
+            ],
+            "true": [
+              0,
+              5
+            ],
+            "jaccard": 0.5
+          },
+          "K3+K4": {
+            "recovered": [
+              0
+            ],
+            "true": [
+              0
+            ],
+            "jaccard": 1.0
+          }
+        }
+      },
+      {
+        "acc": {
+          "K2": 1.0,
+          "K22": 1.0,
+          "K3": 1.0,
+          "K4": 1.0
+        },
+        "time": 48.54434370994568,
+        "tasks": {
+          "K2": {
+            "depth": 1,
+            "per_depth": [
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.15523738339102383,
+                "stab_jaccard": 0.5,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.07346448288644739,
+                "stab_jaccard": 0.5,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.05306753016950342,
+                "stab_jaccard": 0.5,
+                "stab_size": 1
+              }
+            ],
+            "ari": 1.0,
+            "fiber_ratio": 0.07346448288644739,
+            "stab_jaccard": 0.5,
+            "stab_size": 1,
+            "generator_match": {
+              "jaccard": 0.5,
+              "is_subgroup": true,
+              "elements": [
+                0,
+                0
+              ],
+              "nuisance_shifts": [
+                0,
+                0
+              ],
+              "implements_nuisance_rotation": false,
+              "mean_residual": 1.3198734007379676
+            }
+          },
+          "K22": {
+            "depth": 1,
+            "per_depth": [
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.11381550620753979,
+                "stab_jaccard": 0.5,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.06150622752974231,
+                "stab_jaccard": 0.5,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.049082602277979524,
+                "stab_jaccard": 0.5,
+                "stab_size": 1
+              }
+            ],
+            "ari": 1.0,
+            "fiber_ratio": 0.06150622752974231,
+            "stab_jaccard": 0.5,
+            "stab_size": 1,
+            "generator_match": {
+              "jaccard": 0.5,
+              "is_subgroup": true,
+              "elements": [
+                0,
+                0
+              ],
+              "nuisance_shifts": [
+                0,
+                0
+              ],
+              "implements_nuisance_rotation": false,
+              "mean_residual": 1.2930491223283427
+            }
+          },
+          "K3": {
+            "depth": 2,
+            "per_depth": [
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.1660875776070499,
+                "stab_jaccard": 0.3333333333333333,
+                "stab_size": 1
+              },
+              {
+                "ari": 0.8880233690360273,
+                "fiber_ratio": 0.1368482195448543,
+                "stab_jaccard": 0.3333333333333333,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.061214865342967446,
+                "stab_jaccard": 0.3333333333333333,
+                "stab_size": 1
+              }
+            ],
+            "ari": 1.0,
+            "fiber_ratio": 0.061214865342967446,
+            "stab_jaccard": 0.3333333333333333,
+            "stab_size": 1,
+            "generator_match": {
+              "jaccard": 0.3333333333333333,
+              "is_subgroup": true,
+              "elements": [
+                0,
+                0,
+                0
+              ],
+              "nuisance_shifts": [
+                0,
+                0,
+                0
+              ],
+              "implements_nuisance_rotation": false,
+              "mean_residual": 1.0326689206004362
+            }
+          },
+          "K4": {
+            "depth": 2,
+            "per_depth": [
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.1058663220446051,
+                "stab_jaccard": 0.25,
+                "stab_size": 1
+              },
+              {
+                "ari": 0.8894989704873026,
+                "fiber_ratio": 0.24072877668769874,
+                "stab_jaccard": 0.25,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.08482718895750986,
+                "stab_jaccard": 0.25,
+                "stab_size": 1
+              }
+            ],
+            "ari": 1.0,
+            "fiber_ratio": 0.08482718895750986,
+            "stab_jaccard": 0.25,
+            "stab_size": 1,
+            "generator_match": {
+              "jaccard": 0.25,
+              "is_subgroup": true,
+              "elements": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "nuisance_shifts": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "implements_nuisance_rotation": false,
+              "mean_residual": 0.9005627042498277
+            }
+          }
+        },
+        "joint": {
+          "K2+K22": {
+            "recovered": [
+              0
+            ],
+            "true": [
+              0
+            ],
+            "jaccard": 1.0
+          },
+          "K2+K3": {
+            "recovered": [
+              0
+            ],
+            "true": [
+              0
+            ],
+            "jaccard": 1.0
+          },
+          "K2+K4": {
+            "recovered": [
+              0
+            ],
+            "true": [
+              0
+            ],
+            "jaccard": 1.0
+          },
+          "K22+K3": {
+            "recovered": [
+              0
+            ],
+            "true": [
+              0
+            ],
+            "jaccard": 1.0
+          },
+          "K22+K4": {
+            "recovered": [
+              0
+            ],
+            "true": [
+              0,
+              5
+            ],
+            "jaccard": 0.5
+          },
+          "K3+K4": {
+            "recovered": [
+              0
+            ],
+            "true": [
+              0
+            ],
+            "jaccard": 1.0
+          }
+        }
+      }
+    ],
+    "identity": [
+      {
+        "acc": {
+          "K2": 1.0,
+          "K22": 1.0,
+          "K3": 1.0,
+          "K4": 1.0
+        },
+        "time": 8.757750272750854,
+        "tasks": {
+          "K2": {
+            "depth": 2,
+            "per_depth": [
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.09456011070442802,
+                "stab_jaccard": 0.5,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.014885575111724164,
+                "stab_jaccard": 1.0,
+                "stab_size": 2
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.0025517030759541516,
+                "stab_jaccard": 1.0,
+                "stab_size": 2
+              }
+            ],
+            "ari": 1.0,
+            "fiber_ratio": 0.0025517030759541516,
+            "stab_jaccard": 1.0,
+            "stab_size": 2
+          },
+          "K22": {
+            "depth": 2,
+            "per_depth": [
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.08427259235255997,
+                "stab_jaccard": 0.5,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.018333129540985607,
+                "stab_jaccard": 1.0,
+                "stab_size": 2
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.0021874694026428362,
+                "stab_jaccard": 1.0,
+                "stab_size": 2
+              }
+            ],
+            "ari": 1.0,
+            "fiber_ratio": 0.0021874694026428362,
+            "stab_jaccard": 1.0,
+            "stab_size": 2
+          },
+          "K3": {
+            "depth": 1,
+            "per_depth": [
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.17945608634759397,
+                "stab_jaccard": 0.3333333333333333,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.039726034158259226,
+                "stab_jaccard": 0.3333333333333333,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.006063988827572238,
+                "stab_jaccard": 1.0,
+                "stab_size": 3
+              }
+            ],
+            "ari": 1.0,
+            "fiber_ratio": 0.039726034158259226,
+            "stab_jaccard": 0.3333333333333333,
+            "stab_size": 1
+          },
+          "K4": {
+            "depth": 1,
+            "per_depth": [
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.35057488897462663,
+                "stab_jaccard": 0.25,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.06439978529946094,
+                "stab_jaccard": 0.25,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.009051022108620363,
+                "stab_jaccard": 1.0,
+                "stab_size": 4
+              }
+            ],
+            "ari": 1.0,
+            "fiber_ratio": 0.06439978529946094,
+            "stab_jaccard": 0.25,
+            "stab_size": 1
+          }
+        },
+        "joint": {
+          "K2+K22": {
+            "recovered": [
+              0
+            ],
+            "true": [
+              0
+            ],
+            "jaccard": 1.0
+          },
+          "K2+K3": {
+            "recovered": [
+              0
+            ],
+            "true": [
+              0
+            ],
+            "jaccard": 1.0
+          },
+          "K2+K4": {
+            "recovered": [
+              0
+            ],
+            "true": [
+              0
+            ],
+            "jaccard": 1.0
+          },
+          "K22+K3": {
+            "recovered": [
+              0
+            ],
+            "true": [
+              0
+            ],
+            "jaccard": 1.0
+          },
+          "K22+K4": {
+            "recovered": [
+              0,
+              5
+            ],
+            "true": [
+              0,
+              5
+            ],
+            "jaccard": 1.0
+          },
+          "K3+K4": {
+            "recovered": [
+              0
+            ],
+            "true": [
+              0
+            ],
+            "jaccard": 1.0
+          }
+        }
+      },
+      {
+        "acc": {
+          "K2": 1.0,
+          "K22": 1.0,
+          "K3": 1.0,
+          "K4": 1.0
+        },
+        "time": 9.308903217315674,
+        "tasks": {
+          "K2": {
+            "depth": 2,
+            "per_depth": [
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.08058124542244645,
+                "stab_jaccard": 0.5,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.019293193380538854,
+                "stab_jaccard": 1.0,
+                "stab_size": 2
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.002723086531144706,
+                "stab_jaccard": 1.0,
+                "stab_size": 2
+              }
+            ],
+            "ari": 1.0,
+            "fiber_ratio": 0.002723086531144706,
+            "stab_jaccard": 1.0,
+            "stab_size": 2
+          },
+          "K22": {
+            "depth": 2,
+            "per_depth": [
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.08206160389486834,
+                "stab_jaccard": 0.5,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.013923176741417796,
+                "stab_jaccard": 1.0,
+                "stab_size": 2
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.0034652676605440636,
+                "stab_jaccard": 1.0,
+                "stab_size": 2
+              }
+            ],
+            "ari": 1.0,
+            "fiber_ratio": 0.0034652676605440636,
+            "stab_jaccard": 1.0,
+            "stab_size": 2
+          },
+          "K3": {
+            "depth": 2,
+            "per_depth": [
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.2183106586786583,
+                "stab_jaccard": 0.3333333333333333,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.04031046951499669,
+                "stab_jaccard": 0.3333333333333333,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.005706196294671119,
+                "stab_jaccard": 1.0,
+                "stab_size": 3
+              }
+            ],
+            "ari": 1.0,
+            "fiber_ratio": 0.005706196294671119,
+            "stab_jaccard": 1.0,
+            "stab_size": 3
+          },
+          "K4": {
+            "depth": 1,
+            "per_depth": [
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.3108514094564861,
+                "stab_jaccard": 0.25,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.06457590494520443,
+                "stab_jaccard": 0.25,
+                "stab_size": 1
+              },
+              {
+                "ari": 1.0,
+                "fiber_ratio": 0.009372230094168469,
+                "stab_jaccard": 1.0,
+                "stab_size": 4
+              }
+            ],
+            "ari": 1.0,
+            "fiber_ratio": 0.06457590494520443,
+            "stab_jaccard": 0.25,
+            "stab_size": 1
+          }
+        },
+        "joint": {
+          "K2+K22": {
+            "recovered": [
+              0
+            ],
+            "true": [
+              0
+            ],
+            "jaccard": 1.0
+          },
+          "K2+K3": {
+            "recovered": [
+              0
+            ],
+            "true": [
+              0
+            ],
+            "jaccard": 1.0
+          },
+          "K2+K4": {
+            "recovered": [
+              0
+            ],
+            "true": [
+              0
+            ],
+            "jaccard": 1.0
+          },
+          "K22+K3": {
+            "recovered": [
+              0
+            ],
+            "true": [
+              0
+            ],
+            "jaccard": 1.0
+          },
+          "K22+K4": {
+            "recovered": [
+              0,
+              5
+            ],
+            "true": [
+              0,
+              5
+            ],
+            "jaccard": 1.0
+          },
+          "K3+K4": {
+            "recovered": [
+              0
+            ],
+            "true": [
+              0
+            ],
+            "jaccard": 1.0
+          }
+        }
+      }
+    ]
+  }
+}

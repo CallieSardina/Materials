@@ -1,0 +1,58 @@
+{
+  "input_cif_count": 68,
+  "parsed_structure_count": 68,
+  "chgnet_valid_base_structure_count": 67,
+  "base_feature_failure_count": 1,
+  "failure_record_count": 1,
+  "chgnet_crystal_feature_pooling_verdict": "neither a plain sum nor a mean of the returned atom features",
+  "median_rel_err_vs_sum_atom_features": 5.034817513303676,
+  "median_rel_err_vs_mean_atom_features": 0.9472613198651803,
+  "successful_supercell_count": 67,
+  "median_norm_ratio_supercell_over_cell": 1.9999999969318007,
+  "median_cosine_supercell_vs_cell": 0.9999999999999946,
+  "description_changes": [
+    "rotation",
+    "origin shift",
+    "atom order",
+    "cell basis",
+    "supercell",
+    "all combined"
+  ],
+  "successful_transformed_structure_counts": {
+    "rotation": 67,
+    "origin shift": 67,
+    "atom order": 67,
+    "cell basis": 67,
+    "supercell": 67,
+    "all combined": 67
+  },
+  "defect_supercell": 1.6006756768621402,
+  "map_correlations": [
+    {
+      "readout": "raw crystal_fea",
+      "rho_axis1_vs_n_atoms": -0.8345521780970416,
+      "rho_axis2_vs_n_atoms": 0.6371323121642533,
+      "rho_norm_vs_n_atoms": 0.9928815854748475,
+      "n_structures": 67,
+      "method": "UMAP"
+    },
+    {
+      "readout": "crystal_fea / n_atoms",
+      "rho_axis1_vs_n_atoms": -0.08916318769526214,
+      "rho_axis2_vs_n_atoms": -0.25486095577654977,
+      "rho_norm_vs_n_atoms": -0.25329492816109594,
+      "n_structures": 67,
+      "method": "UMAP"
+    },
+    {
+      "readout": "mean of atom features",
+      "rho_axis1_vs_n_atoms": 0.06806196944087788,
+      "rho_axis2_vs_n_atoms": 0.24235281213004037,
+      "rho_norm_vs_n_atoms": -0.5746919803173122,
+      "n_structures": 67,
+      "method": "UMAP"
+    }
+  ],
+  "seed": 0,
+  "neighbor_diagnostic_cutoff_angstrom": 6.0
+}

@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_Se
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.74665612
+_cell_length_b   10.87287350
+_cell_length_c   2.66332996
+_cell_angle_alpha   90.00014659
+_cell_angle_beta   96.01030895
+_cell_angle_gamma   90.00004227
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Se
+_chemical_formula_sum   Se4
+_cell_volume   194.29606869
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Se  Se0  1  0.86541981  0.54091033  0.66281168  1
+  Se  Se1  1  0.13458090  0.04091048  0.33719123  1
+  Se  Se2  1  0.63491688  0.68908962  0.85032758  1
+  Se  Se3  1  0.36508242  0.18908956  0.14966951  1

@@ -1,0 +1,67 @@
+{
+  "target": "formation_energy_per_atom",
+  "model": "quotientnet",
+  "fit_on": "heldout",
+  "n_crystals": 169,
+  "cv_R2": {
+    "linear (ridge)": 0.6071705804145395,
+    "kNN (k=5)": 0.6033169092151353,
+    "RBF kernel ridge": 0.6312683832238284
+  },
+  "nonlinear_minus_linear_R2": 0.02409780280928886,
+  "regions": [
+    {
+      "region": 0,
+      "n": 25,
+      "local_vs_global_cosine": 0.20827195510770447,
+      "half_vs_half_cosine_mean": 0.3819118847812252,
+      "half_vs_half_cosine_5_95": [
+        0.003228814057904785,
+        0.7023326705617468
+      ],
+      "own_direction": false
+    },
+    {
+      "region": 1,
+      "n": 67,
+      "local_vs_global_cosine": 0.19235848158850904,
+      "half_vs_half_cosine_mean": 0.3454280977184231,
+      "half_vs_half_cosine_5_95": [
+        0.096572598216237,
+        0.6910343895052641
+      ],
+      "own_direction": false
+    },
+    {
+      "region": 2,
+      "n": 28,
+      "local_vs_global_cosine": 0.042935237917013244,
+      "half_vs_half_cosine_mean": 0.20258692972338344,
+      "half_vs_half_cosine_5_95": [
+        -0.13386694870133273,
+        0.7003544091047944
+      ],
+      "own_direction": false
+    },
+    {
+      "region": 3,
+      "n": 15,
+      "skipped": "too small or constant target"
+    },
+    {
+      "region": 4,
+      "n": 34,
+      "local_vs_global_cosine": 0.33082075741652606,
+      "half_vs_half_cosine_mean": -0.003453586613310011,
+      "half_vs_half_cosine_5_95": [
+        -0.28519050916175637,
+        0.4884950620444559
+      ],
+      "own_direction": false
+    }
+  ],
+  "mean_local_cosine": 0.19359660800743822,
+  "regions_with_own_direction": "0 of 4",
+  "geodesic_over_euclidean_median": 1.5967617748941079,
+  "reading": "cv_R2 is leakage-free when fit_on='heldout'. A small nonlinear-minus-linear gap, local cosines near 1 and a path ratio near 1 mean one straight direction suffices. A region has its own direction when its half-vs-half cosine (5th percentile) exceeds its local-vs-global cosine; many such regions mean steering must follow a curved path."
+}

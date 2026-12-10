@@ -1,0 +1,2 @@
+structure,stage,formula,n_atoms,exception_type,reason
+mp-aaacszze,base_feature_extraction,Ag2Se,9,ValueError,Structure graph_id=None has 2 isolated atom(s) with atom_graph_cutoff=6. CHGNet calculation will likely go wrong

@@ -1,0 +1,186 @@
+{
+  "acc": {
+    "K2": 1.0,
+    "K22": 1.0,
+    "K3": 1.0,
+    "K4": 1.0
+  },
+  "tasks": {
+    "K2": [
+      {
+        "depth": 0,
+        "jaccard": 1.0,
+        "is_subgroup": true,
+        "residual": 0.907647454593685,
+        "final": {
+          "step": 500,
+          "invariance": 0.005634750239551067,
+          "dist": 0.02915489487349987,
+          "orbit": 0.3850482404232025
+        },
+        "control_jaccard": 0.5,
+        "control_residual": 0.5027552686217582
+      },
+      {
+        "depth": 1,
+        "jaccard": 1.0,
+        "is_subgroup": true,
+        "residual": 1.081425206317711,
+        "final": {
+          "step": 500,
+          "invariance": 0.007830956019461155,
+          "dist": 0.033352602273225784,
+          "orbit": 0.39022883772850037
+        },
+        "control_jaccard": 0.5,
+        "control_residual": 0.5326694468063256
+      },
+      {
+        "depth": 2,
+        "jaccard": 1.0,
+        "is_subgroup": true,
+        "residual": 0.7654306130585264,
+        "final": {
+          "step": 500,
+          "invariance": 0.005415426101535559,
+          "dist": 0.0318082757294178,
+          "orbit": 0.41268426179885864
+        },
+        "control_jaccard": 0.5,
+        "control_residual": 0.5717950836217565
+      }
+    ],
+    "K22": [
+      {
+        "depth": 0,
+        "jaccard": 1.0,
+        "is_subgroup": true,
+        "residual": 0.9285137663290876,
+        "final": {
+          "step": 500,
+          "invariance": 0.004323264583945274,
+          "dist": 0.02227444387972355,
+          "orbit": 0.5754981637001038
+        },
+        "control_jaccard": 0.5,
+        "control_residual": 0.5027552686217582
+      },
+      {
+        "depth": 1,
+        "jaccard": 1.0,
+        "is_subgroup": true,
+        "residual": 0.893957804696688,
+        "final": {
+          "step": 500,
+          "invariance": 0.004253914579749107,
+          "dist": 0.0253907460719347,
+          "orbit": 0.5582996606826782
+        },
+        "control_jaccard": 0.5,
+        "control_residual": 0.5326694468063256
+      },
+      {
+        "depth": 2,
+        "jaccard": 1.0,
+        "is_subgroup": true,
+        "residual": 0.80946063086698,
+        "final": {
+          "step": 500,
+          "invariance": 0.004623946268111467,
+          "dist": 0.0323004424571991,
+          "orbit": 0.3414640724658966
+        },
+        "control_jaccard": 0.5,
+        "control_residual": 0.5717950836217565
+      }
+    ],
+    "K3": [
+      {
+        "depth": 0,
+        "jaccard": 0.3333333333333333,
+        "is_subgroup": true,
+        "residual": 1.0898434721212973,
+        "final": {
+          "step": 500,
+          "invariance": 0.008220015093684196,
+          "dist": 0.030472688376903534,
+          "orbit": 0.6029237508773804
+        },
+        "control_jaccard": 0.3333333333333333,
+        "control_residual": 0.377066420302352
+      },
+      {
+        "depth": 1,
+        "jaccard": 0.3333333333333333,
+        "is_subgroup": true,
+        "residual": 1.0375650170705002,
+        "final": {
+          "step": 500,
+          "invariance": 0.005378087051212788,
+          "dist": 0.03496677055954933,
+          "orbit": 0.5422932505607605
+        },
+        "control_jaccard": 0.3333333333333333,
+        "control_residual": 0.3995021139316084
+      },
+      {
+        "depth": 2,
+        "jaccard": 0.3333333333333333,
+        "is_subgroup": true,
+        "residual": 1.0694267149440089,
+        "final": {
+          "step": 500,
+          "invariance": 0.005453632678836584,
+          "dist": 0.041996393352746964,
+          "orbit": 0.4785018563270569
+        },
+        "control_jaccard": 0.3333333333333333,
+        "control_residual": 0.42884630289085535
+      }
+    ],
+    "K4": [
+      {
+        "depth": 0,
+        "jaccard": 0.25,
+        "is_subgroup": true,
+        "residual": 0.9444827091786386,
+        "final": {
+          "step": 500,
+          "invariance": 0.011046427302062511,
+          "dist": 0.036058053374290466,
+          "orbit": 0.5638977289199829
+        },
+        "control_jaccard": 0.25,
+        "control_residual": 0.3351701860064981
+      },
+      {
+        "depth": 1,
+        "jaccard": 0.25,
+        "is_subgroup": true,
+        "residual": 0.9339845591015674,
+        "final": {
+          "step": 500,
+          "invariance": 0.003154072444885969,
+          "dist": 0.03703582286834717,
+          "orbit": 0.6951260566711426
+        },
+        "control_jaccard": 0.25,
+        "control_residual": 0.35511297734949004
+      },
+      {
+        "depth": 2,
+        "jaccard": 0.5,
+        "is_subgroup": false,
+        "residual": 0.9056157467728466,
+        "final": {
+          "step": 500,
+          "invariance": 0.0022185025736689568,
+          "dist": 0.04889474809169769,
+          "orbit": 0.4776779115200043
+        },
+        "control_jaccard": 0.25,
+        "control_residual": 0.3811967224145043
+      }
+    ]
+  }
+}

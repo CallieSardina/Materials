@@ -1,0 +1,14 @@
+{
+  "model": "File-level features (baseline)",
+  "structures_evaluated": 68,
+  "final_layer": "file features",
+  "max_final_defect_over_description_changes": 1.84064969316232,
+  "worst_description_change": "supercell",
+  "description_noise_rel": 9.588161655522956,
+  "min_distance_between_distinct_crystals_rel": 0.0001866088519473635,
+  "distinct_pairs_within_description_noise": 2265,
+  "distinct_pairs_total": 2265,
+  "mirror_change_chiral_min": 0.01526551741629281,
+  "mirror_change_chiral_max": 0.5495586269865411,
+  "mirror_change_achiral_max": 0.48849655732136993
+}

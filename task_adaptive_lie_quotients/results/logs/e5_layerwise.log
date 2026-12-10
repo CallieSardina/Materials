@@ -1,0 +1,6 @@
+[  400] loss 0.019 | K2:1.000 K22:1.000 K3:1.000 K4:1.000 sign:1.000
+[  800] loss 0.028 | K2:1.000 K22:1.000 K3:1.000 K4:1.000 sign:1.000
+saved /home/claude/talq/results/e5_layerwise.json
+[  400] loss -0.741 orbit 0.519 dist 0.0495 | K2:1.000 K22:1.000 K3:1.000 K4:1.000 sign:1.000
+[  800] loss -1.074 orbit 0.578 dist 0.0387 | K2:1.000 K22:1.000 K3:1.000 K4:1.000 sign:1.000
+saved /home/claude/talq/results/e5_layerwise.json

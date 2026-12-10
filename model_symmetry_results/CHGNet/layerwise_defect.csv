@@ -1,0 +1,34 @@
+layer_index,layer,change,level,defect
+0,atom_conv_layers.0,rotation,structure,1.4345953082157276e-13
+0,atom_conv_layers.0,origin shift,structure,6.873599183322004e-14
+0,atom_conv_layers.0,atom order,structure,2.268918864909656e-14
+0,atom_conv_layers.0,cell basis,structure,6.240786967065537e-14
+0,atom_conv_layers.0,supercell,structure,7.486090740360662e-14
+0,atom_conv_layers.0,all combined,structure,1.7624924685943205e-13
+1,atom_conv_layers.1,rotation,structure,1.328105377410016e-12
+1,atom_conv_layers.1,origin shift,structure,3.336851194662982e-13
+1,atom_conv_layers.1,atom order,structure,3.518179806727764e-14
+1,atom_conv_layers.1,cell basis,structure,2.4649694178174864e-13
+1,atom_conv_layers.1,supercell,structure,2.43141336057906e-13
+1,atom_conv_layers.1,all combined,structure,2.262495746307991e-12
+2,atom_conv_layers.2,rotation,structure,5.002530507891567e-12
+2,atom_conv_layers.2,origin shift,structure,1.1102240004071118e-12
+2,atom_conv_layers.2,atom order,structure,6.294341133375458e-14
+2,atom_conv_layers.2,cell basis,structure,8.041552449974954e-13
+2,atom_conv_layers.2,supercell,structure,1.1566287207512294e-12
+2,atom_conv_layers.2,all combined,structure,5.713689937847377e-12
+3,atom_conv_layers.3,rotation,structure,8.084091555893291e-12
+3,atom_conv_layers.3,origin shift,structure,4.892058980132674e-12
+3,atom_conv_layers.3,atom order,structure,2.641567520278443e-13
+3,atom_conv_layers.3,cell basis,structure,6.110854443991398e-12
+3,atom_conv_layers.3,supercell,structure,2.0433854261425743e-12
+3,atom_conv_layers.3,all combined,structure,1.0690091173382044e-11
+4,crystal_fea (model readout),rotation,structure,8.50109370918728e-14
+4,crystal_fea (model readout),origin shift,structure,8.257852951790157e-14
+4,crystal_fea (model readout),atom order,structure,5.344374370678563e-14
+4,crystal_fea (model readout),cell basis,structure,2.384659852396054e-13
+4,crystal_fea (model readout),supercell,structure,1.601308822631836
+4,crystal_fea (model readout),all combined,structure,1.6013084650039673
+4,final per-atom features,rotation,node,1.863468147150771e-12
+4,final per-atom features,origin shift,node,1.265913589232337e-12
+4,final per-atom features,atom order,node,1.49317827525218e-13

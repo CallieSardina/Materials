@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Ag2Se
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.84002626
+_cell_length_b   7.25037472
+_cell_length_c   7.46307951
+_cell_angle_alpha   89.99996643
+_cell_angle_beta   89.99999647
+_cell_angle_gamma   89.99997843
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ag2Se
+_chemical_formula_sum   'Ag8 Se4'
+_cell_volume   261.89441639
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ag  Ag0  1  -0.00400340  0.10322861  0.25187564  1
+  Ag  Ag1  1  1.00400479  0.10322854  0.74812481  1
+  Ag  Ag2  1  0.49999821  0.59175725  0.00000109  1
+  Ag  Ag3  1  0.50400420  0.89677091  0.25187653  1
+  Ag  Ag4  1  -0.00000165  0.40824314  0.00000081  1
+  Ag  Ag5  1  -0.00000210  0.40983822  0.49999899  1
+  Ag  Ag6  1  0.49599713  0.89677247  0.74812461  1
+  Ag  Ag7  1  0.49999775  0.59016168  0.50000088  1
+  Se  Se8  1  0.48934221  0.27594089  0.24952347  1
+  Se  Se9  1  0.51065916  0.27594024  0.75047579  1
+  Se  Se10  1  -0.01065547  0.72405925  0.75047503  1
+  Se  Se11  1  1.01065917  0.72405878  0.24952235  1

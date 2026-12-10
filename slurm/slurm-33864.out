@@ -1,0 +1,40 @@
+styx.cs.ucsb.edu
+Loaded 55 materials.
+
+Device: cuda
+Loading pretrained CrystaLLM...
+number of parameters: 25.36M
+Model loaded.
+Transformer layers: 8
+Hidden dimension: 512
+Maximum sequence length: 1024
+Vocabulary size: 371
+CrystaLLM tokenizer loaded.
+Vocabulary size: 371
+
+Extracting CrystaLLM representations...
+  0%|          | 0/55 [00:00<?, ?it/s]  2%|▏         | 1/55 [00:00<00:05,  9.17it/s] 33%|███▎      | 18/55 [00:00<00:00, 99.56it/s] 53%|█████▎    | 29/55 [00:00<00:00, 96.51it/s] 78%|███████▊  | 43/55 [00:00<00:00, 111.36it/s]100%|██████████| 55/55 [00:00<00:00, 112.37it/s]100%|██████████| 55/55 [00:00<00:00, 102.46it/s]
+
+Embedding extraction complete.
+Structures: 55
+Dimensions: 512
+Failures: 0
+
+Generating UMAP...
+
+============================================================
+CRYSTALLM EMBEDDING ANALYSIS COMPLETE
+============================================================
+Embedding matrix: (55, 512)
+Successfully embedded: 55
+Output directory: /home/calliesardina/materials/Ag_Sn_Se_Analysis/CrystaLLM
+Plots: /home/calliesardina/materials/Ag_Sn_Se_Analysis/CrystaLLM/plots
+
+Generated plots:
+crystallm_umap_ag.png
+crystallm_umap_bandgap.png
+crystallm_umap_chemical_system.png
+crystallm_umap_crystal_system.png
+crystallm_umap_energy.png
+crystallm_umap_se.png
+crystallm_umap_sn.png

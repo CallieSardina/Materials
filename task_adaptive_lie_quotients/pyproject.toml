@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "talq"
+version = "0.1.0"
+description = "Task-Adapted Lie Quotients: per-task learned symmetry quotients at every layer"
+requires-python = ">=3.9"
+dependencies = ["torch>=2.1", "numpy", "scipy", "scikit-learn", "matplotlib", "pyyaml"]
+
+[project.optional-dependencies]
+real = ["transformers>=4.40", "datasets", "torchvision", "torch_geometric", "rdkit", "pillow", "tqdm"]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["talq*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

@@ -1,0 +1,90 @@
+{
+  "S3": {
+    "selected_correct": [
+      true,
+      true
+    ],
+    "ranks": [
+      3,
+      3
+    ],
+    "expected_ranks": [
+      3,
+      3
+    ],
+    "angles_deg": [
+      0.0,
+      60.0,
+      60.0
+    ],
+    "angles_true_deg": [
+      0.0,
+      60.0,
+      60.0
+    ],
+    "spectrum": [
+      2.0,
+      1.5,
+      1.5,
+      0.5,
+      0.5,
+      -0.0
+    ],
+    "spectrum_true": [
+      2.0,
+      1.5,
+      1.5,
+      0.5,
+      0.5,
+      0.0
+    ],
+    "max_projector_error": 3.3306690738754696e-16
+  },
+  "D4": {
+    "selected_correct": [
+      true,
+      true
+    ],
+    "ranks": [
+      4,
+      4
+    ],
+    "expected_ranks": [
+      4,
+      4
+    ],
+    "angles_deg": [
+      0.0,
+      0.0,
+      90.0,
+      90.0
+    ],
+    "angles_true_deg": [
+      0.0,
+      0.0,
+      90.0,
+      90.0
+    ],
+    "spectrum": [
+      2.0,
+      2.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      -0.0
+    ],
+    "spectrum_true": [
+      2.0,
+      2.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      -0.0,
+      -0.0
+    ],
+    "max_projector_error": 4.440892098500626e-16
+  }
+}

@@ -1,0 +1,14 @@
+source_system,source_material_id,source_formula,old_element,new_element,substitution,cif_path
+Ag-Sn-S,mp-aaacqayq,Ag4Sn3S8,S,Se,S_to_Se,/home/calliesardina/materials/Ag_Sn_Se_Analysis/Discovery_Experiments/substitution_sources/S_to_Se_mp-aaacqayq.cif
+Ag-Sn-S,mp-aaabeesm,Ag5(Sn3S8)2,S,Se,S_to_Se,/home/calliesardina/materials/Ag_Sn_Se_Analysis/Discovery_Experiments/substitution_sources/S_to_Se_mp-aaabeesm.cif
+Ag-Sn-S,mp-aaaaaxdt,Ag8SnS6,S,Se,S_to_Se,/home/calliesardina/materials/Ag_Sn_Se_Analysis/Discovery_Experiments/substitution_sources/S_to_Se_mp-aaaaaxdt.cif
+Ag-Sn-S,mp-aaacrybl,AgSnS2,S,Se,S_to_Se,/home/calliesardina/materials/Ag_Sn_Se_Analysis/Discovery_Experiments/substitution_sources/S_to_Se_mp-aaacrybl.cif
+Cu-Sn-Se,mp-aaaaargk,Cu2SnSe3,Cu,Ag,Cu_to_Ag,/home/calliesardina/materials/Ag_Sn_Se_Analysis/Discovery_Experiments/substitution_sources/Cu_to_Ag_mp-aaaaargk.cif
+Cu-Sn-Se,mp-aaacpvcj,Cu2SnSe3,Cu,Ag,Cu_to_Ag,/home/calliesardina/materials/Ag_Sn_Se_Analysis/Discovery_Experiments/substitution_sources/Cu_to_Ag_mp-aaacpvcj.cif
+Cu-Sn-Se,mp-aaacqhkr,Cu2SnSe3,Cu,Ag,Cu_to_Ag,/home/calliesardina/materials/Ag_Sn_Se_Analysis/Discovery_Experiments/substitution_sources/Cu_to_Ag_mp-aaacqhkr.cif
+Cu-Sn-Se,mp-aaacrthq,Cu2SnSe3,Cu,Ag,Cu_to_Ag,/home/calliesardina/materials/Ag_Sn_Se_Analysis/Discovery_Experiments/substitution_sources/Cu_to_Ag_mp-aaacrthq.cif
+Cu-Sn-Se,mp-aaacrtob,Cu2SnSe3,Cu,Ag,Cu_to_Ag,/home/calliesardina/materials/Ag_Sn_Se_Analysis/Discovery_Experiments/substitution_sources/Cu_to_Ag_mp-aaacrtob.cif
+Cu-Sn-Se,mp-aaadbbsq,Cu2SnSe4,Cu,Ag,Cu_to_Ag,/home/calliesardina/materials/Ag_Sn_Se_Analysis/Discovery_Experiments/substitution_sources/Cu_to_Ag_mp-aaadbbsq.cif
+Cu-Sn-Se,mp-aaackuuf,Cu5Sn2Se7,Cu,Ag,Cu_to_Ag,/home/calliesardina/materials/Ag_Sn_Se_Analysis/Discovery_Experiments/substitution_sources/Cu_to_Ag_mp-aaackuuf.cif
+Ag-Ge-Se,mp-aaackkms,Ag2GeSe3,Ge,Sn,Ge_to_Sn,/home/calliesardina/materials/Ag_Sn_Se_Analysis/Discovery_Experiments/substitution_sources/Ge_to_Sn_mp-aaackkms.cif
+Ag-Ge-Se,mp-aaaabbio,Ag8GeSe6,Ge,Sn,Ge_to_Sn,/home/calliesardina/materials/Ag_Sn_Se_Analysis/Discovery_Experiments/substitution_sources/Ge_to_Sn_mp-aaaabbio.cif

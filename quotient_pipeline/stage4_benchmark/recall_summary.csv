@@ -1,0 +1,4 @@
+method,known,composition_recall,structure_recall,relaxations,structures_recovered_per_100_relaxations
+guided,11,0.09090909090909091,0.0,300,0.0
+substitution,11,0.9090909090909091,0.8181818181818182,93,9.67741935483871
+wyckoff,11,0.18181818181818182,0.0,300,0.0

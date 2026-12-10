@@ -1,0 +1,55 @@
+layer_index,layer,change,level,defect
+0,token + position embedding,rotation,structure,0.013120329938828945
+0,token + position embedding,origin shift,structure,0.07040904462337494
+0,token + position embedding,atom order,structure,0.013120329938828945
+0,token + position embedding,cell basis,structure,0.010108604095876217
+0,token + position embedding,supercell,structure,0.7231277823448181
+0,token + position embedding,all combined,structure,0.65742427110672
+1,block 0,rotation,structure,0.024289332330226898
+1,block 0,origin shift,structure,0.04519893229007721
+1,block 0,atom order,structure,0.023762309923768044
+1,block 0,cell basis,structure,0.007550255861133337
+1,block 0,supercell,structure,0.8521179556846619
+1,block 0,all combined,structure,0.39945900440216064
+2,block 1,rotation,structure,0.04864347353577614
+2,block 1,origin shift,structure,0.074654221534729
+2,block 1,atom order,structure,0.05046701803803444
+2,block 1,cell basis,structure,0.010109814815223217
+2,block 1,supercell,structure,0.6141446828842163
+2,block 1,all combined,structure,0.29132816195487976
+3,block 2,rotation,structure,0.0550365075469017
+3,block 2,origin shift,structure,0.0965733528137207
+3,block 2,atom order,structure,0.06287386268377304
+3,block 2,cell basis,structure,0.015500127337872982
+3,block 2,supercell,structure,0.5029043555259705
+3,block 2,all combined,structure,0.3044710159301758
+4,block 3,rotation,structure,0.058418311178684235
+4,block 3,origin shift,structure,0.11568577587604523
+4,block 3,atom order,structure,0.07013940066099167
+4,block 3,cell basis,structure,0.021015340462327003
+4,block 3,supercell,structure,0.5050249099731445
+4,block 3,all combined,structure,0.3419082760810852
+5,block 4,rotation,structure,0.07630714774131775
+5,block 4,origin shift,structure,0.1520538181066513
+5,block 4,atom order,structure,0.09469754248857498
+5,block 4,cell basis,structure,0.03199947997927666
+5,block 4,supercell,structure,0.6217923760414124
+5,block 4,all combined,structure,0.4075275957584381
+6,block 5,rotation,structure,0.08534462004899979
+6,block 5,origin shift,structure,0.19024956226348877
+6,block 5,atom order,structure,0.10899743437767029
+6,block 5,cell basis,structure,0.043706513941287994
+6,block 5,supercell,structure,0.712284505367279
+6,block 5,all combined,structure,0.4818403720855713
+7,block 6,rotation,structure,0.10020561516284943
+7,block 6,origin shift,structure,0.2541188597679138
+7,block 6,atom order,structure,0.1398262232542038
+7,block 6,cell basis,structure,0.05660449340939522
+7,block 6,supercell,structure,0.8172667026519775
+7,block 6,all combined,structure,0.5857768058776855
+8,block 7,rotation,structure,0.13675251603126526
+8,block 7,origin shift,structure,1.393161416053772
+8,block 7,atom order,structure,0.9885932207107544
+8,block 7,cell basis,structure,0.3092503845691681
+8,block 7,supercell,structure,0.9698027968406677
+8,block 7,all combined,structure,3.181577205657959

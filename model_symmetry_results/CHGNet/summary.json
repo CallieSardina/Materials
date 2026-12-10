@@ -1,0 +1,16 @@
+{
+  "model": "CHGNet",
+  "structures_evaluated": 68,
+  "final_layer": "crystal_fea (model readout)",
+  "max_final_defect_over_description_changes": 1.601308822631836,
+  "worst_description_change": "supercell",
+  "description_noise_rel": 7.903064250946045,
+  "min_distance_between_distinct_crystals_rel": 0.0009497352875769138,
+  "distinct_pairs_within_description_noise": 2265,
+  "distinct_pairs_total": 2265,
+  "mirror_change_chiral_min": 5.496443833408193e-08,
+  "mirror_change_chiral_max": 1.5744061556688393e-06,
+  "mirror_change_achiral_max": 5.996397248964058e-06,
+  "nodes_match_full_group_orbits": 1.0,
+  "nodes_match_proper_subgroup_orbits": 0.75
+}

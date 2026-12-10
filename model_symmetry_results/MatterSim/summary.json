@@ -1,0 +1,16 @@
+{
+  "model": "MatterSim",
+  "structures_evaluated": 55,
+  "final_layer": "model.graph_conv.3",
+  "max_final_defect_over_description_changes": 2.462035783579175e-11,
+  "worst_description_change": "rotation",
+  "description_noise_rel": 2.0330418919911608e-05,
+  "min_distance_between_distinct_crystals_rel": 0.003128453390672803,
+  "distinct_pairs_within_description_noise": 0,
+  "distinct_pairs_total": 1475,
+  "mirror_change_chiral_min": 2.8321653644525213e-07,
+  "mirror_change_chiral_max": 1.0967474736389704e-05,
+  "mirror_change_achiral_max": 6.654347089352086e-06,
+  "nodes_match_full_group_orbits": 1.0,
+  "nodes_match_proper_subgroup_orbits": 0.6909090909090909
+}

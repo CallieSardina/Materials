@@ -1,0 +1,28 @@
+[  300] loss -0.647 orbit 0.453 dist 0.0483 | u:1.000 v:1.000
+[  600] loss -0.818 orbit 0.443 dist 0.0470 | u:1.000 v:1.000
+[  300] loss -0.558 orbit 0.420 dist 0.0841 | u:1.000 v:1.000
+[  600] loss -0.865 orbit 0.469 dist 0.0473 | u:1.000 v:1.000
+[  300] loss -0.343 orbit 0.260 dist 0.0508 | u:1.000 v:1.000
+[  600] loss -0.820 orbit 0.449 dist 0.0504 | u:1.000 v:1.000
+saved /home/claude/talq/results/e3_handedness.json
+[  300] loss -0.711 orbit 0.498 dist 0.0516 | u:1.000 v:1.000
+[  600] loss -0.946 orbit 0.516 dist 0.0522 | u:1.000 v:1.000
+[  300] loss -0.313 orbit 0.252 dist 0.0664 | u:1.000 v:1.000
+[  600] loss -0.692 orbit 0.379 dist 0.0471 | u:1.000 v:1.000
+[  300] loss -0.532 orbit 0.391 dist 0.0658 | u:1.000 v:1.000
+[  600] loss -0.937 orbit 0.507 dist 0.0505 | u:1.000 v:1.000
+saved /home/claude/talq/results/e3_handedness.json
+[  300] loss -0.690 orbit 0.484 dist 0.0512 | u:1.000 v:1.000
+[  600] loss -0.963 orbit 0.524 dist 0.0504 | u:1.000 v:1.000
+[  300] loss -0.382 orbit 0.295 dist 0.0641 | u:1.000 v:1.000
+[  600] loss -0.862 orbit 0.465 dist 0.0481 | u:1.000 v:1.000
+[  300] loss -0.580 orbit 0.423 dist 0.0681 | u:1.000 v:1.000
+[  600] loss -0.892 orbit 0.486 dist 0.0536 | u:1.000 v:1.000
+saved /home/claude/talq/results/e3_handedness.json
+[  300] loss -0.640 orbit 0.454 dist 0.0544 | u:1.000 v:1.000
+[  600] loss -0.797 orbit 0.442 dist 0.0529 | u:1.000 v:1.000
+[  300] loss -0.338 orbit 0.270 dist 0.0700 | u:1.000 v:1.000
+[  600] loss -0.764 orbit 0.418 dist 0.0525 | u:1.000 v:1.000
+[  300] loss -0.567 orbit 0.411 dist 0.0613 | u:1.000 v:1.000
+[  600] loss -0.775 orbit 0.428 dist 0.0534 | u:1.000 v:1.000
+saved /home/claude/talq/results/e3_handedness.json

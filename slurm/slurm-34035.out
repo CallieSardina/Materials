@@ -1,5 +1,0 @@
-styx.cs.ucsb.edu
-  File "/home/calliesardina/materials/analyze_structural_rediscovery.py", line 379
-    print(f"Standard-tolerance structural matches: {int(results.query('tolerance == \"standard\"')['structure_match'].sum())}")
-                                                                                                                              ^
-SyntaxError: f-string expression part cannot include a backslash

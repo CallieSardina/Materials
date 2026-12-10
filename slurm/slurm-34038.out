@@ -1,91 +1,0 @@
-styx.cs.ucsb.edu
-
-[1] Downloading all MP phases in Ag-Sn-Se ...
-Querying Materials Project: Ag
-Retrieving SummaryDoc documents:   0%|          | 0/5 [00:00<?, ?it/s]Retrieving SummaryDoc documents: 100%|██████████| 5/5 [00:00<00:00, 180788.97it/s]
-  Retrieved 5 materials for Ag
-Querying Materials Project: Sn
-Retrieving SummaryDoc documents:   0%|          | 0/9 [00:00<?, ?it/s]Retrieving SummaryDoc documents: 100%|██████████| 9/9 [00:00<00:00, 381300.36it/s]
-  Retrieved 9 materials for Sn
-Querying Materials Project: Se
-Retrieving SummaryDoc documents:   0%|          | 0/10 [00:00<?, ?it/s]Retrieving SummaryDoc documents: 100%|██████████| 10/10 [00:00<00:00, 455902.61it/s]
-  Retrieved 10 materials for Se
-Querying Materials Project: Ag-Sn
-Retrieving SummaryDoc documents:   0%|          | 0/3 [00:00<?, ?it/s]Retrieving SummaryDoc documents: 100%|██████████| 3/3 [00:00<00:00, 114390.11it/s]
-  Retrieved 3 materials for Ag-Sn
-Querying Materials Project: Ag-Se
-Retrieving SummaryDoc documents:   0%|          | 0/14 [00:00<?, ?it/s]Retrieving SummaryDoc documents: 100%|██████████| 14/14 [00:00<00:00, 413522.93it/s]
-  Retrieved 14 materials for Ag-Se
-Querying Materials Project: Sn-Se
-Retrieving SummaryDoc documents:   0%|          | 0/11 [00:00<?, ?it/s]Retrieving SummaryDoc documents: 100%|██████████| 11/11 [00:00<00:00, 562650.54it/s]
-  Retrieved 11 materials for Sn-Se
-Querying Materials Project: Ag-Sn-Se
-Retrieving SummaryDoc documents:   0%|          | 0/3 [00:00<?, ?it/s]Retrieving SummaryDoc documents: 100%|██████████| 3/3 [00:00<00:00, 167772.16it/s]
-  Retrieved 3 materials for Ag-Sn-Se
-  55 unique MP structures across Ag-Sn-Se subsystems.
-
-[2] Downloading substitution source structures ...
-Querying Materials Project: Ag-Sn-S
-Retrieving SummaryDoc documents:   0%|          | 0/4 [00:00<?, ?it/s]Retrieving SummaryDoc documents: 100%|██████████| 4/4 [00:00<00:00, 180400.17it/s]
-  Retrieved 4 materials for Ag-Sn-S
-  Ag-Sn-S: 4 structures containing S
-Querying Materials Project: Cu-Sn-Se
-Retrieving SummaryDoc documents:   0%|          | 0/7 [00:00<?, ?it/s]Retrieving SummaryDoc documents: 100%|██████████| 7/7 [00:00<00:00, 362470.72it/s]
-  Retrieved 7 materials for Cu-Sn-Se
-  Cu-Sn-Se: 7 structures containing Cu
-Querying Materials Project: Ag-Ge-Se
-Retrieving SummaryDoc documents:   0%|          | 0/2 [00:00<?, ?it/s]Retrieving SummaryDoc documents: 100%|██████████| 2/2 [00:00<00:00, 116508.44it/s]
-  Retrieved 2 materials for Ag-Ge-Se
-  Ag-Ge-Se: 2 structures containing Ge
-
-[3] Generating substituted candidates ...
-Substitutions:   0%|          | 0/13 [00:00<?, ?it/s]Substitutions: 100%|██████████| 13/13 [00:00<00:00, 155.25it/s]
-  13 unique Ag-Sn-Se candidates (0 disordered skipped).
-
-Loading MatterSim model MatterSim-v1.0.0-5M.pth on cuda ...
-[32m2026-11-23 15:28:34.958 -08:00[0m | [1mINFO    [0m | [36mmattersim.forcefield.potential[0m:[36mfrom_checkpoint[0m:[36m880[0m - [1mThe pre-trained model is not found locally, attempting to download it from the server.[0m
-[32m2026-11-23 15:28:34.958 -08:00[0m | [1mINFO    [0m | [36mmattersim.utils.download_utils[0m:[36mdownload_file[0m:[36m20[0m - [1mDownloading file from https://raw.githubusercontent.com/microsoft/mattersim/main/pretrained_models/mattersim-v1.0.0-5M.pth to /home/calliesardina/.local/mattersim/pretrained_models/mattersim-v1.0.0-5M.pth[0m
-[32m2026-11-23 15:28:37.580 -08:00[0m | [1mINFO    [0m | [36mmattersim.utils.download_utils[0m:[36mdownload_file[0m:[36m26[0m - [1mFile downloaded to /home/calliesardina/.local/mattersim/pretrained_models/mattersim-v1.0.0-5M.pth[0m
-[32m2026-11-23 15:28:37.583 -08:00[0m | [1mINFO    [0m | [36mmattersim.forcefield.potential[0m:[36mfrom_checkpoint[0m:[36m887[0m - [1mLoading the pre-trained mattersim-v1.0.0-5M.pth model[0m
-
-[4] Relaxing MP phases and candidates with MatterSim ...
-Relaxing MP_competitors:   0%|          | 0/55 [00:00<?, ?it/s]/home/calliesardina/miniconda3/envs/ag_sn_se/lib/python3.11/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
-  warn_once(FP_FUSION_DEFAULT_WARNING)
-Relaxing MP_competitors:   2%|▏         | 1/55 [00:02<02:13,  2.47s/it]Relaxing MP_competitors:   4%|▎         | 2/55 [00:02<01:05,  1.24s/it]Relaxing MP_competitors:   5%|▌         | 3/55 [00:03<00:49,  1.05it/s]Relaxing MP_competitors:  11%|█         | 6/55 [00:03<00:17,  2.74it/s]Relaxing MP_competitors:  13%|█▎        | 7/55 [00:04<00:18,  2.65it/s]Relaxing MP_competitors:  15%|█▍        | 8/55 [00:04<00:16,  2.86it/s]Relaxing MP_competitors:  16%|█▋        | 9/55 [00:04<00:13,  3.45it/s]Relaxing MP_competitors:  20%|██        | 11/55 [00:05<00:12,  3.51it/s]Relaxing MP_competitors:  22%|██▏       | 12/55 [00:05<00:10,  4.04it/s]Relaxing MP_competitors:  25%|██▌       | 14/55 [00:05<00:11,  3.60it/s]Relaxing MP_competitors:  27%|██▋       | 15/55 [00:06<00:13,  2.89it/s]Relaxing MP_competitors:  29%|██▉       | 16/55 [00:06<00:12,  3.09it/s]Relaxing MP_competitors:  31%|███       | 17/55 [00:07<00:17,  2.14it/s]Relaxing MP_competitors:  35%|███▍      | 19/55 [00:07<00:11,  3.09it/s]Relaxing MP_competitors:  36%|███▋      | 20/55 [00:08<00:13,  2.55it/s]Relaxing MP_competitors:  38%|███▊      | 21/55 [00:09<00:19,  1.75it/s]Relaxing MP_competitors:  40%|████      | 22/55 [00:10<00:23,  1.42it/s]Relaxing MP_competitors:  42%|████▏     | 23/55 [00:11<00:22,  1.40it/s]Relaxing MP_competitors:  44%|████▎     | 24/55 [00:11<00:20,  1.54it/s]Relaxing MP_competitors:  45%|████▌     | 25/55 [00:12<00:16,  1.80it/s]Relaxing MP_competitors:  47%|████▋     | 26/55 [00:12<00:12,  2.32it/s]Relaxing MP_competitors:  49%|████▉     | 27/55 [00:12<00:10,  2.57it/s]Relaxing MP_competitors:  51%|█████     | 28/55 [00:12<00:09,  2.85it/s]Relaxing MP_competitors:  53%|█████▎    | 29/55 [00:13<00:10,  2.38it/s]Relaxing MP_competitors:  55%|█████▍    | 30/55 [00:14<00:12,  1.97it/s]Relaxing MP_competitors:  56%|█████▋    | 31/55 [00:14<00:12,  1.99it/s]Relaxing MP_competitors:  58%|█████▊    | 32/55 [00:15<00:12,  1.90it/s]Relaxing MP_competitors:  60%|██████    | 33/55 [00:16<00:13,  1.61it/s]Relaxing MP_competitors:  64%|██████▎   | 35/55 [00:16<00:07,  2.68it/s]Relaxing MP_competitors:  65%|██████▌   | 36/55 [00:16<00:06,  2.77it/s]Relaxing MP_competitors:  67%|██████▋   | 37/55 [00:17<00:07,  2.30it/s]Relaxing MP_competitors:  69%|██████▉   | 38/55 [00:17<00:07,  2.27it/s]Relaxing MP_competitors:  75%|███████▍  | 41/55 [00:18<00:04,  2.91it/s]Relaxing MP_competitors:  80%|████████  | 44/55 [00:19<00:03,  3.21it/s]Relaxing MP_competitors:  82%|████████▏ | 45/55 [00:19<00:03,  2.99it/s]Relaxing MP_competitors:  84%|████████▎ | 46/55 [00:19<00:02,  3.33it/s]Relaxing MP_competitors:  85%|████████▌ | 47/55 [00:19<00:02,  3.72it/s]Relaxing MP_competitors:  87%|████████▋ | 48/55 [00:20<00:01,  3.56it/s]Relaxing MP_competitors:  89%|████████▉ | 49/55 [00:20<00:01,  4.00it/s]Relaxing MP_competitors:  91%|█████████ | 50/55 [00:21<00:02,  1.91it/s]Relaxing MP_competitors:  93%|█████████▎| 51/55 [00:23<00:03,  1.28it/s]Relaxing MP_competitors:  95%|█████████▍| 52/55 [00:23<00:01,  1.51it/s]Relaxing MP_competitors:  96%|█████████▋| 53/55 [00:24<00:01,  1.58it/s]Relaxing MP_competitors:  98%|█████████▊| 54/55 [00:24<00:00,  1.56it/s]Relaxing MP_competitors: 100%|██████████| 55/55 [00:24<00:00,  1.92it/s]Relaxing MP_competitors: 100%|██████████| 55/55 [00:24<00:00,  2.20it/s]
-Relaxing substitution_candidates:   0%|          | 0/13 [00:00<?, ?it/s]Relaxing substitution_candidates:   8%|▊         | 1/13 [00:01<00:12,  1.06s/it]Relaxing substitution_candidates:  15%|█▌        | 2/13 [00:02<00:13,  1.23s/it]Relaxing substitution_candidates:  23%|██▎       | 3/13 [00:03<00:12,  1.29s/it]Relaxing substitution_candidates:  31%|███       | 4/13 [00:03<00:07,  1.17it/s]Relaxing substitution_candidates:  38%|███▊      | 5/13 [00:04<00:07,  1.09it/s]Relaxing substitution_candidates:  46%|████▌     | 6/13 [00:05<00:06,  1.09it/s]Relaxing substitution_candidates:  54%|█████▍    | 7/13 [00:07<00:06,  1.11s/it]Relaxing substitution_candidates:  62%|██████▏   | 8/13 [00:08<00:05,  1.10s/it]Relaxing substitution_candidates:  69%|██████▉   | 9/13 [00:09<00:04,  1.05s/it]Relaxing substitution_candidates:  77%|███████▋  | 10/13 [00:10<00:03,  1.01s/it]Relaxing substitution_candidates:  85%|████████▍ | 11/13 [00:11<00:02,  1.06s/it]Relaxing substitution_candidates:  92%|█████████▏| 12/13 [00:12<00:01,  1.13s/it]Relaxing substitution_candidates: 100%|██████████| 13/13 [00:14<00:00,  1.16s/it]Relaxing substitution_candidates: 100%|██████████| 13/13 [00:14<00:00,  1.08s/it]
-/home/calliesardina/miniconda3/envs/ag_sn_se/lib/python3.11/site-packages/pymatgen/io/cif.py:1904: UserWarning: Issues encountered while parsing CIF: 4 fractional coordinates rounded to ideal values to avoid issues with finite precision.
-  return parser.parse_structures(primitive=primitive)[0]
-/home/calliesardina/miniconda3/envs/ag_sn_se/lib/python3.11/site-packages/pymatgen/io/cif.py:1904: UserWarning: Issues encountered while parsing CIF: 2 fractional coordinates rounded to ideal values to avoid issues with finite precision.
-  return parser.parse_structures(primitive=primitive)[0]
-/home/calliesardina/miniconda3/envs/ag_sn_se/lib/python3.11/site-packages/pymatgen/io/cif.py:1904: UserWarning: Issues encountered while parsing CIF: 1 fractional coordinates rounded to ideal values to avoid issues with finite precision.
-  return parser.parse_structures(primitive=primitive)[0]
-/home/calliesardina/miniconda3/envs/ag_sn_se/lib/python3.11/site-packages/pymatgen/io/cif.py:1904: UserWarning: Issues encountered while parsing CIF: 2 fractional coordinates rounded to ideal values to avoid issues with finite precision.
-  return parser.parse_structures(primitive=primitive)[0]
-
-[5] Building MatterSim-only hulls (full, blind, binaries-only) ...
-  Excluding 1 MP entries with MP E_hull > 1.0 eV/atom from hull construction: ['mp-aaacszze']
-Traceback (most recent call last):
-  File "/home/calliesardina/materials/run_mattersim_priority_experiments.py", line 679, in <module>
-    main()
-  File "/home/calliesardina/materials/run_mattersim_priority_experiments.py", line 667, in main
-    cmp = compare_with_chgnet(df, Path(args.compare_chgnet), out) if args.compare_chgnet else None
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/calliesardina/materials/run_mattersim_priority_experiments.py", line 506, in compare_with_chgnet
-    old = pd.read_csv(chgnet_csv)
-          ^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/calliesardina/miniconda3/envs/ag_sn_se/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 1026, in read_csv
-    return _read(filepath_or_buffer, kwds)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/calliesardina/miniconda3/envs/ag_sn_se/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 620, in _read
-    parser = TextFileReader(filepath_or_buffer, **kwds)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/calliesardina/miniconda3/envs/ag_sn_se/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 1620, in __init__
-    self._engine = self._make_engine(f, self.engine)
-                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/calliesardina/miniconda3/envs/ag_sn_se/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 1880, in _make_engine
-    self.handles = get_handle(
-                   ^^^^^^^^^^^
-  File "/home/calliesardina/miniconda3/envs/ag_sn_se/lib/python3.11/site-packages/pandas/io/common.py", line 873, in get_handle
-    handle = open(
-             ^^^^^
-FileNotFoundError: [Errno 2] No such file or directory: 'Ag_Sn_Se_Analysis/Discovery_Experiments/reanalysis_all_entries.csv'

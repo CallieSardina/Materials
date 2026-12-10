@@ -1,9 +1,0 @@
-styx.cs.ucsb.edu
-Traceback (most recent call last):
-  File "/home/calliesardina/materials/extract_crystallm_embeddings.py", line 53, in <module>
-    from crystallm import (
-  File "/home/calliesardina/materials/CrystaLLM/crystallm/__init__.py", line 37, in <module>
-    from ._scorer import (
-  File "/home/calliesardina/materials/CrystaLLM/crystallm/_scorer.py", line 3, in <module>
-    import zmq
-ModuleNotFoundError: No module named 'zmq'

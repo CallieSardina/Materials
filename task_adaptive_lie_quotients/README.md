@@ -7,7 +7,6 @@ hypothesis class of the *Deep Learning as Symmetry Evolution* note, built as a t
 Counterfactual generators (the GLIDE-style companion in the design doc) are not included in
 this version.
 
-- Design doc: "TALQ: Task-Adapted Lie Quotients — Design" (Claude Docs)
 - **Theory-exact mode** (known group action, learned subgroup selection; every prediction of the
   note holds): `THEORY_RESULTS.md`, `talq/theory/`, `experiments/theory_suite.py`
 - First, free-generator version and why it fails: `RESULTS.md`, `results/*.json`, `results/figures/`
